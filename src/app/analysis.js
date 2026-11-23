@@ -171,7 +171,7 @@ export const KPI = {
   "fleetRatePrevGross": 6855.4,
   "fleetRateFleet": 8217.1,
   "fleetRatePrevFleet": 6846.5,
-  "dtFrHm": 18.34,
+  "dtFrHm": 18.24,
   "dtFrKm": 1.176,
   "excFrHm": 20.09,
   "currentStock": 64952.78,
@@ -180,7 +180,7 @@ export const KPI = {
   "fullOpsAvg": 8217.1,
   "activeDaysCurr": 7,
   "activeDaysPrev": 7,
-  "activeUnitsCurr": 66,
+  "activeUnitsCurr": 65,
   "activeUnitsPrev": 65,
   "recordsCurr": 313,
   "recordsPrev": 268,
@@ -197,7 +197,7 @@ export const EXECUTIVE = {
     "🆕 3 unit FIRST REFUELING: WHL-003 (188,8 L, 18 Nov), MHL-001 (48,9 L, 19 Nov), & DT-012 (192,9 L, 22 Nov)"
   ],
   "dtEfficiency": {
-    "avg": 18.34,
+    "avg": 18.24,
     "best": {
       "unit": "DT-072",
       "frHm": 16.63
@@ -619,7 +619,7 @@ export const WEEK_COMPARISON = {
     "avgDaily": 8217.1,
     "avgFleetDaily": 8217.1,
     "records": 313,
-    "units": 66,
+    "units": 65,
     "activeDays": 7,
     "prod": 51573.9,
     "mhr": 4299.9,
@@ -627,7 +627,7 @@ export const WEEK_COMPARISON = {
     "interco": 0.0,
     "dtQty": 38739.6,
     "excQty": 12834.3,
-    "dtFrHm": 18.34,
+    "dtFrHm": 18.24,
     "excFrHm": 20.09,
     "bpspRepay": 0
   },
@@ -636,13 +636,13 @@ export const WEEK_COMPARISON = {
     "fleet": 20.02,
     "avgDaily": 19.86,
     "records": 16.79,
-    "units": 1.54,
+    "units": 0.0,
     "prod": 20.88,
     "mhr": 3.19,
     "supp": 50.37,
     "dtQty": 27.88,
     "excQty": 3.76,
-    "dtFrHm": 9.56,
+    "dtFrHm": 8.96,
     "excFrHm": 10.57
   }
 };
@@ -863,7 +863,7 @@ export const DAILY_FLEET_TREND = [
     "excQty": 4230.4,
     "dtUnits": 31,
     "excUnits": 13,
-    "dtFrHm": 19.11,
+    "dtFrHm": 18.73,
     "excFrHm": 19.72
   }
 ];
@@ -2219,6 +2219,18 @@ export const DT_SCORECARD = [
     "quartile": "Q3"
   },
   {
+    "unit": "DT-022",
+    "frHm": 16.9,
+    "frKm": 1.37,
+    "fuel": 1129.0,
+    "records": 7,
+    "hmTotal": 66.8,
+    "kmTotal": 823.0,
+    "firstRefuel": false,
+    "percentile": 18.0,
+    "quartile": "Q1 (Efisien)"
+  },
+  {
     "unit": "DT-074",
     "frHm": 19.54,
     "frKm": 1.17,
@@ -2241,18 +2253,6 @@ export const DT_SCORECARD = [
     "firstRefuel": false,
     "percentile": 30.0,
     "quartile": "Q2"
-  },
-  {
-    "unit": "DT-022",
-    "frHm": 16.98,
-    "frKm": 1.14,
-    "fuel": 936.0,
-    "records": 6,
-    "hmTotal": 55.1,
-    "kmTotal": 822.0,
-    "firstRefuel": false,
-    "percentile": 18.0,
-    "quartile": "Q1 (Efisien)"
   },
   {
     "unit": "DT-067",
@@ -2301,18 +2301,6 @@ export const DT_SCORECARD = [
     "firstRefuel": false,
     "percentile": 3.0,
     "quartile": "Q1 (Efisien)"
-  },
-  {
-    "unit": "DT-012",
-    "frHm": 192.94,
-    "frKm": 192.94,
-    "fuel": 193.0,
-    "records": 1,
-    "hmTotal": 1.0,
-    "kmTotal": 1.0,
-    "firstRefuel": true,
-    "percentile": 100,
-    "quartile": "Q4 (Boros)"
   },
   {
     "unit": "DT-044",
@@ -2503,14 +2491,14 @@ export const CATEGORY_BREAKDOWN = [
     "cat": "Production",
     "qty": 51573.9,
     "records": 263,
-    "units": 48,
+    "units": 47,
     "frHm": 18.7,
     "avgPerRec": 196.1,
     "subBreakdown": [
       {
         "jenis": "DUMP TRUCK",
         "qty": 38739.6,
-        "units": 34
+        "units": 33
       },
       {
         "jenis": "EXCAVATOR",
@@ -2595,7 +2583,7 @@ export const LOCATION_BREAKDOWN = [
     "location": "Fuel Station",
     "qty": 43413.7,
     "records": 239,
-    "units": 51,
+    "units": 50,
     "avgPerRec": 181.6,
     "catMix": {
       "MHR": 3261.9,
@@ -2654,7 +2642,7 @@ export const SHIFT_ANALYSIS = [
     "shift": "DS",
     "qty": 56456.3,
     "records": 306,
-    "units": 64,
+    "units": 63,
     "avgPerRec": 184.5
   },
   {
