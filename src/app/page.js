@@ -107,13 +107,13 @@ import {
 
 /* ═══════════════ KONTEKS BISNIS & ATURAN OPERASIONAL ═══════════════ */
 const DAILY_ISSUES = [
-  { date: "2026-11-16", mode: "FULL", issue: "Tidak ada stock-in; konsumsi 8.505 L; DT-044 FR rendah 9,7 L/HM" },
-  { date: "2026-11-17", mode: "FULL", issue: "Tidak ada stock-in; konsumsi stabil 8.043 L" },
-  { date: "2026-11-18", mode: "FULL", issue: "Konsumsi terendah 4.094 L (24 unit); WHL-003 first refuel (189 L)" },
-  { date: "2026-11-19", mode: "FULL", issue: "Konsumsi 5.546 L; MHL-001 first refuel (49 L)" },
-  { date: "2026-11-20", mode: "FULL", issue: "Konsumsi 6.110 L; stok turun ke 90.174 L" },
-  { date: "2026-11-21", mode: "FULL", issue: "Konsumsi naik ke 9.935 L; Refuel HUB 215 L" },
-  { date: "2026-11-22", mode: "FULL", issue: "Puncak konsumsi 15.286 L (73 rec, 52 unit); DT-012 first refuel (193 L); stok akhir 64.953 L" },
+  { date: "2026-11-23", mode: "FULL", issue: "Puncak konsumsi 17.263 L (87 rec, 54 unit); stok terendah 47.689 L; DT-058 FR 79,5 L/HM" },
+  { date: "2026-11-24", mode: "FULL", issue: "Stock-in 17.985 L (kurang 15 L); konsumsi 8.124 L" },
+  { date: "2026-11-25", mode: "FULL", issue: "Stock-in 27.982 L (kurang 18 L); Interco MPS 70 L (LV 001)" },
+  { date: "2026-11-26", mode: "FULL", issue: "Stock-in 29.043 L (ganti kurang 24 & 25 Nov); Interco MPS 54 L (LV 002)" },
+  { date: "2026-11-27", mode: "FULL", issue: "Konsumsi terendah 1.260 L (hanya 11 rec, 11 unit)" },
+  { date: "2026-11-28", mode: "FULL", issue: "Pemulihan operasi 7.424 L (44 rec); anomali FR rendah DT-025 (5,4 L/HM)" },
+  { date: "2026-11-29", mode: "FULL", issue: "Konsumsi naik ke 12.641 L (58 rec); Refuel HUB 200 L; stok akhir 81.036 L" },
 ];
 
 /* ─────────────────────────── HELPERS ─────────────────────────── */
@@ -326,21 +326,21 @@ const generateNarratives = () => {
   out.push({
     id: "N-01",
     category: "Stok",
-    severity: "MEDIUM",
-    title: `Stok turun ke ${fmt(STOCK_SUMMARY.endStock)} L (−${fmt(STOCK_SUMMARY.startStock - STOCK_SUMMARY.endStock)} L, tanpa stock-in) — runway ~${KPI.runwayDaysHigh.toFixed(1)} hari`,
+    severity: "GOOD",
+    title: `Stok pulih ke ${fmt(STOCK_SUMMARY.endStock)} L (+${fmt(STOCK_SUMMARY.endStock - STOCK_SUMMARY.startStock)} L net change) — runway ~${KPI.runwayDaysHigh.toFixed(1)} hari`,
     why:
-      `Stok awal ${fmt(STOCK_SUMMARY.startStock)} L menyusut ${fmt(STOCK_SUMMARY.startStock - STOCK_SUMMARY.endStock)} L menjadi ${fmt(STOCK_SUMMARY.endStock)} L pada 22 Nov karena tidak ada pengiriman solar masuk (0 L stock-in sepanjang 16–22 Nov). ` +
-      `Penurunan terbesar terjadi pada 21–22 Nov seiring lonjakan konsumsi akhir pekan (9.935 L dan 15.286 L).`,
+      `Setelah sempat turun ke ${fmt(STOCK_SUMMARY.minStock)} L pada 23 Nov akibat lonjakan konsumsi 17.263 L, pasokan 75.010 L dari PT. Central Oil Indonesia Nicon (24 Nov: 17.985 L kurang 15 L; 25 Nov: 27.982 L kurang 18 L; 26 Nov: 29.043 L ganti kekurangan) mengangkat stok akhir menjadi ${fmt(STOCK_SUMMARY.endStock)} L pada 29 Nov. ` +
+      `Total pasokan (75.010 L) melampaui konsumsi gross (${fmt(KPI.totalWeekGross)} L) sehingga stok mencatat surplus +${fmt(STOCK_SUMMARY.endStock - STOCK_SUMMARY.startStock)} L.`,
     impact:
-      `Saldo akhir masih aman di atas ROP 45.000 L dengan runway ~${KPI.runwayDaysHigh.toFixed(1)} hari @ konsumsi rata-rata (${fmt(KPI.fleetRateFleet)} L/hari) atau ~${KPI.runwayDaysLow.toFixed(1)} hari @ skenario +25%. Namun bila laju puncak 15.000 L/hari berlanjut, stok akan menyentuh ROP dalam 1–2 hari.`,
+      `Buffer stok berada jauh di atas ROP 45.000 L dengan runway ~${KPI.runwayDaysHigh.toFixed(1)} hari @ konsumsi rata-rata (${fmt(KPI.fleetRateFleet)} L/hari) atau ~${KPI.runwayDaysLow.toFixed(1)} hari @ skenario +25%. Risiko stockout berada di level LOW.`,
     actions: [
-      "Jadwalkan pengiriman solar (30.000–50.000 L) awal minggu depan sebelum stok turun mendekati ROP 45.000 L",
-      "Koordinasikan jadwal suplai dengan Rebetsya Alta Mandiri & Central Oil Nicon mengikuti tren rebound konsumsi",
+      "Pertahankan jadwal pengiriman rutin saat stok mendekati 55.000–60.000 L untuk mencegah penurunan mendekati ROP",
+      "Jaga akurasi rekonsiliasi kekurangan/penggantian volume pengiriman vendor di Fuel Station",
     ],
   });
 
   // ═══════════════════════════════════════════════════════════
-  // N-02: KONSUMSI FLEET (REBOUND AKHIR PEKAN)
+  // N-02: KONSUMSI FLEET (FLUKTUASI EKSTREM)
   // ═══════════════════════════════════════════════════════════
   const fullOpsDays = DAILY.filter(
     (x) => x.week === "curr" && x.mode === "FULL",
@@ -353,16 +353,16 @@ const generateNarratives = () => {
     id: "N-02",
     category: "Produksi",
     severity: "INFO",
-    title: `Konsumsi Fleet rebound +20,0% WoW (${fmt(KPI.totalWeekFleet)} L vs ${fmt(KPI.totalPrevWeekFleet)} L)`,
+    title: `Konsumsi Fleet stabil +2,2% WoW (${fmt(KPI.totalWeekFleet)} L vs ${fmt(KPI.totalPrevWeekFleet)} L)`,
     why:
-      `Konsumsi fleet naik ke ${fmt(KPI.totalWeekFleet)} L dari base week ${fmt(KPI.totalPrevWeekFleet)} L (+20,0% WoW), rata-rata ${fmt(KPI.fleetRateFleet)} L/hari. ` +
-      `Rebound dipimpin Dump Truck 38.740 L (+27,9%) dan Excavator 12.834 L (+3,8%). Unit aktif tercatat 66 vs 65 base week. ` +
-      `Pola harian sangat fluktuatif: turun ke 4.094 L pada 18 Nov, lalu melesat di akhir pekan ke 9.935 L (21 Nov) dan puncak 15.286 L (22 Nov, 73 refuel).`,
+      `Konsumsi fleet naik tipis ke ${fmt(KPI.totalWeekFleet)} L dari base week ${fmt(KPI.totalPrevWeekFleet)} L (+2,2% WoW), rata-rata ${fmt(KPI.fleetRateFleet)} L/hari. ` +
+      `Excavator naik signifikan +18,7% (15.238 L vs 12.834 L) sementara Dump Truck stabil di 38.489 L (−0,6%). ` +
+      `Pola harian sangat fluktuatif: puncak 17.263 L pada Senin 23 Nov (87 refuel), anjlok ke 1.260 L pada Jumat 27 Nov (hanya 11 unit), lalu rebound ke 12.641 L pada Minggu 29 Nov.`,
     impact:
-      `Lonjakan aktivitas 21–22 Nov menandakan pemulihan ritase hauling menuju kapasitas penuh, sehingga perencanaan stok minggu depan harus mengantisipasi beban >12.000 L/hari.`,
+      `Meskipun total mingguan stabil, deviasi harian yang sangat lebar (1.260–17.263 L/hari) membebani antrean Fuel Station pada hari puncak.`,
     actions: [
-      "Cross-check lonjakan konsumsi 22 Nov (15.286 L) dengan capaian ritase hauling & barging",
-      "Verifikasi penyebab penurunan aktivitas pertengahan minggu (18–20 Nov: 4.094–6.110 L/hari)",
+      "Konfirmasi penyebab anjloknya operasi pada 27 Nov (1.260 L, 11 unit) terhadap laporan cuaca/stop-operasi",
+      "Atur penjadwalan pengisian antar-shift saat volume harian melebihi 12.000 L/hari",
     ],
   });
 
@@ -373,14 +373,15 @@ const generateNarratives = () => {
     id: "N-03",
     category: "Inter-Company",
     severity: "INFO",
-    title: `Inter-company 0 L (Gross = Fleet); HUB 215 L masuk Support operasional`,
+    title: `Inter-company 124 L (PT. MPS); HUB 200 L masuk Support operasional`,
     why:
-      `Tidak ada transaksi inter-company eksternal (PT. MPS / PT. KFM = 0 L) sepanjang 16–22 Nov, sehingga Gross Ledger (${fmt(KPI.totalWeekGross)} L) sama persis dengan Fleet Ops (${fmt(KPI.totalWeekFleet)} L). ` +
-      `Unit HUB mencatat 1 transaksi sebesar 215,0 L pada 21 Nov di Fuel Station dan dialokasikan ke kategori Support operasional.`,
+      `Tercatat 2 transaksi inter-company PT. MPS total 124,04 L: 25 Nov 69,59 L (LV 001) dan 26 Nov 54,45 L (LV 002) di Fuel Station. ` +
+      `Unit HUB mencatat 1 refuel sebesar 199,51 L pada 29 Nov di Fuel Station dan dialokasikan ke kategori Support operasional. ` +
+      `Selisih Gross Ledger (${fmt(KPI.totalWeekGross)} L) dan Fleet Ops (${fmt(KPI.totalWeekFleet)} L) sebesar 124,04 L adalah transfer PT. MPS.`,
     impact:
-      `100% pengeluaran solar minggu ini terserap untuk kebutuhan operasional internal site BPSP tanpa beban transfer eksternal.`,
+      `Porsi eksternal tetap sangat kecil (0,21% dari gross ledger) sehingga metrik fleet tetap murni operasional site.`,
     actions: [
-      "Pertahankan pemisahan pencatatan inter-company eksternal vs Support HUB di Fuel Station",
+      "Rekonsiliasi dan tagihkan 124,04 L transaksi PT. MPS (LV 001 & LV 002) periode 25–26 Nov",
     ],
   });
 
@@ -391,15 +392,14 @@ const generateNarratives = () => {
     id: "N-04",
     category: "Support",
     severity: "INFO",
-    title: `Support 1.646 L (+50,4% WoW) & MHR 4.300 L (+3,2% WoW)`,
+    title: `Support 1.542 L (−6,3% WoW) & MHR 3.533 L (−17,8% WoW)`,
     why:
-      `Kategori Support naik ke 1.646 L (2,9% fleet): LV Toyota Hilux 747 L (45,4%), Fuel Truck FT-001 298 L (18,1%), HUB 215 L (13,1%), Manhoul 194 L (11,8%), Genset GT-001 166 L (10,1%), dan Tower Lamp 26 L (1,6%). ` +
-      `Kategori MHR stabil di 4.300 L (7,5% fleet): Motor Grader 2.454 L, Compactor 895 L (+24,2%), Wheel Loader 594 L (+20,8% termasuk WHL-003 first refuel), dan Water Truck 358 L.`,
+      `Kategori Support turun tipis ke 1.542 L (2,6% fleet): LV Toyota Hilux 762 L (49,4%), Fuel Truck FT-001 311 L (20,2%), HUB 200 L (12,9%), Tower Lamp 125 L (8,1%; naik dari 26 L), Genset GT-001 100 L (6,5%), dan Manhoul 44 L (2,9%). ` +
+      `Kategori MHR turun ke 3.533 L (6,0% fleet): Motor Grader 2.006 L (−18,3%), Water Truck 552 L (+54,3%), Compactor 505 L (−43,5%), dan Wheel Loader 471 L (−20,7%).`,
     impact:
-      `Kenaikan Support terutama dipicu kembalinya refuel HUB (215 L) dan Genset GT-001 (166 L) serta peningkatan mobilitas Hilux (+34%). Proporsi non-produksi (10,3% fleet) tetap terkendali.`,
+      `Proporsi non-produksi menyusut ke 8,6% fleet (dari 10,3% minggu lalu), menunjukkan efisiensi beban pendukung yang lebih baik.`,
     actions: [
-      "Pantau konsumsi Tower Lamp yang turun drastis (26 L; TL-001, TL-002, TL-004 tidak refuel)",
-      "Catat baseline HM untuk unit baru WHL-003 dan MHL-001",
+      "Pantau kenaikan Water Truck (+54,3% seiring WT-002 kembali aktif) sesuai kondisi debu jalan hauling",
     ],
   });
 
@@ -409,17 +409,17 @@ const generateNarratives = () => {
   out.push({
     id: "N-05",
     category: "Excavator",
-    severity: "INFO",
-    title: `FR Excavator kembali ke rentang normal ${KPI.excFrHm} L/HM (dari ${prev.excFrHm} L/HM)`,
+    severity: "GOOD",
+    title: `FR Excavator membaik ke ${KPI.excFrHm} L/HM (dari ${prev.excFrHm} L/HM) — volume +18,7%`,
     why:
-      `Rata-rata FR Excavator tercatat ${KPI.excFrHm} L/HM (naik dari ${prev.excFrHm} L/HM base week) dengan total 639,0 jam kerja dan volume 12.834 L (+3,8%). ` +
-      `Kelas SY365H: EXC-026 (30,14 L/HM, 2.215 L), EXC-014 (28,58 L/HM, 2.034 L), EXC-029 (25,37 L/HM, 500 L). ` +
-      `Kelas SY215C efisien di 13,9–18,2 L/HM: EXC-022 (13,92), EXC-025 (14,26), EXC-032 (15,45), EXC-024 (15,47), EXC-028 (16,05 L/HM).`,
+      `Rata-rata FR Excavator membaik menjadi ${KPI.excFrHm} L/HM (turun dari ${prev.excFrHm} L/HM base week, −4,3%) dengan total 792,9 jam kerja dan volume 15.238 L (+18,7%). ` +
+      `Kelas SY365H: EXC-026 (32,37 L/HM, 2.500 L), EXC-014 (29,63 L/HM, 2.335 L), EXC-029 (22,96 L/HM, 818 L). ` +
+      `Kelas SY215C efisien di 13,5–17,8 L/HM: EXC-031 (13,48), EXC-001 (13,89), EXC-025 (14,72), EXC-024 (14,99), EXC-028 (15,40 L/HM).`,
     impact:
-      `Seluruh unit Excavator beroperasi sehat dalam baku mutu tanpa remark HM ERROR seperti minggu lalu (EXC-001 kembali normal di 16,96 L/HM).`,
+      `Peningkatan jam operasi dan volume Excavator (+18,7%) diimbangi efisiensi FR yang lebih baik tanpa anomali HM ERROR.`,
     actions: [
-      "Pertahankan performa dan disiplin pencatatan HM Excavator kelas SY365H & SY215C",
-      "Verifikasi status EXC-006 yang tidak melakukan refuel minggu ini",
+      "Pantau EXC-026 (32,37 L/HM) yang sedikit melampaui batas atas rentang normal SY365H (28–32 L/HM)",
+      "Pertahankan performa stabil unit SY215C di Jetty, ETO, dan EFO",
     ],
   });
 
@@ -429,18 +429,18 @@ const generateNarratives = () => {
   out.push({
     id: "N-06",
     category: "Dump Truck",
-    severity: "INFO",
-    title: `FR Dump Truck ${KPI.dtFrHm} L/HM (normal 18–24; naik dari ${prev.dtFrHm} L/HM)`,
+    severity: "GOOD",
+    title: `FR Dump Truck membaik ke ${KPI.dtFrHm} L/HM (turun dari ${prev.dtFrHm} L/HM)`,
     why:
-      `FR Dump Truck berada di ${KPI.dtFrHm} L/HM (+9,6% vs ${prev.dtFrHm} L/HM base week) dengan total 2.113 jam dan 38.740 L (+27,9%). ` +
-      `Rasio jarak tempuh stabil di ${KPI.dtFrKm} L/KM (32.949 KM). ` +
-      `Unit efisien (min. 5 refuel): DT-072 (16,63 L/HM), DT-022 (16,98 L/HM), DT-068 (17,79 L/HM), DT-019 & DT-024 (17,88 L/HM). ` +
-      `Anomali FR rendah (<12 L/HM) pada HM_diff lebar: DT-008 (7,68 L/HM, 26,7 jam), DT-011 (8,16 L/HM, 29,3 jam), DT-044 (9,72 L/HM, 18,8 jam).`,
+      `FR Dump Truck membaik menjadi ${KPI.dtFrHm} L/HM (turun dari ${prev.dtFrHm} L/HM base week, −4,4%), dengan total 2.209 jam dan 38.489 L (−0,6%). ` +
+      `Rasio jarak tempuh juga membaik ke ${KPI.dtFrKm} L/KM (34.177 KM vs 1,176 L/KM base week). ` +
+      `Unit efisien (min. 5 refuel): DT-065 (15,52 L/HM), DT-068 (15,78 L/HM), DT-022 (15,95 L/HM), dan DT-070 (16,67 L/HM). ` +
+      `Anomali tercatat: DT-058 short top-up 79,49 L/HM (23 Nov, HM_diff 1,6 jam) serta FR rendah pada HM_diff lebar (DT-025 5,35; DT-015 6,86; DT-044 8,17; DT-017 9,40 L/HM).`,
     impact:
-      `FR keseluruhan tetap sangat baik di batas bawah rentang normal (18–24 L/HM). Namun 4 transaksi HM_diff lebar dengan FR rendah perlu diverifikasi apakah ada refuel antara yang tidak tercatat.`,
+      `Penurunan FR ~0,81 L/HM menghemat ~1.790 L solar dibanding baseline minggu lalu. Namun anomali HM_diff lebar perlu diverifikasi agar tidak menyembunyikan refuel yang tidak tercatat.`,
     actions: [
-      "Verifikasi logsheet HM_diff lebar pada DT-008, DT-011, DT-044, dan DT-010",
-      "Daftarkan baseline HM unit DT-012 (first refuel 192,94 L pada 22 Nov)",
+      "Verifikasi logsheet HM_diff lebar (24–38 jam) pada DT-025, DT-015, DT-044, dan DT-017",
+      "Review transaksi short-interval top-up DT-058 pada 23 Nov (127,2 L / 1,6 jam)",
     ],
   });
 
@@ -451,15 +451,14 @@ const generateNarratives = () => {
     id: "N-07",
     category: "Armada",
     severity: "INFO",
-    title: "Unit aktif 66 (+1): 3 unit FIRST REFUELING (WHL-003, MHL-001, DT-012)",
+    title: "Unit aktif stabil 65: DT-015, DT-017, DT-061, WT-002 & TL-002/004 kembali aktif",
     why:
-      `Tercatat 66 unit aktif (naik dari 65 base week). Unit baru/kembali aktif (6): DT-012 (first refuel 193 L, 22 Nov), WHL-003 (first refuel 189 L, 18 Nov), DT-010 (231 L), DT-011 (239 L), GT-001 (166 L), dan HUB (215 L), plus MHL-001 (first refuel 49 L, 19 Nov). ` +
-      `5 unit off-refuel minggu ini: EXC-006, TL-001, TL-002, TL-004, dan WT-002.`,
+      `Total 65 unit fleet aktif beroperasi (sama dengan base week). Unit kembali aktif (6): DT-015 (264 L), DT-017 (547 L), DT-061 (832 L), WT-002, TL-002, dan TL-004. ` +
+      `6 unit off-refuel minggu ini: DT-008, DT-010, DT-011, LV-004, MHL-002, dan WHL-002.`,
     impact:
-      `Penambahan armada DT-012 dan WHL-003 mendukung kapasitas hauling & loading saat ritase akhir pekan melonjak.`,
+      `Rotasi armada berjalan seimbang dengan kembalinya 3 Dump Truck, Water Truck WT-002, serta 2 Tower Lamp operasional.`,
     actions: [
-      "Pastikan baseline meter awal WHL-003, MHL-001, dan DT-012 tercatat rapi untuk perhitungan FR minggu depan",
-      "Konfirmasi status operasional EXC-006, WT-002, serta Tower Lamp TL-001/002/004",
+      "Konfirmasi status standby/maintenance 6 unit off-refuel (DT-008, DT-010, DT-011, LV-004, MHL-002, WHL-002)",
     ],
   });
 
@@ -470,17 +469,17 @@ const generateNarratives = () => {
     id: "N-08",
     category: "Produksi",
     severity: "INFO",
-    title: `89,7% solar dialokasikan untuk Produksi (DT 38.740 L & EXC 12.834 L)`,
+    title: `91,4% solar dialokasikan untuk Produksi (DT 38.489 L & EXC 15.238 L)`,
     why:
-      `Dari total ${fmt(KPI.totalWeekFleet)} L konsumsi fleet, lini produksi menyerap 51.574 L (89,7%), ` +
-      `terdiri dari Dump Truck 38.740 L (67,4%) dan Excavator 12.834 L (22,3%). ` +
-      `Sektor pendukung menyerap 10,3%: MHR 4.300 L (7,5%) dan Support 1.646 L (2,9%). ` +
-      `Distribusi lokasi pengisian: Fuel Station 43.414 L (75,5%), ETO 7.343 L (12,8%), Jetty 3.476 L (6,0%), EFO 2.677 L (4,7%), dan Mess TMI 610 L (1,1%).`,
+      `Dari total ${fmt(KPI.totalWeekFleet)} L konsumsi fleet, lini produksi menyerap 53.727 L (91,4%), ` +
+      `terdiri dari Dump Truck 38.489 L (65,5%) dan Excavator 15.238 L (25,9%). ` +
+      `Sektor pendukung menyusut ke 8,6%: MHR 3.533 L (6,0%) dan Support 1.542 L (2,6%). ` +
+      `Distribusi lokasi pengisian: Fuel Station 42.977 L (72,9%), ETO 6.786 L (11,5%), Jetty 4.932 L (8,4%), EFO 3.306 L (5,6%), dan Mess TMI 925 L (1,6%).`,
     impact:
-      `Porsi Dump Truck meningkat dari 63,2% menjadi 67,4% seiring akselerasi hauling akhir pekan. Pengawasan antrean Fuel Station pada jam puncak (>70 refuel/hari) menjadi kunci.`,
+      `Porsi produksi kembali menembus >91% (naik dari 89,7%) didukung peningkatan aktivitas Excavator di Jetty (+41,9%) dan EFO (+23,5%).`,
     actions: [
-      "Antisipasi kepadatan dispenser Fuel Station saat volume harian menembus >12.000 L/hari",
-      "Pertahankan layanan pengisian on-site (ETO, Jetty, EFO) untuk menjaga cycle time Excavator",
+      "Pertahankan alokasi produksi ≥ 90% dan kelancaran suplai Fuel Truck di Jetty & EFO",
+      "Optimalkan antrean Fuel Station pada hari puncak (>70 refuel/hari)",
     ],
   });
 
@@ -577,7 +576,7 @@ function ExecutivePage() {
             </div>
             {isNet && (
               <div className="mt-3 text-[11px] text-sky-200/80 italic">
-                ℹ️ Fleet = exclude interco (0 L minggu ini; Gross = Fleet). HUB (215 L) masuk kategori Support operasional. Base week fleet = 47.926 L.
+                ℹ️ Fleet = exclude interco (PT. MPS 124 L). HUB (200 L) masuk kategori Support operasional. Base week fleet = 57.520 L.
               </div>
             )}
           </div>
@@ -675,7 +674,7 @@ function ExecutivePage() {
           <div className="flex items-start gap-2">
             <Info size={14} className="text-violet-600 mt-0.5 shrink-0" />
             <div className="text-xs text-slate-700 leading-relaxed">
-              <strong>Status:</strong> Siklus pinjaman BPSP telah CLOSED (September). Baik base week (9–15 Nov) maupun current week (16–22 Nov) tidak ada transaksi repay BPSP (0 L). Metrik fleet konsisten mencerminkan konsumsi murni unit operasional site.
+              <strong>Status:</strong> Siklus pinjaman BPSP telah CLOSED (September). Baik base week (16–22 Nov) maupun current week (23–29 Nov) tidak ada transaksi repay BPSP (0 L). Metrik fleet konsisten mencerminkan konsumsi murni unit operasional site.
             </div>
           </div>
         </div>
@@ -801,7 +800,7 @@ function ExecutivePage() {
           })}
         </div>
         <p className="text-[11px] text-slate-500 mt-3 italic">
-          Catatan: Seluruh hari operasional periode 16–22 Nov beroperasi penuh (FULL). Konsumsi sempat rendah di pertengahan minggu (18 Nov: 4.094 L) lalu melonjak di akhir pekan (22 Nov: 15.286 L).
+          Catatan: Seluruh hari operasional periode 23–29 Nov berstatus FULL. Terjadi fluktuasi ekstrem antara puncak 23 Nov (17.263 L) dan penurunan tajam 27 Nov (1.260 L, 11 unit).
         </p>
       </Card>
 
@@ -1046,14 +1045,14 @@ function AnalysisPage() {
       icon: AlertTriangle,
       items: [
         {
-          task: "Jadwalkan pengiriman solar (30.000–50.000 L) untuk mengantisipasi lonjakan konsumsi akhir pekan",
-          why: "Tidak ada stock-in selama 16–22 Nov (stok turun ke 64.953 L); konsumsi 22 Nov menembus 15.286 L/hari",
-          owner: "Supply Chain & Warehouse",
+          task: "Verifikasi anomali HM_diff lebar & FR rendah (DT-025, DT-015, DT-044, DT-017) serta DT-058 (79,5 L/HM)",
+          why: "DT-025 (5,35 L/HM, 27 jam), DT-015 (6,86 L/HM, 38,5 jam), DT-044 (8,17 L/HM, 36,3 jam) indikasi missed-refuel; DT-058 short top-up 1,6 jam",
+          owner: "Fuel Station Ops",
         },
         {
-          task: "Verifikasi anomali HM_diff lebar & FR rendah pada DT-008, DT-011, DT-044, dan DT-010",
-          why: "DT-008 (7,68 L/HM, 26,7 jam) & DT-011 (8,16 L/HM, 29,3 jam) pada 22 Nov terindikasi missed-refuel atau partial top-up",
-          owner: "Fuel Station Ops",
+          task: "Konfirmasi penyebab penurunan operasi ekstrem pada Jumat 27 Nov (1.260 L, 11 unit)",
+          why: "Kontras dengan puncak 23 Nov (17.263 L) dan 29 Nov (12.641 L); pastikan sinkron dengan laporan cuaca/stop-operasi",
+          owner: "Mining Ops & Dispatch",
         },
       ],
     },
@@ -1064,14 +1063,14 @@ function AnalysisPage() {
       icon: Clock,
       items: [
         {
-          task: "Daftarkan baseline meter awal untuk 3 unit FIRST REFUELING (WHL-003, MHL-001, DT-012)",
-          why: "Memastikan pembacaan HM_diff dan FR ketiga unit tersebut akurat mulai periode minggu depan",
-          owner: "Fuel Station & Maintenance",
+          task: "Inspeksi ringan EXC-026 (FR 32,37 L/HM) yang sedikit di atas rentang normal SY365H (28–32 L/HM)",
+          why: "EXC-026 menyerap 2.500 L (77,2 HM); cek filter/injektor dan pola loading di ETO",
+          owner: "Maintenance & Site Ops",
         },
         {
-          task: "Konfirmasi status 5 unit off-refuel (EXC-006, WT-002, TL-001, TL-002, TL-004)",
-          why: "Pastikan status standby/breakdown dan cek konsumsi Tower Lamp yang turun drastis (26 L)",
-          owner: "Operations & Electrical Site",
+          task: "Konfirmasi status 6 unit off-refuel (DT-008, DT-010, DT-011, LV-004, MHL-002, WHL-002)",
+          why: "Pastikan status standby/breakdown dan jadwalkan suplai solar berikutnya saat stok mendekati 55.000–60.000 L",
+          owner: "Operations & Supply Chain",
         },
       ],
     },
@@ -1082,14 +1081,14 @@ function AnalysisPage() {
       icon: Target,
       items: [
         {
-          task: "Jaga stabilitas FR Dump Truck di rentang 18–20 L/HM saat volume hauling tinggi",
-          why: "FR DT naik dari 16,74 ke 18,34 L/HM seiring rebound volume +27,9%; coaching unit di atas 19,5 L/HM (DT-028, DT-027, DT-023)",
+          task: "Pertahankan tren efisiensi FR DT (<18,0 L/HM) dan EXC (<20,0 L/HM)",
+          why: "FR DT membaik ke 17,43 L/HM (−4,4%) dan FR EXC ke 19,22 L/HM (−4,3%); coaching unit DT >20 L/HM (DT-063, DT-024, DT-064)",
           owner: "Operations & Hauling Training",
         },
         {
-          task: "Pertahankan koordinasi multi-vendor (Rebetsya Alta Mandiri & Central Oil Nicon)",
-          why: "Menjaga kontinuitas pasokan di atas ROP 45.000 L saat konsumsi harian kembali >12.000 L/hari",
-          owner: "Procurement & Logistics",
+          task: "Rekonsiliasi transfer inter-company PT. MPS (124,04 L)",
+          why: "2 transaksi pengisian LV 001 (69,59 L, 25 Nov) & LV 002 (54,45 L, 26 Nov) di Fuel Station perlu ditagihkan/di-offset",
+          owner: "Finance & Accounting",
         },
       ],
     },
