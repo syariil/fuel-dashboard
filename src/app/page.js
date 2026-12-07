@@ -108,8 +108,8 @@ import {
 /* ═══════════════ KONTEKS BISNIS & ATURAN OPERASIONAL ═══════════════ */
 const DAILY_ISSUES = [
   { date: "2026-11-30", mode: "FULL", issue: "Konsumsi tinggi 15.871 L (80 rec, 55 unit); tanpa stock-in" },
-  { date: "2026-12-01", mode: "FULL", issue: "Konsumsi 16.755 L; Interco MPS 67 L (LV 002); DT-023 HM_diff 46,2 jam" },
-  { date: "2026-12-02", mode: "FULL", issue: "Puncak konsumsi 16.991 L; stok terendah 31.420 L (<ROP); EXC-011 first refuel (376 L)" },
+  { date: "2026-12-01", mode: "FULL", issue: "Konsumsi 16.755 L; Interco MPS 67 L (LV 002)" },
+  { date: "2026-12-02", mode: "FULL", issue: "Puncak konsumsi 16.991 L; stok terendah 31.420 L (<ROP); EXC-011 kembali aktif (376 L)" },
   { date: "2026-12-03", mode: "FULL", issue: "Stock-in 35.948 L Genggam Energi (kurang 52 L); konsumsi 15.483 L" },
   { date: "2026-12-04", mode: "FULL", issue: "Stock-in 15.000 L Genggam Energi; konsumsi melandai 11.491 L" },
   { date: "2026-12-05", mode: "FULL", issue: "Konsumsi terendah 8.244 L (47 rec, 45 unit)" },
@@ -412,9 +412,9 @@ const generateNarratives = () => {
     severity: "MEDIUM",
     title: `FR Excavator naik ke ${KPI.excFrHm} L/HM (dari ${prev.excFrHm} L/HM) — volume melonjak +75,7%`,
     why:
-      `Rata-rata FR Excavator tercatat ${KPI.excFrHm} L/HM (+12,2% vs ${prev.excFrHm} L/HM base week) dengan total 1.224,2 jam kerja dan volume 26.771 L (+75,7%). ` +
+      `Rata-rata FR Excavator tercatat ${KPI.excFrHm} L/HM (+12,0% vs ${prev.excFrHm} L/HM base week) dengan total 1.243,4 jam kerja dan volume 26.771 L (+75,7%). ` +
       `Kelas SY365H: EXC-026 (32,59 L/HM, 3.976 L — sedikit di atas batas normal 32), EXC-014 (29,81 L/HM, 3.720 L), EXC-020 (28,22 L/HM, 706 L), EXC-027 (27,21 L/HM, 1.790 L), EXC-029 (26,15 L/HM, 1.475 L). ` +
-      `2 Excavator baru mencatat First Refueling: EXC-011 (376 L, 2 Des) dan EXC-033 (295 L, 6 Des).`,
+      `EXC-011 kembali aktif normal (18,62 L/HM) dan EXC-033 mencatat First Refueling (295 L, 6 Des).`,
     impact:
       `Kenaikan FR wajar karena proporsi jam kerja kelas 360 (EXC-026 & EXC-014) meningkat tajam dan beban loading penuh di ETO/EFO. EXC-026 perlu inspeksi ringan karena 2 minggu berturut-turut >32 L/HM.`,
     actions: [
@@ -432,14 +432,14 @@ const generateNarratives = () => {
     severity: "INFO",
     title: `FR Dump Truck stabil di batas efisien ${KPI.dtFrHm} L/HM (normal 18–24; dari ${prev.dtFrHm} L/HM)`,
     why:
-      `FR Dump Truck berada di ${KPI.dtFrHm} L/HM (+4,4% vs ${prev.dtFrHm} L/HM base week) pada total 3.451 jam dan 63.143 L (+64,1%), dengan rasio jarak tempuh ${KPI.dtFrKm} L/KM (53.962 KM). ` +
+      `FR Dump Truck berada di ${KPI.dtFrHm} L/HM (+4,5% vs ${prev.dtFrHm} L/HM base week) pada total 3.468 jam dan 63.143 L (+64,1%), dengan rasio jarak tempuh ${KPI.dtFrKm} L/KM (53.962 KM). ` +
       `Unit efisien (min. 8 refuel): DT-025 (17,14 L/HM), DT-019 (17,19 L/HM), DT-022 (17,70 L/HM), DT-061 (17,72 L/HM). ` +
       `Unit Q4 tertinggi: DT-076 (21,64 L/HM), DT-066 (21,15 L/HM), DT-069 (20,73 L/HM). ` +
-      `Anomali tercatat: DT-023 HM_diff 46,2 jam (1 Des) dan 6 DT ber-FR <11 L/HM (DT-044 7,90; DT-017 8,34; DT-015 9,55; DT-011 10,22; DT-010 10,34; DT-008 10,63 L/HM).`,
+      `Anomali tercatat: 6 DT ber-FR <11 L/HM (DT-044 7,90; DT-017 8,34; DT-015 9,55; DT-011 10,22; DT-010 10,34; DT-008 10,63 L/HM).`,
     impact:
       `Kinerja DT sangat solid di tengah lonjakan volume +64%. Namun 6 unit dengan FR <11 L/HM berulang perlu dicek akurasi HM atau kemungkinan refuel yang tidak tercatat.`,
     actions: [
-      "Audit logsheet HM & refuel untuk 6 unit DT ber-FR <11 L/HM (DT-044, DT-017, DT-015, DT-011, DT-010, DT-008) dan DT-023",
+      "Audit logsheet HM & refuel untuk 6 unit DT ber-FR <11 L/HM (DT-044, DT-017, DT-015, DT-011, DT-010, DT-008)",
       "Coaching pengemudi unit Q4 di atas 21 L/HM (DT-076, DT-066)",
     ],
   });
@@ -1063,13 +1063,13 @@ function AnalysisPage() {
       icon: Clock,
       items: [
         {
-          task: "Audit logsheet HM & refuel 6 DT ber-FR <11 L/HM (DT-044, DT-017, DT-015, DT-011, DT-010, DT-008) dan DT-023",
-          why: "DT-023 mencatat HM_diff 46,2 jam (1 Des) dan 6 DT lain mencatat FR agregat 7,9–10,6 L/HM secara berulang",
+          task: "Audit logsheet HM & refuel 6 DT ber-FR <11 L/HM (DT-044, DT-017, DT-015, DT-011, DT-010, DT-008)",
+          why: "Keenam DT tersebut mencatat FR agregat 7,9–10,6 L/HM secara berulang sepanjang minggu",
           owner: "Fuel Station Ops",
         },
         {
-          task: "Inspeksi teknis EXC-026 (32,59 L/HM) dan catat baseline HM EXC-011 & EXC-033",
-          why: "EXC-026 melampaui batas normal 32 L/HM selama 2 minggu beruntun; EXC-011 & EXC-033 baru first refueling",
+          task: "Inspeksi teknis EXC-026 (32,59 L/HM) dan catat baseline HM EXC-033",
+          why: "EXC-026 melampaui batas normal 32 L/HM selama 2 minggu beruntun; EXC-033 baru first refueling pada 6 Des",
           owner: "Maintenance & Site Ops",
         },
       ],

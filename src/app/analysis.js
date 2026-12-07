@@ -171,9 +171,9 @@ export const KPI = {
   "fleetRatePrevGross": 8418.1,
   "fleetRateFleet": 13840.9,
   "fleetRatePrevFleet": 8400.3,
-  "dtFrHm": 18.19,
+  "dtFrHm": 18.21,
   "dtFrKm": 1.17,
-  "excFrHm": 21.56,
+  "excFrHm": 21.53,
   "currentStock": 35031.23,
   "runwayDaysLow": 2.0,
   "runwayDaysHigh": 2.5,
@@ -188,16 +188,16 @@ export const KPI = {
   "bpspNote": "BPSP loan CLOSED. Gross = as-recorded. Fleet = exclude interco (PT. MPS). HUB masuk Support."
 };
 export const EXECUTIVE = {
-  "headline": "Konsumsi melonjak agresif ke 96.953 L gross (+64,5% WoW vs 58.926 L) dan 96.887 L fleet (+64,8% WoW vs 58.802 L; rata-rata 13.841 L/hari, interco PT. MPS 67 L, HUB 0 L) seiring operasi puncak 70 unit aktif dengan 4 hari berturut-turut >15.400 L/hari (30 Nov–3 Des). Lonjakan dipimpin Dump Truck 63.143 L (+64,1%) dan Excavator 26.771 L (+75,7%), namun FR tetap terkendali di rentang normal: DT 18,19 L/HM (dari 17,43) dan EXC 21,56 L/HM (dari 19,22). Karena pasokan masuk dari vendor baru PT. Genggam Energi Berjaya hanya 50.948 L (3–4 Des), stok akhir turun −46.005 L ke 35.031 L — di bawah ROP 45.000 L dengan runway kritis ~2,5 hari (Risk HIGH).",
+  "headline": "Konsumsi melonjak agresif ke 96.953 L gross (+64,5% WoW vs 58.926 L) dan 96.887 L fleet (+64,8% WoW vs 58.802 L; rata-rata 13.841 L/hari, interco PT. MPS 67 L, HUB 0 L) seiring operasi puncak 70 unit aktif dengan 4 hari berturut-turut >15.400 L/hari (30 Nov–3 Des). Lonjakan dipimpin Dump Truck 63.143 L (+64,1%) dan Excavator 26.771 L (+75,7%), namun FR tetap terkendali di rentang normal: DT 18,21 L/HM (dari 17,43) dan EXC 21,53 L/HM (dari 19,22). Karena pasokan masuk dari vendor baru PT. Genggam Energi Berjaya hanya 50.948 L (3–4 Des), stok akhir turun −46.005 L ke 35.031 L — di bawah ROP 45.000 L dengan runway kritis ~2,5 hari (Risk HIGH).",
   "riskLevel": "HIGH",
   "keyPoints": [
     "🚨 Stok kritis 35.031 L (di bawah ROP 45.000 L, terendah 31.420 L pada 2 Des); runway hanya ~2,5 hari — butuh suplai segera ≥60.000 L",
     "🔥 Konsumsi fleet melonjak +64,8% WoW (96.887 L vs 58.802 L; 70 unit aktif), memuncak 16.991 L pada 2 Des",
-    "⚙️ Efisiensi terjaga di beban puncak: FR Dump Truck 18,19 L/HM (vs 17,43) & FR Excavator 21,56 L/HM (vs 19,22)",
-    "🆕 Vendor baru PT. Genggam Energi Berjaya (50.948 L, kurang 52 L belum diganti) & 2 EXC baru first refuel (EXC-011 & EXC-033)"
+    "⚙️ Efisiensi terjaga di beban puncak: FR Dump Truck 18,21 L/HM (vs 17,43) & FR Excavator 21,53 L/HM (vs 19,22)",
+    "🆕 Vendor baru PT. Genggam Energi Berjaya (50.948 L, kurang 52 L belum diganti) & EXC-033 first refuel (295 L, 6 Des)"
   ],
   "dtEfficiency": {
-    "avg": 18.19,
+    "avg": 18.21,
     "best": {
       "unit": "DT-025",
       "frHm": 17.14
@@ -627,8 +627,8 @@ export const WEEK_COMPARISON = {
     "interco": 66.6,
     "dtQty": 63143.3,
     "excQty": 26771.0,
-    "dtFrHm": 18.19,
-    "excFrHm": 21.56,
+    "dtFrHm": 18.21,
+    "excFrHm": 21.53,
     "bpspRepay": 0
   },
   "deltas": {
@@ -642,8 +642,8 @@ export const WEEK_COMPARISON = {
     "supp": -4.69,
     "dtQty": 64.06,
     "excQty": 75.69,
-    "dtFrHm": 4.36,
-    "excFrHm": 12.17
+    "dtFrHm": 4.48,
+    "excFrHm": 12.02
   }
 };
 export const DOW_COMPARISON = [
@@ -803,7 +803,7 @@ export const DAILY_FLEET_TREND = [
     "excQty": 3575.0,
     "dtUnits": 30,
     "excUnits": 10,
-    "dtFrHm": 19.81,
+    "dtFrHm": 19.85,
     "excFrHm": 21.4
   },
   {
@@ -816,7 +816,7 @@ export const DAILY_FLEET_TREND = [
     "dtUnits": 28,
     "excUnits": 12,
     "dtFrHm": 20.44,
-    "excFrHm": 22.47
+    "excFrHm": 22.2
   },
   {
     "date": "3/12",
@@ -2093,7 +2093,7 @@ export const DT_SCORECARD = [
     "hmTotal": 119.1,
     "kmTotal": 1997.0,
     "firstRefuel": false,
-    "percentile": 54.0,
+    "percentile": 51.0,
     "quartile": "Q3"
   },
   {
@@ -2129,7 +2129,7 @@ export const DT_SCORECARD = [
     "hmTotal": 116.0,
     "kmTotal": 1983.0,
     "firstRefuel": false,
-    "percentile": 49.0,
+    "percentile": 46.0,
     "quartile": "Q2"
   },
   {
@@ -2141,7 +2141,7 @@ export const DT_SCORECARD = [
     "hmTotal": 115.9,
     "kmTotal": 1972.0,
     "firstRefuel": false,
-    "percentile": 46.0,
+    "percentile": 43.0,
     "quartile": "Q2"
   },
   {
@@ -2153,7 +2153,7 @@ export const DT_SCORECARD = [
     "hmTotal": 113.6,
     "kmTotal": 1885.0,
     "firstRefuel": false,
-    "percentile": 57.0,
+    "percentile": 54.0,
     "quartile": "Q3"
   },
   {
@@ -2165,7 +2165,7 @@ export const DT_SCORECARD = [
     "hmTotal": 120.8,
     "kmTotal": 1791.0,
     "firstRefuel": false,
-    "percentile": 31.0,
+    "percentile": 29.0,
     "quartile": "Q2"
   },
   {
@@ -2201,7 +2201,7 @@ export const DT_SCORECARD = [
     "hmTotal": 117.0,
     "kmTotal": 1755.0,
     "firstRefuel": false,
-    "percentile": 29.0,
+    "percentile": 26.0,
     "quartile": "Q2"
   },
   {
@@ -2213,7 +2213,7 @@ export const DT_SCORECARD = [
     "hmTotal": 112.8,
     "kmTotal": 1821.0,
     "firstRefuel": false,
-    "percentile": 40.0,
+    "percentile": 37.0,
     "quartile": "Q2"
   },
   {
@@ -2225,7 +2225,7 @@ export const DT_SCORECARD = [
     "hmTotal": 112.4,
     "kmTotal": 1733.0,
     "firstRefuel": false,
-    "percentile": 37.0,
+    "percentile": 34.0,
     "quartile": "Q2"
   },
   {
@@ -2237,8 +2237,8 @@ export const DT_SCORECARD = [
     "hmTotal": 116.9,
     "kmTotal": 1723.0,
     "firstRefuel": false,
-    "percentile": 26.0,
-    "quartile": "Q2"
+    "percentile": 23.0,
+    "quartile": "Q1 (Efisien)"
   },
   {
     "unit": "DT-028",
@@ -2273,7 +2273,7 @@ export const DT_SCORECARD = [
     "hmTotal": 103.3,
     "kmTotal": 1628.0,
     "firstRefuel": false,
-    "percentile": 43.0,
+    "percentile": 40.0,
     "quartile": "Q2"
   },
   {
@@ -2285,8 +2285,8 @@ export const DT_SCORECARD = [
     "hmTotal": 102.2,
     "kmTotal": 1679.0,
     "firstRefuel": false,
-    "percentile": 51.0,
-    "quartile": "Q3"
+    "percentile": 49.0,
+    "quartile": "Q2"
   },
   {
     "unit": "DT-025",
@@ -2297,7 +2297,7 @@ export const DT_SCORECARD = [
     "hmTotal": 110.4,
     "kmTotal": 1654.0,
     "firstRefuel": false,
-    "percentile": 23.0,
+    "percentile": 20.0,
     "quartile": "Q1 (Efisien)"
   },
   {
@@ -2309,7 +2309,7 @@ export const DT_SCORECARD = [
     "hmTotal": 104.9,
     "kmTotal": 1628.0,
     "firstRefuel": false,
-    "percentile": 34.0,
+    "percentile": 31.0,
     "quartile": "Q2"
   },
   {
@@ -2321,7 +2321,7 @@ export const DT_SCORECARD = [
     "hmTotal": 96.9,
     "kmTotal": 1516.0,
     "firstRefuel": false,
-    "percentile": 60.0,
+    "percentile": 57.0,
     "quartile": "Q3"
   },
   {
@@ -2350,15 +2350,15 @@ export const DT_SCORECARD = [
   },
   {
     "unit": "DT-023",
-    "frHm": 16.7,
+    "frHm": 19.09,
     "frKm": 0.63,
     "fuel": 645.0,
     "records": 2,
-    "hmTotal": 16.7,
+    "hmTotal": 33.8,
     "kmTotal": 1017.0,
     "firstRefuel": false,
-    "percentile": 20.0,
-    "quartile": "Q1 (Efisien)"
+    "percentile": 63.0,
+    "quartile": "Q3"
   },
   {
     "unit": "DT-011",
@@ -2431,7 +2431,7 @@ export const EXC_SCORECARD = [
     "records": 12,
     "hmTotal": 124.8,
     "firstRefuel": false,
-    "percentile": 93.0,
+    "percentile": 94.0,
     "quartile": "Q4 (Boros)"
   },
   {
@@ -2443,7 +2443,7 @@ export const EXC_SCORECARD = [
     "records": 10,
     "hmTotal": 111.8,
     "firstRefuel": false,
-    "percentile": 40.0,
+    "percentile": 38.0,
     "quartile": "Q2"
   },
   {
@@ -2455,8 +2455,8 @@ export const EXC_SCORECARD = [
     "records": 12,
     "hmTotal": 114.2,
     "firstRefuel": false,
-    "percentile": 27.0,
-    "quartile": "Q2"
+    "percentile": 25.0,
+    "quartile": "Q1 (Efisien)"
   },
   {
     "unit": "EXC-030",
@@ -2467,7 +2467,7 @@ export const EXC_SCORECARD = [
     "records": 10,
     "hmTotal": 102.8,
     "firstRefuel": false,
-    "percentile": 60.0,
+    "percentile": 56.0,
     "quartile": "Q3"
   },
   {
@@ -2479,7 +2479,7 @@ export const EXC_SCORECARD = [
     "records": 10,
     "hmTotal": 98.1,
     "firstRefuel": false,
-    "percentile": 67.0,
+    "percentile": 69.0,
     "quartile": "Q3"
   },
   {
@@ -2491,7 +2491,7 @@ export const EXC_SCORECARD = [
     "records": 6,
     "hmTotal": 65.8,
     "firstRefuel": false,
-    "percentile": 80.0,
+    "percentile": 81.0,
     "quartile": "Q4 (Boros)"
   },
   {
@@ -2503,8 +2503,8 @@ export const EXC_SCORECARD = [
     "records": 9,
     "hmTotal": 89.0,
     "firstRefuel": false,
-    "percentile": 53.0,
-    "quartile": "Q3"
+    "percentile": 50.0,
+    "quartile": "Q2"
   },
   {
     "unit": "EXC-029",
@@ -2515,7 +2515,7 @@ export const EXC_SCORECARD = [
     "records": 5,
     "hmTotal": 56.4,
     "firstRefuel": false,
-    "percentile": 73.0,
+    "percentile": 75.0,
     "quartile": "Q3"
   },
   {
@@ -2527,7 +2527,7 @@ export const EXC_SCORECARD = [
     "records": 8,
     "hmTotal": 80.9,
     "firstRefuel": false,
-    "percentile": 33.0,
+    "percentile": 31.0,
     "quartile": "Q2"
   },
   {
@@ -2539,7 +2539,7 @@ export const EXC_SCORECARD = [
     "records": 6,
     "hmTotal": 59.1,
     "firstRefuel": false,
-    "percentile": 47.0,
+    "percentile": 44.0,
     "quartile": "Q2"
   },
   {
@@ -2551,7 +2551,7 @@ export const EXC_SCORECARD = [
     "records": 5,
     "hmTotal": 64.9,
     "firstRefuel": false,
-    "percentile": 7.0,
+    "percentile": 6.0,
     "quartile": "Q1 (Efisien)"
   },
   {
@@ -2563,7 +2563,7 @@ export const EXC_SCORECARD = [
     "records": 6,
     "hmTotal": 52.7,
     "firstRefuel": false,
-    "percentile": 20.0,
+    "percentile": 19.0,
     "quartile": "Q1 (Efisien)"
   },
   {
@@ -2575,7 +2575,7 @@ export const EXC_SCORECARD = [
     "records": 3,
     "hmTotal": 49.0,
     "firstRefuel": false,
-    "percentile": 13.0,
+    "percentile": 12.0,
     "quartile": "Q1 (Efisien)"
   },
   {
@@ -2587,20 +2587,20 @@ export const EXC_SCORECARD = [
     "records": 2,
     "hmTotal": 25.0,
     "firstRefuel": false,
-    "percentile": 87.0,
+    "percentile": 88.0,
     "quartile": "Q4 (Boros)"
   },
   {
     "unit": "EXC-011",
     "model": "XE215C",
-    "frHm": 15.57,
+    "frHm": 18.62,
     "frKm": 0,
     "fuel": 471.0,
     "records": 2,
-    "hmTotal": 6.1,
-    "firstRefuel": true,
-    "percentile": 100,
-    "quartile": "Q4 (Boros)"
+    "hmTotal": 25.3,
+    "firstRefuel": false,
+    "percentile": 62.0,
+    "quartile": "Q3"
   },
   {
     "unit": "EXC-033",
@@ -2877,18 +2877,18 @@ export const ANOMALIES = [
   {
     "id": "ANO-04",
     "type": "UNIT",
-    "unit": "EXC-011 / EXC-033",
-    "date": "2 & 6 Des",
-    "issue": "2 Excavator mencatat First Refueling: EXC-011 (376 L pada 2 Des di ETO, HM_diff 3.074,7 jam — dikecualikan dari FR) dan EXC-033 (295 L pada 6 Des di EFO, HM_diff 1,4 jam → FR 210,7 L/HM, dikecualikan dari kuartil normal).",
+    "unit": "EXC-033",
+    "date": "6 Des",
+    "issue": "Unit Excavator EXC-033 mencatat First Refueling pada 6 Des di EFO (295 L, HM_diff 1,4 jam → FR 210,7 L/HM; dikecualikan dari kuartil normal). Catatan: HM EXC-011 (2 Des) telah diperbaiki sehingga FR-nya kini normal di 18,62 L/HM.",
     "severity": "INFO",
     "status": "CLOSED"
   },
   {
     "id": "ANO-05",
     "type": "UNIT",
-    "unit": "DT-023 / DT-044 / DT-017 / DT-015 / DT-011 / DT-010",
+    "unit": "DT-044 / DT-017 / DT-015 / DT-011 / DT-010 / DT-008",
     "date": "30 Nov–6 Des",
-    "issue": "DT-023 mencatat HM_diff 46,2 jam (366,3 L, 1 Des). Selain itu 6 DT mencatat FR agregat rendah <11 L/HM (DT-044 7,90; DT-017 8,34; DT-015 9,55; DT-011 10,22; DT-010 10,34; DT-008 10,63 L/HM) — indikasi missed-refuel atau beda kalibrasi HM.",
+    "issue": "6 DT mencatat FR agregat rendah <11 L/HM (DT-044 7,90; DT-017 8,34; DT-015 9,55; DT-011 10,22; DT-010 10,34; DT-008 10,63 L/HM) — indikasi missed-refuel atau beda kalibrasi HM. Catatan: HM DT-023 (1 Des) telah diperbaiki sehingga FR-nya kini normal di 19,09 L/HM.",
     "severity": "MEDIUM",
     "status": "OPEN"
   },
@@ -2925,7 +2925,7 @@ export const DATA_QUALITY = {
   "missingHM": 0,
   "missingKM": 0,
   "zeroOrNegHM": 17,
-  "hmOver50": 3,
+  "hmOver50": 2,
   "zeroOrNegKM": 156,
   "missingOperator": 0,
   "missingLocation": 0,
