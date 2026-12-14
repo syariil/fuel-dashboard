@@ -175,8 +175,8 @@ export const KPI = {
   "dtFrKm": 1.183,
   "excFrHm": 20.08,
   "currentStock": 14147.27,
-  "runwayDaysLow": 0.7,
-  "runwayDaysHigh": 0.9,
+  "runwayDaysLow": 1.1,
+  "runwayDaysHigh": 1.2,
   "fullOpsAvg": 12507.3,
   "activeDaysCurr": 7,
   "activeDaysPrev": 7,
@@ -188,10 +188,10 @@ export const KPI = {
   "bpspNote": "BPSP loan CLOSED. Gross = as-recorded. Fleet = exclude interco (PT. MPS). HUB masuk Support."
 };
 export const EXECUTIVE = {
-  "headline": "Konsumsi gross ledger dan fleet operasional identik di 87.551 L (−9,7% gross / −9,6% fleet WoW vs 96.887 L base week; rata-rata 12.507 L/hari, 71 unit aktif, interco 0 L, HUB 680 L masuk Support). Meski efisiensi armada membaik di kedua lini — FR Dump Truck turun ke 17,31 L/HM (dari 18,21) dan FR Excavator turun ke 20,08 L/HM (dari 21,53) — kondisi persediaan berada pada status DARURAT: pasokan 64.052 L (Central Oil 40.000 L & Genggam Energi 24.052 L) jauh di bawah konsumsi, menyeret stok akhir ke 14.147 L (terendah 8.332 L pada 10 Des) dengan runway < 1 hari (~0,9 hari, Risk HIGH).",
+  "headline": "Konsumsi gross ledger dan fleet operasional identik di 87.551 L (−9,7% gross / −9,6% fleet WoW vs 96.887 L base week; rata-rata 12.507 L/hari, 71 unit aktif, interco 0 L, HUB 680 L masuk Support). Meski efisiensi armada membaik di kedua lini — FR Dump Truck turun ke 17,31 L/HM (dari 18,21) dan FR Excavator turun ke 20,08 L/HM (dari 21,53) — kondisi persediaan berada pada status DARURAT: pasokan 64.052 L (Central Oil 40.000 L & Genggam Energi 24.052 L) jauh di bawah konsumsi, menyeret stok akhir ke 14.147 L (terendah 8.332 L pada 10 Des) dengan runway 1.2 Hari (RiskHIGH).",
   "riskLevel": "HIGH",
   "keyPoints": [
-    "🚨 DARURAT STOK: EOD 14.147 L (sempat 8.332 L pada 10 Des), runway hanya ~0,9 hari — wajib pasokan segera ≥ 80.000 L",
+    "🚨 DARURAT STOK: EOD 14.147 L (sempat 8.332 L pada 10 Des), 1-1.2nya ~0,9 hari — wajib pasokan segera ≥ 80.000 L",
     "🔥 Beban masih tinggi: 87.551 L (−9,6% WoW, 71 unit aktif), rekor harian 18.218 L (7 Des) & sempat drop 4.775 L (11 Des)",
     "✅ Efisiensi membaik di semua lini: FR Dump Truck 17,31 L/HM (vs 18,21) & FR Excavator 20,08 L/HM (vs 21,53; EXC-026 normal)",
     "📦 Suplai 64.052 L dari 2 vendor (Central Oil 40k + Genggam Energi 24.052 L termasuk ganti kurang 52 L tgl 3 Des)"
@@ -2861,7 +2861,7 @@ export const ANOMALIES = [
     "type": "STOCK",
     "unit": "STOCK SITE BPSP",
     "date": "7–13 Des",
-    "issue": "DARURAT STOK: Saldo EOD anjlok ke titik terendah 8.332 L pada 10 Des dan ditutup di 14.147 L pada 13 Des (−23.499 L net change). Sepanjang minggu stok selalu di bawah ROP 45.000 L dengan runway kritis hanya ~0,9 hari @ konsumsi 12.507 L/hari.",
+    "issue": "DARURAT STOK: Saldo EOD anjlok ke titik terendah 8.332 L pada 10 Des dan ditutup di 14.147 L pada 13 Des (−23.499 L net change). Sepanjang minggu stok selalu di bawah ROP 45.000 L dengan runway kritis hanya 1.2 hari @ konsumsi 12.507 L/hari.",
     "severity": "HIGH",
     "status": "OPEN"
   },
