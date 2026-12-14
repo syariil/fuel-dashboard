@@ -113,7 +113,7 @@ const DAILY_ISSUES = [
   { date: "2026-12-10", mode: "FULL", issue: "Tanpa stock-in; konsumsi 16.331 L (HUB 460 L); stok kritis terendah 8.332 L" },
   { date: "2026-12-11", mode: "FULL", issue: "Konsumsi drop ke 4.775 L (27 unit); Stock-in 20.000 L Central Oil" },
   { date: "2026-12-12", mode: "FULL", issue: "Stock-in 10.000 L Central Oil; konsumsi 8.322 L (HUB 220 L)" },
-  { date: "2026-12-13", mode: "FULL", issue: "Tanpa stock-in; konsumsi naik ke 13.703 L; stok akhir darurat 11.532 L (runway <1 hari)" },
+  { date: "2026-12-13", mode: "FULL", issue: "Tanpa stock-in; konsumsi naik ke 13.703 L; stok akhir darurat 14.147 L (runway <1 hari)" },
 ];
 
 /* ─────────────────────────── HELPERS ─────────────────────────── */
@@ -797,7 +797,7 @@ function ExecutivePage() {
           })}
         </div>
         <p className="text-[11px] text-slate-500 mt-3 italic">
-          Catatan: Seluruh hari operasional periode 7–13 Des berstatus FULL. Stok berada di bawah ROP sepanjang minggu (terendah 8.332 L pada 10 Des, ditutup 11.532 L pada 13 Des) sehingga memicu penurunan konsumsi sementara pada 11 Des.
+          Catatan: Seluruh hari operasional periode 7–13 Des berstatus FULL. Stok berada di bawah ROP sepanjang minggu (terendah 8.332 L pada 10 Des, ditutup 14.147 L pada 13 Des) sehingga memicu penurunan konsumsi sementara pada 11 Des.
         </p>
       </Card>
 
@@ -1043,7 +1043,7 @@ function AnalysisPage() {
       items: [
         {
           task: "Eksekusi pengiriman darurat solar ≥ 80.000 L dalam 24 jam (multi-vendor)",
-          why: "Stok akhir 11.532 L (terendah 8.332 L pada 10 Des), runway hanya ~0,9 hari @ 12.507 L/hari — risiko stop operasi sangat tinggi",
+          why: "Stok akhir 14.147 L (terendah 8.332 L pada 10 Des), runway hanya ~0,9 hari @ 12.507 L/hari — risiko stop operasi sangat tinggi",
           owner: "Supply Chain & Procurement",
         },
         {
