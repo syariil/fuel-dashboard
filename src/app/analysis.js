@@ -1,7 +1,7 @@
 // AUTO-GENERATED — Analisis Fuel Site BPSP
-// Source: fuel.xlsx stock-out + stock-in (verified 2026-12-07)
-// Base week (prev): 2026-11-23 → 2026-11-29 (23–29 Nov)
-// Curr week (new):  2026-11-30 → 2026-12-06 (30 Nov–6 Des)
+// Source: fuel.xlsx stock-out + stock-in (verified 2026-12-14)
+// Base week (prev): 2026-11-30 → 2026-12-06 (30 Nov–6 Des)
+// Curr week (new):  2026-12-07 → 2026-12-13 (7–13 Des)
 //
 // DEFINISI METRIK (konsisten di seluruh file):
 //   GROSS  = semua transaksi stock-out (termasuk MPS / KFM)
@@ -31,14 +31,14 @@ export const C = {
 };
 
 export const COMPANY = "PT Tempopress Mining Indonesia";
-export const WEEK_NEW = "30 Nov–6 Des";
-export const WEEK_PREV = "23–29 Nov";
-export const PERIOD_START = "2026-11-30";
-export const PERIOD_END = "2026-12-06";
-export const PERIOD_PREV_START = "2026-11-23";
-export const PERIOD_PREV_END = "2026-11-29";
-export const PERIOD_CURR_START = "2026-11-30";
-export const PERIOD_CURR_END = "2026-12-06";
+export const WEEK_NEW = "7–13 Des";
+export const WEEK_PREV = "30 Nov–6 Des";
+export const PERIOD_START = "2026-12-07";
+export const PERIOD_END = "2026-12-13";
+export const PERIOD_PREV_START = "2026-11-30";
+export const PERIOD_PREV_END = "2026-12-06";
+export const PERIOD_CURR_START = "2026-12-07";
+export const PERIOD_CURR_END = "2026-12-13";
 
 export const FR_THRESHOLD = {
   "DT_NORMAL_MIN": 18,
@@ -51,41 +51,6 @@ export const FR_THRESHOLD = {
   "EXC_215_NORMAL_MAX": 22
 };
 export const OPERATIONAL_MODE = [
-  {
-    "isoDate": "2026-11-23",
-    "mode": "FULL",
-    "note": ""
-  },
-  {
-    "isoDate": "2026-11-24",
-    "mode": "FULL",
-    "note": ""
-  },
-  {
-    "isoDate": "2026-11-25",
-    "mode": "FULL",
-    "note": ""
-  },
-  {
-    "isoDate": "2026-11-26",
-    "mode": "FULL",
-    "note": ""
-  },
-  {
-    "isoDate": "2026-11-27",
-    "mode": "FULL",
-    "note": ""
-  },
-  {
-    "isoDate": "2026-11-28",
-    "mode": "FULL",
-    "note": ""
-  },
-  {
-    "isoDate": "2026-11-29",
-    "mode": "FULL",
-    "note": ""
-  },
   {
     "isoDate": "2026-11-30",
     "mode": "FULL",
@@ -118,6 +83,41 @@ export const OPERATIONAL_MODE = [
   },
   {
     "isoDate": "2026-12-06",
+    "mode": "FULL",
+    "note": ""
+  },
+  {
+    "isoDate": "2026-12-07",
+    "mode": "FULL",
+    "note": ""
+  },
+  {
+    "isoDate": "2026-12-08",
+    "mode": "FULL",
+    "note": ""
+  },
+  {
+    "isoDate": "2026-12-09",
+    "mode": "FULL",
+    "note": ""
+  },
+  {
+    "isoDate": "2026-12-10",
+    "mode": "FULL",
+    "note": ""
+  },
+  {
+    "isoDate": "2026-12-11",
+    "mode": "FULL",
+    "note": ""
+  },
+  {
+    "isoDate": "2026-12-12",
+    "mode": "FULL",
+    "note": ""
+  },
+  {
+    "isoDate": "2026-12-13",
     "mode": "FULL",
     "note": ""
   }
@@ -158,53 +158,53 @@ export const EXCLUDE_FROM_FLEET = [
 ];
 
 export const KPI = {
-  "totalWeekGross": 96953.07,
-  "totalPrevWeekGross": 58926.48,
-  "wowGross": 64.53,
-  "totalWeekFleet": 96886.5,
-  "totalPrevWeekFleet": 58802.44,
-  "wowFleet": 64.77,
-  "totalWeekNet": 96886.5,
-  "totalPrevWeekNet": 58802.44,
-  "wowNet": 64.77,
-  "fleetRateGross": 13850.4,
-  "fleetRatePrevGross": 8418.1,
-  "fleetRateFleet": 13840.9,
-  "fleetRatePrevFleet": 8400.3,
-  "dtFrHm": 18.21,
-  "dtFrKm": 1.17,
-  "excFrHm": 21.53,
-  "currentStock": 35031.23,
-  "runwayDaysLow": 2.0,
-  "runwayDaysHigh": 2.5,
-  "fullOpsAvg": 13840.9,
+  "totalWeekGross": 87551.03,
+  "totalPrevWeekGross": 96953.07,
+  "wowGross": -9.7,
+  "totalWeekFleet": 87551.03,
+  "totalPrevWeekFleet": 96886.5,
+  "wowFleet": -9.64,
+  "totalWeekNet": 87551.03,
+  "totalPrevWeekNet": 96886.5,
+  "wowNet": -9.64,
+  "fleetRateGross": 12507.3,
+  "fleetRatePrevGross": 13850.4,
+  "fleetRateFleet": 12507.3,
+  "fleetRatePrevFleet": 13840.9,
+  "dtFrHm": 17.31,
+  "dtFrKm": 1.183,
+  "excFrHm": 20.08,
+  "currentStock": 11532.2,
+  "runwayDaysLow": 0.7,
+  "runwayDaysHigh": 0.9,
+  "fullOpsAvg": 12507.3,
   "activeDaysCurr": 7,
   "activeDaysPrev": 7,
-  "activeUnitsCurr": 70,
-  "activeUnitsPrev": 65,
-  "recordsCurr": 486,
-  "recordsPrev": 306,
+  "activeUnitsCurr": 71,
+  "activeUnitsPrev": 70,
+  "recordsCurr": 452,
+  "recordsPrev": 486,
   "estCostIdr": 0,
   "bpspNote": "BPSP loan CLOSED. Gross = as-recorded. Fleet = exclude interco (PT. MPS). HUB masuk Support."
 };
 export const EXECUTIVE = {
-  "headline": "Konsumsi melonjak agresif ke 96.953 L gross (+64,5% WoW vs 58.926 L) dan 96.887 L fleet (+64,8% WoW vs 58.802 L; rata-rata 13.841 L/hari, interco PT. MPS 67 L, HUB 0 L) seiring operasi puncak 70 unit aktif dengan 4 hari berturut-turut >15.400 L/hari (30 Nov–3 Des). Lonjakan dipimpin Dump Truck 63.143 L (+64,1%) dan Excavator 26.771 L (+75,7%), namun FR tetap terkendali di rentang normal: DT 18,21 L/HM (dari 17,43) dan EXC 21,53 L/HM (dari 19,22). Karena pasokan masuk dari vendor baru PT. Genggam Energi Berjaya hanya 50.948 L (3–4 Des), stok akhir turun −46.005 L ke 35.031 L — di bawah ROP 45.000 L dengan runway kritis ~2,5 hari (Risk HIGH).",
+  "headline": "Konsumsi gross ledger dan fleet operasional identik di 87.551 L (−9,7% gross / −9,6% fleet WoW vs 96.887 L base week; rata-rata 12.507 L/hari, 71 unit aktif, interco 0 L, HUB 680 L masuk Support). Meski efisiensi armada membaik di kedua lini — FR Dump Truck turun ke 17,31 L/HM (dari 18,21) dan FR Excavator turun ke 20,08 L/HM (dari 21,53) — kondisi persediaan berada pada status DARURAT: pasokan 64.052 L (Central Oil 40.000 L & Genggam Energi 24.052 L) jauh di bawah konsumsi, menyeret stok akhir ke 11.532 L (terendah 8.332 L pada 10 Des) dengan runway < 1 hari (~0,9 hari, Risk HIGH).",
   "riskLevel": "HIGH",
   "keyPoints": [
-    "🚨 Stok kritis 35.031 L (di bawah ROP 45.000 L, terendah 31.420 L pada 2 Des); runway hanya ~2,5 hari — butuh suplai segera ≥60.000 L",
-    "🔥 Konsumsi fleet melonjak +64,8% WoW (96.887 L vs 58.802 L; 70 unit aktif), memuncak 16.991 L pada 2 Des",
-    "⚙️ Efisiensi terjaga di beban puncak: FR Dump Truck 18,21 L/HM (vs 17,43) & FR Excavator 21,53 L/HM (vs 19,22)",
-    "🆕 Vendor baru PT. Genggam Energi Berjaya (50.948 L, kurang 52 L belum diganti) & EXC-033 first refuel (295 L, 6 Des)"
+    "🚨 DARURAT STOK: EOD 11.532 L (sempat 8.332 L pada 10 Des), runway hanya ~0,9 hari — wajib pasokan segera ≥ 80.000 L",
+    "🔥 Beban masih tinggi: 87.551 L (−9,6% WoW, 71 unit aktif), rekor harian 18.218 L (7 Des) & sempat drop 4.775 L (11 Des)",
+    "✅ Efisiensi membaik di semua lini: FR Dump Truck 17,31 L/HM (vs 18,21) & FR Excavator 20,08 L/HM (vs 21,53; EXC-026 normal)",
+    "📦 Suplai 64.052 L dari 2 vendor (Central Oil 40k + Genggam Energi 24.052 L termasuk ganti kurang 52 L tgl 3 Des)"
   ],
   "dtEfficiency": {
-    "avg": 18.21,
+    "avg": 17.31,
     "best": {
-      "unit": "DT-025",
-      "frHm": 17.14
+      "unit": "DT-072",
+      "frHm": 16.43
     },
     "worst": {
-      "unit": "DT-076",
-      "frHm": 21.64
+      "unit": "DT-023",
+      "frHm": 21.37
     }
   },
   "costEstimate": {
@@ -215,123 +215,11 @@ export const EXECUTIVE = {
 };
 export const DAILY = [
   {
-    "date": "23/11",
-    "isoDate": "2026-11-23",
-    "day": "Sen",
-    "dayIdx": 0,
-    "week": "prev",
-    "prod": 16332.4,
-    "mhr": 808.9,
-    "supp": 122.1,
-    "interco": 0.0,
-    "total": 17263.4,
-    "fleet": 17263.4,
-    "records": 87,
-    "units": 54,
-    "mode": "FULL"
-  },
-  {
-    "date": "24/11",
-    "isoDate": "2026-11-24",
-    "day": "Sel",
-    "dayIdx": 1,
-    "week": "prev",
-    "prod": 7726.8,
-    "mhr": 155.0,
-    "supp": 242.0,
-    "interco": 0.0,
-    "total": 8123.9,
-    "fleet": 8123.8,
-    "records": 44,
-    "units": 41,
-    "mode": "FULL"
-  },
-  {
-    "date": "25/11",
-    "isoDate": "2026-11-25",
-    "day": "Rab",
-    "dayIdx": 2,
-    "week": "prev",
-    "prod": 5699.5,
-    "mhr": 578.5,
-    "supp": 0.0,
-    "interco": 69.6,
-    "total": 6347.5,
-    "fleet": 6278.0,
-    "records": 29,
-    "units": 29,
-    "mode": "FULL"
-  },
-  {
-    "date": "26/11",
-    "isoDate": "2026-11-26",
-    "day": "Kam",
-    "dayIdx": 3,
-    "week": "prev",
-    "prod": 4743.3,
-    "mhr": 557.8,
-    "supp": 511.2,
-    "interco": 54.5,
-    "total": 5866.8,
-    "fleet": 5812.3,
-    "records": 33,
-    "units": 31,
-    "mode": "FULL"
-  },
-  {
-    "date": "27/11",
-    "isoDate": "2026-11-27",
-    "day": "Jum",
-    "dayIdx": 4,
-    "week": "prev",
-    "prod": 808.1,
-    "mhr": 228.0,
-    "supp": 223.4,
-    "interco": 0.0,
-    "total": 1259.5,
-    "fleet": 1259.5,
-    "records": 11,
-    "units": 11,
-    "mode": "FULL"
-  },
-  {
-    "date": "28/11",
-    "isoDate": "2026-11-28",
-    "day": "Sab",
-    "dayIdx": 5,
-    "week": "prev",
-    "prod": 6622.0,
-    "mhr": 680.4,
-    "supp": 121.7,
-    "interco": 0.0,
-    "total": 7424.1,
-    "fleet": 7424.1,
-    "records": 44,
-    "units": 42,
-    "mode": "FULL"
-  },
-  {
-    "date": "29/11",
-    "isoDate": "2026-11-29",
-    "day": "Min",
-    "dayIdx": 6,
-    "week": "prev",
-    "prod": 11794.8,
-    "mhr": 524.7,
-    "supp": 321.7,
-    "interco": 0.0,
-    "total": 12641.2,
-    "fleet": 12641.2,
-    "records": 58,
-    "units": 51,
-    "mode": "FULL"
-  },
-  {
     "date": "30/11",
     "isoDate": "2026-11-30",
     "day": "Sen",
     "dayIdx": 0,
-    "week": "curr",
+    "week": "prev",
     "prod": 14639.6,
     "mhr": 976.9,
     "supp": 254.2,
@@ -347,7 +235,7 @@ export const DAILY = [
     "isoDate": "2026-12-01",
     "day": "Sel",
     "dayIdx": 1,
-    "week": "curr",
+    "week": "prev",
     "prod": 15927.9,
     "mhr": 508.5,
     "supp": 251.6,
@@ -363,7 +251,7 @@ export const DAILY = [
     "isoDate": "2026-12-02",
     "day": "Rab",
     "dayIdx": 2,
-    "week": "curr",
+    "week": "prev",
     "prod": 16015.6,
     "mhr": 681.3,
     "supp": 293.9,
@@ -379,7 +267,7 @@ export const DAILY = [
     "isoDate": "2026-12-03",
     "day": "Kam",
     "dayIdx": 3,
-    "week": "curr",
+    "week": "prev",
     "prod": 14247.4,
     "mhr": 1017.4,
     "supp": 217.7,
@@ -395,7 +283,7 @@ export const DAILY = [
     "isoDate": "2026-12-04",
     "day": "Jum",
     "dayIdx": 4,
-    "week": "curr",
+    "week": "prev",
     "prod": 10571.0,
     "mhr": 736.8,
     "supp": 183.2,
@@ -411,7 +299,7 @@ export const DAILY = [
     "isoDate": "2026-12-05",
     "day": "Sab",
     "dayIdx": 5,
-    "week": "curr",
+    "week": "prev",
     "prod": 7474.4,
     "mhr": 662.2,
     "supp": 107.8,
@@ -427,7 +315,7 @@ export const DAILY = [
     "isoDate": "2026-12-06",
     "day": "Min",
     "dayIdx": 6,
-    "week": "curr",
+    "week": "prev",
     "prod": 11038.6,
     "mhr": 919.2,
     "supp": 161.4,
@@ -437,182 +325,275 @@ export const DAILY = [
     "records": 64,
     "units": 52,
     "mode": "FULL"
+  },
+  {
+    "date": "7/12",
+    "isoDate": "2026-12-07",
+    "day": "Sen",
+    "dayIdx": 0,
+    "week": "curr",
+    "prod": 16989.3,
+    "mhr": 979.3,
+    "supp": 249.6,
+    "interco": 0.0,
+    "total": 18218.1,
+    "fleet": 18218.2,
+    "records": 96,
+    "units": 59,
+    "mode": "FULL"
+  },
+  {
+    "date": "8/12",
+    "isoDate": "2026-12-08",
+    "day": "Sel",
+    "dayIdx": 1,
+    "week": "curr",
+    "prod": 12407.9,
+    "mhr": 475.1,
+    "supp": 306.0,
+    "interco": 0.0,
+    "total": 13189.0,
+    "fleet": 13189.0,
+    "records": 59,
+    "units": 50,
+    "mode": "FULL"
+  },
+  {
+    "date": "9/12",
+    "isoDate": "2026-12-09",
+    "day": "Rab",
+    "dayIdx": 2,
+    "week": "curr",
+    "prod": 11420.8,
+    "mhr": 1400.6,
+    "supp": 190.8,
+    "interco": 0.0,
+    "total": 13012.2,
+    "fleet": 13012.2,
+    "records": 63,
+    "units": 53,
+    "mode": "FULL"
+  },
+  {
+    "date": "10/12",
+    "isoDate": "2026-12-10",
+    "day": "Kam",
+    "dayIdx": 3,
+    "week": "curr",
+    "prod": 14770.0,
+    "mhr": 770.5,
+    "supp": 790.8,
+    "interco": 0.0,
+    "total": 16331.4,
+    "fleet": 16331.3,
+    "records": 83,
+    "units": 56,
+    "mode": "FULL"
+  },
+  {
+    "date": "11/12",
+    "isoDate": "2026-12-11",
+    "day": "Jum",
+    "dayIdx": 4,
+    "week": "curr",
+    "prod": 4119.8,
+    "mhr": 616.7,
+    "supp": 38.6,
+    "interco": 0.0,
+    "total": 4775.2,
+    "fleet": 4775.1,
+    "records": 27,
+    "units": 27,
+    "mode": "FULL"
+  },
+  {
+    "date": "12/12",
+    "isoDate": "2026-12-12",
+    "day": "Sab",
+    "dayIdx": 5,
+    "week": "curr",
+    "prod": 7250.6,
+    "mhr": 698.2,
+    "supp": 373.1,
+    "interco": 0.0,
+    "total": 8321.9,
+    "fleet": 8321.9,
+    "records": 52,
+    "units": 45,
+    "mode": "FULL"
+  },
+  {
+    "date": "13/12",
+    "isoDate": "2026-12-13",
+    "day": "Min",
+    "dayIdx": 6,
+    "week": "curr",
+    "prod": 13136.6,
+    "mhr": 411.5,
+    "supp": 155.1,
+    "interco": 0.0,
+    "total": 13703.2,
+    "fleet": 13703.2,
+    "records": 72,
+    "units": 52,
+    "mode": "FULL"
   }
 ];
 export const FORECAST = {
   "history": [
     {
-      "date": "23/11",
-      "isoDate": "2026-11-23",
-      "day": "Sen",
-      "week": "prev",
-      "actual": 17263.4,
-      "ma7": 17263.4
-    },
-    {
-      "date": "24/11",
-      "isoDate": "2026-11-24",
-      "day": "Sel",
-      "week": "prev",
-      "actual": 8123.9,
-      "ma7": 12693.7
-    },
-    {
-      "date": "25/11",
-      "isoDate": "2026-11-25",
-      "day": "Rab",
-      "week": "prev",
-      "actual": 6347.5,
-      "ma7": 10578.3
-    },
-    {
-      "date": "26/11",
-      "isoDate": "2026-11-26",
-      "day": "Kam",
-      "week": "prev",
-      "actual": 5866.8,
-      "ma7": 9400.4
-    },
-    {
-      "date": "27/11",
-      "isoDate": "2026-11-27",
-      "day": "Jum",
-      "week": "prev",
-      "actual": 1259.5,
-      "ma7": 7772.2
-    },
-    {
-      "date": "28/11",
-      "isoDate": "2026-11-28",
-      "day": "Sab",
-      "week": "prev",
-      "actual": 7424.1,
-      "ma7": 7714.2
-    },
-    {
-      "date": "29/11",
-      "isoDate": "2026-11-29",
-      "day": "Min",
-      "week": "prev",
-      "actual": 12641.2,
-      "ma7": 8418.1
-    },
-    {
       "date": "30/11",
       "isoDate": "2026-11-30",
       "day": "Sen",
-      "week": "curr",
+      "week": "prev",
       "actual": 15870.7,
-      "ma7": 8219.1
+      "ma7": 15870.7
     },
     {
       "date": "1/12",
       "isoDate": "2026-12-01",
       "day": "Sel",
-      "week": "curr",
+      "week": "prev",
       "actual": 16754.6,
-      "ma7": 9452.1
+      "ma7": 16312.6
     },
     {
       "date": "2/12",
       "isoDate": "2026-12-02",
       "day": "Rab",
-      "week": "curr",
+      "week": "prev",
       "actual": 16990.9,
-      "ma7": 10972.5
+      "ma7": 16538.7
     },
     {
       "date": "3/12",
       "isoDate": "2026-12-03",
       "day": "Kam",
-      "week": "curr",
+      "week": "prev",
       "actual": 15482.5,
-      "ma7": 12346.2
+      "ma7": 16274.7
     },
     {
       "date": "4/12",
       "isoDate": "2026-12-04",
       "day": "Jum",
-      "week": "curr",
+      "week": "prev",
       "actual": 11491.0,
-      "ma7": 13807.9
+      "ma7": 15317.9
     },
     {
       "date": "5/12",
       "isoDate": "2026-12-05",
       "day": "Sab",
-      "week": "curr",
+      "week": "prev",
       "actual": 8244.3,
-      "ma7": 13925.0
+      "ma7": 14139.0
     },
     {
       "date": "6/12",
       "isoDate": "2026-12-06",
       "day": "Min",
-      "week": "curr",
+      "week": "prev",
       "actual": 12119.1,
       "ma7": 13850.4
-    }
-  ],
-  "forecast": [
+    },
     {
       "date": "7/12",
       "isoDate": "2026-12-07",
-      "projected": 13737.5
+      "day": "Sen",
+      "week": "curr",
+      "actual": 18218.1,
+      "ma7": 14185.8
     },
     {
       "date": "8/12",
       "isoDate": "2026-12-08",
-      "projected": 14084.6
+      "day": "Sel",
+      "week": "curr",
+      "actual": 13189.0,
+      "ma7": 13676.4
     },
     {
       "date": "9/12",
       "isoDate": "2026-12-09",
-      "projected": 14431.6
+      "day": "Rab",
+      "week": "curr",
+      "actual": 13012.2,
+      "ma7": 13108.0
     },
     {
       "date": "10/12",
       "isoDate": "2026-12-10",
-      "projected": 14778.7
+      "day": "Kam",
+      "week": "curr",
+      "actual": 16331.4,
+      "ma7": 13229.3
     },
     {
       "date": "11/12",
       "isoDate": "2026-12-11",
-      "projected": 15125.8
+      "day": "Jum",
+      "week": "curr",
+      "actual": 4775.2,
+      "ma7": 12269.9
     },
     {
       "date": "12/12",
       "isoDate": "2026-12-12",
-      "projected": 15472.9
+      "day": "Sab",
+      "week": "curr",
+      "actual": 8321.9,
+      "ma7": 12281.0
     },
     {
       "date": "13/12",
       "isoDate": "2026-12-13",
-      "projected": 15820.0
+      "day": "Min",
+      "week": "curr",
+      "actual": 13703.2,
+      "ma7": 12507.3
+    }
+  ],
+  "forecast": [
+    {
+      "date": "14/12",
+      "isoDate": "2026-12-14",
+      "projected": 9941.5
+    },
+    {
+      "date": "15/12",
+      "isoDate": "2026-12-15",
+      "projected": 9509.9
+    },
+    {
+      "date": "16/12",
+      "isoDate": "2026-12-16",
+      "projected": 9078.3
+    },
+    {
+      "date": "17/12",
+      "isoDate": "2026-12-17",
+      "projected": 8646.6
+    },
+    {
+      "date": "18/12",
+      "isoDate": "2026-12-18",
+      "projected": 8215.0
+    },
+    {
+      "date": "19/12",
+      "isoDate": "2026-12-19",
+      "projected": 8000.0
+    },
+    {
+      "date": "20/12",
+      "isoDate": "2026-12-20",
+      "projected": 8000.0
     }
   ]
 };
 export const WEEK_COMPARISON = {
   "prev": {
-    "label": "23–29 Nov",
-    "total": 58926.48,
-    "fleet": 58802.44,
-    "avgDaily": 8418.1,
-    "avgFleetDaily": 8400.3,
-    "records": 306,
-    "units": 65,
-    "activeDays": 7,
-    "prod": 53726.9,
-    "mhr": 3533.4,
-    "supp": 1542.2,
-    "interco": 124.0,
-    "dtQty": 38489.1,
-    "excQty": 15237.8,
-    "dtFrHm": 17.43,
-    "excFrHm": 19.22,
-    "bpspRepay": 0
-  },
-  "curr": {
     "label": "30 Nov–6 Des",
     "total": 96953.07,
     "fleet": 96886.5,
@@ -631,162 +612,97 @@ export const WEEK_COMPARISON = {
     "excFrHm": 21.53,
     "bpspRepay": 0
   },
+  "curr": {
+    "label": "7–13 Des",
+    "total": 87551.03,
+    "fleet": 87551.03,
+    "avgDaily": 12507.3,
+    "avgFleetDaily": 12507.3,
+    "records": 452,
+    "units": 71,
+    "activeDays": 7,
+    "prod": 80095.0,
+    "mhr": 5352.0,
+    "supp": 2103.9,
+    "interco": 0.0,
+    "dtQty": 53856.5,
+    "excQty": 26238.5,
+    "dtFrHm": 17.31,
+    "excFrHm": 20.08,
+    "bpspRepay": 0
+  },
   "deltas": {
-    "total": 64.53,
-    "fleet": 64.77,
-    "avgDaily": 64.53,
-    "records": 58.82,
-    "units": 7.69,
-    "prod": 67.35,
-    "mhr": 55.73,
-    "supp": -4.69,
-    "dtQty": 64.06,
-    "excQty": 75.69,
-    "dtFrHm": 4.48,
-    "excFrHm": 12.02
+    "total": -9.7,
+    "fleet": -9.64,
+    "avgDaily": -9.7,
+    "records": -7.0,
+    "units": 1.43,
+    "prod": -10.92,
+    "mhr": -2.73,
+    "supp": 43.14,
+    "dtQty": -14.71,
+    "excQty": -1.99,
+    "dtFrHm": -4.94,
+    "excFrHm": -6.73
   }
 };
 export const DOW_COMPARISON = [
   {
     "day": "Sen",
     "dayIdx": 0,
-    "prev": 17263.4,
-    "curr": 15870.7,
-    "delta": -8.1
+    "prev": 15870.7,
+    "curr": 18218.1,
+    "delta": 14.8
   },
   {
     "day": "Sel",
     "dayIdx": 1,
-    "prev": 8123.9,
-    "curr": 16754.6,
-    "delta": 106.2
+    "prev": 16754.6,
+    "curr": 13189.0,
+    "delta": -21.3
   },
   {
     "day": "Rab",
     "dayIdx": 2,
-    "prev": 6347.5,
-    "curr": 16990.9,
-    "delta": 167.7
+    "prev": 16990.9,
+    "curr": 13012.2,
+    "delta": -23.4
   },
   {
     "day": "Kam",
     "dayIdx": 3,
-    "prev": 5866.8,
-    "curr": 15482.5,
-    "delta": 163.9
+    "prev": 15482.5,
+    "curr": 16331.4,
+    "delta": 5.5
   },
   {
     "day": "Jum",
     "dayIdx": 4,
-    "prev": 1259.5,
-    "curr": 11491.0,
-    "delta": 812.3
+    "prev": 11491.0,
+    "curr": 4775.2,
+    "delta": -58.4
   },
   {
     "day": "Sab",
     "dayIdx": 5,
-    "prev": 7424.1,
-    "curr": 8244.3,
-    "delta": 11.0
+    "prev": 8244.3,
+    "curr": 8321.9,
+    "delta": 0.9
   },
   {
     "day": "Min",
     "dayIdx": 6,
-    "prev": 12641.2,
-    "curr": 12119.1,
-    "delta": -4.1
+    "prev": 12119.1,
+    "curr": 13703.1,
+    "delta": 13.1
   }
 ];
 export const DAILY_FLEET_TREND = [
   {
-    "date": "23/11",
-    "isoDate": "2026-11-23",
-    "day": "Sen",
-    "week": "prev",
-    "dtQty": 12038.4,
-    "excQty": 4294.0,
-    "dtUnits": 31,
-    "excUnits": 14,
-    "dtFrHm": 19.32,
-    "excFrHm": 20.5
-  },
-  {
-    "date": "24/11",
-    "isoDate": "2026-11-24",
-    "day": "Sel",
-    "week": "prev",
-    "dtQty": 4743.8,
-    "excQty": 2983.0,
-    "dtUnits": 23,
-    "excUnits": 13,
-    "dtFrHm": 18.48,
-    "excFrHm": 19.63
-  },
-  {
-    "date": "25/11",
-    "isoDate": "2026-11-25",
-    "day": "Rab",
-    "week": "prev",
-    "dtQty": 3644.5,
-    "excQty": 2055.0,
-    "dtUnits": 16,
-    "excUnits": 9,
-    "dtFrHm": 19.13,
-    "excFrHm": 17.94
-  },
-  {
-    "date": "26/11",
-    "isoDate": "2026-11-26",
-    "day": "Kam",
-    "week": "prev",
-    "dtQty": 3899.4,
-    "excQty": 843.9,
-    "dtUnits": 17,
-    "excUnits": 6,
-    "dtFrHm": 17.49,
-    "excFrHm": 15.87
-  },
-  {
-    "date": "27/11",
-    "isoDate": "2026-11-27",
-    "day": "Jum",
-    "week": "prev",
-    "dtQty": 808.1,
-    "excQty": 0.0,
-    "dtUnits": 4,
-    "excUnits": 0,
-    "dtFrHm": 13.98,
-    "excFrHm": 0.0
-  },
-  {
-    "date": "28/11",
-    "isoDate": "2026-11-28",
-    "day": "Sab",
-    "week": "prev",
-    "dtQty": 4919.0,
-    "excQty": 1703.0,
-    "dtUnits": 27,
-    "excUnits": 9,
-    "dtFrHm": 12.95,
-    "excFrHm": 19.72
-  },
-  {
-    "date": "29/11",
-    "isoDate": "2026-11-29",
-    "day": "Min",
-    "week": "prev",
-    "dtQty": 8435.9,
-    "excQty": 3358.9,
-    "dtUnits": 30,
-    "excUnits": 13,
-    "dtFrHm": 17.66,
-    "excFrHm": 18.92
-  },
-  {
     "date": "30/11",
     "isoDate": "2026-11-30",
     "day": "Sen",
-    "week": "curr",
+    "week": "prev",
     "dtQty": 10656.1,
     "excQty": 3983.5,
     "dtUnits": 30,
@@ -798,7 +714,7 @@ export const DAILY_FLEET_TREND = [
     "date": "1/12",
     "isoDate": "2026-12-01",
     "day": "Sel",
-    "week": "curr",
+    "week": "prev",
     "dtQty": 12352.9,
     "excQty": 3575.0,
     "dtUnits": 30,
@@ -810,7 +726,7 @@ export const DAILY_FLEET_TREND = [
     "date": "2/12",
     "isoDate": "2026-12-02",
     "day": "Rab",
-    "week": "curr",
+    "week": "prev",
     "dtQty": 11549.2,
     "excQty": 4466.4,
     "dtUnits": 28,
@@ -822,7 +738,7 @@ export const DAILY_FLEET_TREND = [
     "date": "3/12",
     "isoDate": "2026-12-03",
     "day": "Kam",
-    "week": "curr",
+    "week": "prev",
     "dtQty": 10923.0,
     "excQty": 3324.3,
     "dtUnits": 31,
@@ -834,7 +750,7 @@ export const DAILY_FLEET_TREND = [
     "date": "4/12",
     "isoDate": "2026-12-04",
     "day": "Jum",
-    "week": "curr",
+    "week": "prev",
     "dtQty": 6813.3,
     "excQty": 3757.7,
     "dtUnits": 27,
@@ -846,7 +762,7 @@ export const DAILY_FLEET_TREND = [
     "date": "5/12",
     "isoDate": "2026-12-05",
     "day": "Sab",
-    "week": "curr",
+    "week": "prev",
     "dtQty": 4437.4,
     "excQty": 3037.0,
     "dtUnits": 24,
@@ -858,1554 +774,1650 @@ export const DAILY_FLEET_TREND = [
     "date": "6/12",
     "isoDate": "2026-12-06",
     "day": "Min",
-    "week": "curr",
+    "week": "prev",
     "dtQty": 6411.5,
     "excQty": 4627.1,
     "dtUnits": 30,
     "excUnits": 15,
     "dtFrHm": 17.01,
     "excFrHm": 22.06
+  },
+  {
+    "date": "7/12",
+    "isoDate": "2026-12-07",
+    "day": "Sen",
+    "week": "curr",
+    "dtQty": 11353.3,
+    "excQty": 5636.0,
+    "dtUnits": 34,
+    "excUnits": 15,
+    "dtFrHm": 18.02,
+    "excFrHm": 20.99
+  },
+  {
+    "date": "8/12",
+    "isoDate": "2026-12-08",
+    "day": "Sel",
+    "week": "curr",
+    "dtQty": 7763.9,
+    "excQty": 4644.0,
+    "dtUnits": 29,
+    "excUnits": 16,
+    "dtFrHm": 18.25,
+    "excFrHm": 20.3
+  },
+  {
+    "date": "9/12",
+    "isoDate": "2026-12-09",
+    "day": "Rab",
+    "week": "curr",
+    "dtQty": 7263.7,
+    "excQty": 4157.0,
+    "dtUnits": 30,
+    "excUnits": 13,
+    "dtFrHm": 16.83,
+    "excFrHm": 20.25
+  },
+  {
+    "date": "10/12",
+    "isoDate": "2026-12-10",
+    "day": "Kam",
+    "week": "curr",
+    "dtQty": 9945.0,
+    "excQty": 4825.0,
+    "dtUnits": 31,
+    "excUnits": 15,
+    "dtFrHm": 17.32,
+    "excFrHm": 18.49
+  },
+  {
+    "date": "11/12",
+    "isoDate": "2026-12-11",
+    "day": "Jum",
+    "week": "curr",
+    "dtQty": 2899.8,
+    "excQty": 1220.0,
+    "dtUnits": 16,
+    "excUnits": 6,
+    "dtFrHm": 16.72,
+    "excFrHm": 22.96
+  },
+  {
+    "date": "12/12",
+    "isoDate": "2026-12-12",
+    "day": "Sab",
+    "week": "curr",
+    "dtQty": 5502.6,
+    "excQty": 1748.0,
+    "dtUnits": 26,
+    "excUnits": 9,
+    "dtFrHm": 15.93,
+    "excFrHm": 20.31
+  },
+  {
+    "date": "13/12",
+    "isoDate": "2026-12-13",
+    "day": "Min",
+    "week": "curr",
+    "dtQty": 9128.1,
+    "excQty": 4008.5,
+    "dtUnits": 31,
+    "excUnits": 14,
+    "dtFrHm": 17.17,
+    "excFrHm": 19.62
   }
 ];
 
 export const DT_DAILY_MATRIX = {
   "units": [
-    "DT-067",
-    "DT-058",
-    "DT-071",
     "DT-075",
-    "DT-066",
-    "DT-063",
-    "DT-030",
-    "DT-077",
-    "DT-070",
-    "DT-069",
+    "DT-078",
     "DT-076",
-    "DT-026",
-    "DT-072",
-    "DT-027",
-    "DT-061"
+    "DT-030",
+    "DT-069",
+    "DT-071",
+    "DT-067",
+    "DT-066",
+    "DT-029",
+    "DT-058",
+    "DT-065",
+    "DT-061",
+    "DT-068",
+    "DT-063",
+    "DT-026"
   ],
   "dates": [
-    "30/11",
-    "1/12",
-    "2/12",
-    "3/12",
-    "4/12",
-    "5/12",
-    "6/12"
+    "7/12",
+    "8/12",
+    "9/12",
+    "10/12",
+    "11/12",
+    "12/12",
+    "13/12"
   ],
   "rows": [
     {
-      "unit": "DT-067",
-      "total": 2397.0,
-      "values": [
-        {
-          "date": "30/11",
-          "qty": 492.8
-        },
-        {
-          "date": "1/12",
-          "qty": 385.5
-        },
-        {
-          "date": "2/12",
-          "qty": 448.3
-        },
-        {
-          "date": "3/12",
-          "qty": 409.5
-        },
-        {
-          "date": "4/12",
-          "qty": 281.7
-        },
-        {
-          "date": "5/12",
-          "qty": 177.3
-        },
-        {
-          "date": "6/12",
-          "qty": 202.3
-        }
-      ]
-    },
-    {
-      "unit": "DT-058",
-      "total": 2355.0,
-      "values": [
-        {
-          "date": "30/11",
-          "qty": 404.3
-        },
-        {
-          "date": "1/12",
-          "qty": 438.6
-        },
-        {
-          "date": "2/12",
-          "qty": 449.2
-        },
-        {
-          "date": "3/12",
-          "qty": 349.8
-        },
-        {
-          "date": "4/12",
-          "qty": 292.0
-        },
-        {
-          "date": "5/12",
-          "qty": 185.9
-        },
-        {
-          "date": "6/12",
-          "qty": 235.2
-        }
-      ]
-    },
-    {
-      "unit": "DT-071",
-      "total": 2337.0,
-      "values": [
-        {
-          "date": "30/11",
-          "qty": 383.0
-        },
-        {
-          "date": "1/12",
-          "qty": 489.8
-        },
-        {
-          "date": "2/12",
-          "qty": 449.8
-        },
-        {
-          "date": "3/12",
-          "qty": 414.7
-        },
-        {
-          "date": "4/12",
-          "qty": 269.0
-        },
-        {
-          "date": "5/12",
-          "qty": 112.8
-        },
-        {
-          "date": "6/12",
-          "qty": 217.9
-        }
-      ]
-    },
-    {
       "unit": "DT-075",
-      "total": 2329.0,
+      "total": 2054.0,
       "values": [
         {
-          "date": "30/11",
-          "qty": 385.3
+          "date": "7/12",
+          "qty": 355.8
         },
         {
-          "date": "1/12",
-          "qty": 473.4
+          "date": "8/12",
+          "qty": 220.2
         },
         {
-          "date": "2/12",
-          "qty": 449.3
+          "date": "9/12",
+          "qty": 347.4
         },
         {
-          "date": "3/12",
-          "qty": 386.7
+          "date": "10/12",
+          "qty": 467.0
         },
         {
-          "date": "4/12",
-          "qty": 299.9
+          "date": "11/12",
+          "qty": 193.3
         },
         {
-          "date": "5/12",
-          "qty": 143.4
+          "date": "12/12",
+          "qty": 163.4
         },
         {
-          "date": "6/12",
-          "qty": 190.9
+          "date": "13/12",
+          "qty": 307.3
         }
       ]
     },
     {
-      "unit": "DT-066",
-      "total": 2294.0,
+      "unit": "DT-078",
+      "total": 2051.0,
       "values": [
         {
-          "date": "30/11",
-          "qty": 429.5
+          "date": "7/12",
+          "qty": 413.4
         },
         {
-          "date": "1/12",
-          "qty": 412.2
+          "date": "8/12",
+          "qty": 327.5
         },
         {
-          "date": "2/12",
-          "qty": 502.2
+          "date": "9/12",
+          "qty": 287.2
         },
         {
-          "date": "3/12",
-          "qty": 373.4
+          "date": "10/12",
+          "qty": 329.9
         },
         {
-          "date": "4/12",
-          "qty": 319.6
-        },
-        {
-          "date": "5/12",
+          "date": "11/12",
           "qty": 0.0
         },
         {
-          "date": "6/12",
-          "qty": 257.5
-        }
-      ]
-    },
-    {
-      "unit": "DT-063",
-      "total": 2292.0,
-      "values": [
-        {
-          "date": "30/11",
-          "qty": 376.9
+          "date": "12/12",
+          "qty": 362.0
         },
         {
-          "date": "1/12",
-          "qty": 435.4
-        },
-        {
-          "date": "2/12",
-          "qty": 442.4
-        },
-        {
-          "date": "3/12",
-          "qty": 358.3
-        },
-        {
-          "date": "4/12",
-          "qty": 293.0
-        },
-        {
-          "date": "5/12",
-          "qty": 175.5
-        },
-        {
-          "date": "6/12",
-          "qty": 210.2
-        }
-      ]
-    },
-    {
-      "unit": "DT-030",
-      "total": 2264.0,
-      "values": [
-        {
-          "date": "30/11",
-          "qty": 436.9
-        },
-        {
-          "date": "1/12",
-          "qty": 519.8
-        },
-        {
-          "date": "2/12",
-          "qty": 305.8
-        },
-        {
-          "date": "3/12",
-          "qty": 398.5
-        },
-        {
-          "date": "4/12",
-          "qty": 0.0
-        },
-        {
-          "date": "5/12",
-          "qty": 435.4
-        },
-        {
-          "date": "6/12",
-          "qty": 167.3
-        }
-      ]
-    },
-    {
-      "unit": "DT-077",
-      "total": 2246.0,
-      "values": [
-        {
-          "date": "30/11",
-          "qty": 401.1
-        },
-        {
-          "date": "1/12",
-          "qty": 413.1
-        },
-        {
-          "date": "2/12",
-          "qty": 452.1
-        },
-        {
-          "date": "3/12",
-          "qty": 366.5
-        },
-        {
-          "date": "4/12",
-          "qty": 277.6
-        },
-        {
-          "date": "5/12",
-          "qty": 145.9
-        },
-        {
-          "date": "6/12",
-          "qty": 190.0
-        }
-      ]
-    },
-    {
-      "unit": "DT-070",
-      "total": 2234.0,
-      "values": [
-        {
-          "date": "30/11",
-          "qty": 374.9
-        },
-        {
-          "date": "1/12",
-          "qty": 412.4
-        },
-        {
-          "date": "2/12",
-          "qty": 434.6
-        },
-        {
-          "date": "3/12",
-          "qty": 378.5
-        },
-        {
-          "date": "4/12",
-          "qty": 242.4
-        },
-        {
-          "date": "5/12",
-          "qty": 165.5
-        },
-        {
-          "date": "6/12",
-          "qty": 225.3
-        }
-      ]
-    },
-    {
-      "unit": "DT-069",
-      "total": 2222.0,
-      "values": [
-        {
-          "date": "30/11",
-          "qty": 386.0
-        },
-        {
-          "date": "1/12",
-          "qty": 374.3
-        },
-        {
-          "date": "2/12",
-          "qty": 456.1
-        },
-        {
-          "date": "3/12",
-          "qty": 373.9
-        },
-        {
-          "date": "4/12",
-          "qty": 300.4
-        },
-        {
-          "date": "5/12",
-          "qty": 105.1
-        },
-        {
-          "date": "6/12",
-          "qty": 226.0
+          "date": "13/12",
+          "qty": 331.5
         }
       ]
     },
     {
       "unit": "DT-076",
-      "total": 2186.0,
+      "total": 2049.0,
       "values": [
         {
-          "date": "30/11",
-          "qty": 475.9
+          "date": "7/12",
+          "qty": 361.9
         },
         {
-          "date": "1/12",
-          "qty": 429.1
+          "date": "8/12",
+          "qty": 384.4
         },
         {
-          "date": "2/12",
-          "qty": 417.6
+          "date": "9/12",
+          "qty": 231.1
         },
         {
-          "date": "3/12",
-          "qty": 388.0
+          "date": "10/12",
+          "qty": 415.0
         },
         {
-          "date": "4/12",
-          "qty": 329.4
-        },
-        {
-          "date": "5/12",
+          "date": "11/12",
           "qty": 0.0
         },
         {
-          "date": "6/12",
-          "qty": 145.9
+          "date": "12/12",
+          "qty": 328.1
+        },
+        {
+          "date": "13/12",
+          "qty": 328.5
         }
       ]
     },
     {
-      "unit": "DT-026",
-      "total": 2161.0,
+      "unit": "DT-030",
+      "total": 1999.0,
       "values": [
         {
-          "date": "30/11",
-          "qty": 447.8
+          "date": "7/12",
+          "qty": 396.1
         },
         {
-          "date": "1/12",
-          "qty": 363.7
+          "date": "8/12",
+          "qty": 298.7
         },
         {
-          "date": "2/12",
-          "qty": 370.2
+          "date": "9/12",
+          "qty": 251.9
         },
         {
-          "date": "3/12",
-          "qty": 380.5
+          "date": "10/12",
+          "qty": 421.7
         },
         {
-          "date": "4/12",
-          "qty": 299.0
-        },
-        {
-          "date": "5/12",
+          "date": "11/12",
           "qty": 0.0
         },
         {
-          "date": "6/12",
-          "qty": 299.4
+          "date": "12/12",
+          "qty": 108.4
+        },
+        {
+          "date": "13/12",
+          "qty": 521.8
         }
       ]
     },
     {
-      "unit": "DT-072",
-      "total": 2150.0,
+      "unit": "DT-069",
+      "total": 1989.0,
       "values": [
         {
-          "date": "30/11",
-          "qty": 419.9
+          "date": "7/12",
+          "qty": 387.2
         },
         {
-          "date": "1/12",
-          "qty": 405.9
+          "date": "8/12",
+          "qty": 328.9
         },
         {
-          "date": "2/12",
-          "qty": 395.2
+          "date": "9/12",
+          "qty": 323.4
         },
         {
-          "date": "3/12",
-          "qty": 347.3
+          "date": "10/12",
+          "qty": 356.4
         },
         {
-          "date": "4/12",
-          "qty": 292.0
+          "date": "11/12",
+          "qty": 0.0
         },
         {
-          "date": "5/12",
-          "qty": 135.7
+          "date": "12/12",
+          "qty": 203.0
         },
         {
-          "date": "6/12",
-          "qty": 153.8
+          "date": "13/12",
+          "qty": 389.8
         }
       ]
     },
     {
-      "unit": "DT-027",
-      "total": 2147.0,
+      "unit": "DT-071",
+      "total": 1988.0,
       "values": [
         {
-          "date": "30/11",
-          "qty": 385.9
+          "date": "7/12",
+          "qty": 340.4
         },
         {
-          "date": "1/12",
-          "qty": 443.5
+          "date": "8/12",
+          "qty": 373.7
         },
         {
-          "date": "2/12",
-          "qty": 401.9
+          "date": "9/12",
+          "qty": 240.7
         },
         {
-          "date": "3/12",
-          "qty": 347.8
+          "date": "10/12",
+          "qty": 411.7
         },
         {
-          "date": "4/12",
-          "qty": 262.2
-        },
-        {
-          "date": "5/12",
+          "date": "11/12",
           "qty": 0.0
         },
         {
-          "date": "6/12",
-          "qty": 306.1
+          "date": "12/12",
+          "qty": 340.1
+        },
+        {
+          "date": "13/12",
+          "qty": 281.0
+        }
+      ]
+    },
+    {
+      "unit": "DT-067",
+      "total": 1974.0,
+      "values": [
+        {
+          "date": "7/12",
+          "qty": 352.5
+        },
+        {
+          "date": "8/12",
+          "qty": 309.0
+        },
+        {
+          "date": "9/12",
+          "qty": 285.0
+        },
+        {
+          "date": "10/12",
+          "qty": 382.0
+        },
+        {
+          "date": "11/12",
+          "qty": 0.0
+        },
+        {
+          "date": "12/12",
+          "qty": 360.3
+        },
+        {
+          "date": "13/12",
+          "qty": 285.6
+        }
+      ]
+    },
+    {
+      "unit": "DT-066",
+      "total": 1924.0,
+      "values": [
+        {
+          "date": "7/12",
+          "qty": 365.3
+        },
+        {
+          "date": "8/12",
+          "qty": 298.0
+        },
+        {
+          "date": "9/12",
+          "qty": 232.6
+        },
+        {
+          "date": "10/12",
+          "qty": 392.6
+        },
+        {
+          "date": "11/12",
+          "qty": 100.6
+        },
+        {
+          "date": "12/12",
+          "qty": 212.9
+        },
+        {
+          "date": "13/12",
+          "qty": 321.7
+        }
+      ]
+    },
+    {
+      "unit": "DT-029",
+      "total": 1902.0,
+      "values": [
+        {
+          "date": "7/12",
+          "qty": 370.4
+        },
+        {
+          "date": "8/12",
+          "qty": 199.6
+        },
+        {
+          "date": "9/12",
+          "qty": 212.5
+        },
+        {
+          "date": "10/12",
+          "qty": 438.3
+        },
+        {
+          "date": "11/12",
+          "qty": 0.0
+        },
+        {
+          "date": "12/12",
+          "qty": 302.9
+        },
+        {
+          "date": "13/12",
+          "qty": 378.9
+        }
+      ]
+    },
+    {
+      "unit": "DT-058",
+      "total": 1870.0,
+      "values": [
+        {
+          "date": "7/12",
+          "qty": 266.8
+        },
+        {
+          "date": "8/12",
+          "qty": 303.5
+        },
+        {
+          "date": "9/12",
+          "qty": 258.3
+        },
+        {
+          "date": "10/12",
+          "qty": 377.9
+        },
+        {
+          "date": "11/12",
+          "qty": 183.7
+        },
+        {
+          "date": "12/12",
+          "qty": 156.0
+        },
+        {
+          "date": "13/12",
+          "qty": 324.3
+        }
+      ]
+    },
+    {
+      "unit": "DT-065",
+      "total": 1853.0,
+      "values": [
+        {
+          "date": "7/12",
+          "qty": 324.4
+        },
+        {
+          "date": "8/12",
+          "qty": 269.1
+        },
+        {
+          "date": "9/12",
+          "qty": 260.9
+        },
+        {
+          "date": "10/12",
+          "qty": 347.2
+        },
+        {
+          "date": "11/12",
+          "qty": 163.2
+        },
+        {
+          "date": "12/12",
+          "qty": 179.6
+        },
+        {
+          "date": "13/12",
+          "qty": 308.1
         }
       ]
     },
     {
       "unit": "DT-061",
-      "total": 2141.0,
+      "total": 1816.0,
       "values": [
         {
-          "date": "30/11",
-          "qty": 259.5
+          "date": "7/12",
+          "qty": 402.7
         },
         {
-          "date": "1/12",
-          "qty": 472.5
+          "date": "8/12",
+          "qty": 233.4
         },
         {
-          "date": "2/12",
-          "qty": 406.7
+          "date": "9/12",
+          "qty": 249.9
         },
         {
-          "date": "3/12",
-          "qty": 372.6
+          "date": "10/12",
+          "qty": 244.8
         },
         {
-          "date": "4/12",
-          "qty": 253.0
+          "date": "11/12",
+          "qty": 193.6
         },
         {
-          "date": "5/12",
-          "qty": 134.3
+          "date": "12/12",
+          "qty": 173.6
         },
         {
-          "date": "6/12",
-          "qty": 242.5
+          "date": "13/12",
+          "qty": 317.9
+        }
+      ]
+    },
+    {
+      "unit": "DT-068",
+      "total": 1804.0,
+      "values": [
+        {
+          "date": "7/12",
+          "qty": 399.9
+        },
+        {
+          "date": "8/12",
+          "qty": 300.2
+        },
+        {
+          "date": "9/12",
+          "qty": 296.0
+        },
+        {
+          "date": "10/12",
+          "qty": 297.8
+        },
+        {
+          "date": "11/12",
+          "qty": 183.8
+        },
+        {
+          "date": "12/12",
+          "qty": 119.0
+        },
+        {
+          "date": "13/12",
+          "qty": 207.2
+        }
+      ]
+    },
+    {
+      "unit": "DT-063",
+      "total": 1804.0,
+      "values": [
+        {
+          "date": "7/12",
+          "qty": 436.6
+        },
+        {
+          "date": "8/12",
+          "qty": 216.7
+        },
+        {
+          "date": "9/12",
+          "qty": 235.6
+        },
+        {
+          "date": "10/12",
+          "qty": 320.0
+        },
+        {
+          "date": "11/12",
+          "qty": 173.1
+        },
+        {
+          "date": "12/12",
+          "qty": 155.2
+        },
+        {
+          "date": "13/12",
+          "qty": 266.5
+        }
+      ]
+    },
+    {
+      "unit": "DT-026",
+      "total": 1761.0,
+      "values": [
+        {
+          "date": "7/12",
+          "qty": 383.6
+        },
+        {
+          "date": "8/12",
+          "qty": 311.6
+        },
+        {
+          "date": "9/12",
+          "qty": 252.6
+        },
+        {
+          "date": "10/12",
+          "qty": 0.0
+        },
+        {
+          "date": "11/12",
+          "qty": 309.5
+        },
+        {
+          "date": "12/12",
+          "qty": 153.1
+        },
+        {
+          "date": "13/12",
+          "qty": 350.8
         }
       ]
     }
   ],
-  "maxQty": 520.0,
+  "maxQty": 522.0,
   "daysBack": 7
 };
 export const EXC_DAILY_MATRIX = {
   "units": [
     "EXC-026",
     "EXC-014",
-    "EXC-025",
-    "EXC-028",
-    "EXC-030",
-    "EXC-022",
     "EXC-027",
-    "EXC-012",
     "EXC-029",
     "EXC-032",
-    "EXC-031",
-    "EXC-023",
+    "EXC-028",
     "EXC-024",
-    "EXC-001",
+    "EXC-023",
+    "EXC-031",
     "EXC-020",
-    "EXC-011"
+    "EXC-033",
+    "EXC-030",
+    "EXC-025",
+    "EXC-022",
+    "EXC-001",
+    "EXC-012"
   ],
   "dates": [
-    "30/11",
-    "1/12",
-    "2/12",
-    "3/12",
-    "4/12",
-    "5/12",
-    "6/12"
+    "7/12",
+    "8/12",
+    "9/12",
+    "10/12",
+    "11/12",
+    "12/12",
+    "13/12"
   ],
   "rows": [
     {
       "unit": "EXC-026",
-      "total": 3976.0,
+      "total": 3316.0,
       "values": [
         {
-          "date": "30/11",
-          "qty": 795.0
+          "date": "7/12",
+          "qty": 668.0
         },
         {
-          "date": "1/12",
-          "qty": 675.0
+          "date": "8/12",
+          "qty": 415.0
         },
         {
-          "date": "2/12",
-          "qty": 713.0
+          "date": "9/12",
+          "qty": 458.0
         },
         {
-          "date": "3/12",
-          "qty": 591.0
+          "date": "10/12",
+          "qty": 706.0
         },
         {
-          "date": "4/12",
-          "qty": 545.0
+          "date": "11/12",
+          "qty": 276.0
         },
         {
-          "date": "5/12",
-          "qty": 360.0
+          "date": "12/12",
+          "qty": 160.0
         },
         {
-          "date": "6/12",
-          "qty": 297.0
+          "date": "13/12",
+          "qty": 633.0
         }
       ]
     },
     {
       "unit": "EXC-014",
-      "total": 3720.0,
+      "total": 3169.0,
       "values": [
         {
-          "date": "30/11",
-          "qty": 675.0
+          "date": "7/12",
+          "qty": 594.0
         },
         {
-          "date": "1/12",
-          "qty": 688.0
+          "date": "8/12",
+          "qty": 430.0
         },
         {
-          "date": "2/12",
-          "qty": 672.0
+          "date": "9/12",
+          "qty": 435.0
         },
         {
-          "date": "3/12",
-          "qty": 608.0
+          "date": "10/12",
+          "qty": 614.0
         },
         {
-          "date": "4/12",
-          "qty": 465.0
+          "date": "11/12",
+          "qty": 300.0
         },
         {
-          "date": "5/12",
-          "qty": 340.0
+          "date": "12/12",
+          "qty": 129.0
         },
         {
-          "date": "6/12",
-          "qty": 272.0
-        }
-      ]
-    },
-    {
-      "unit": "EXC-025",
-      "total": 1951.0,
-      "values": [
-        {
-          "date": "30/11",
-          "qty": 227.5
-        },
-        {
-          "date": "1/12",
-          "qty": 391.0
-        },
-        {
-          "date": "2/12",
-          "qty": 411.7
-        },
-        {
-          "date": "3/12",
-          "qty": 331.0
-        },
-        {
-          "date": "4/12",
-          "qty": 177.0
-        },
-        {
-          "date": "5/12",
-          "qty": 195.0
-        },
-        {
-          "date": "6/12",
-          "qty": 218.0
-        }
-      ]
-    },
-    {
-      "unit": "EXC-028",
-      "total": 1898.0,
-      "values": [
-        {
-          "date": "30/11",
-          "qty": 375.0
-        },
-        {
-          "date": "1/12",
-          "qty": 313.0
-        },
-        {
-          "date": "2/12",
-          "qty": 352.0
-        },
-        {
-          "date": "3/12",
-          "qty": 290.0
-        },
-        {
-          "date": "4/12",
-          "qty": 252.0
-        },
-        {
-          "date": "5/12",
-          "qty": 150.0
-        },
-        {
-          "date": "6/12",
-          "qty": 166.0
-        }
-      ]
-    },
-    {
-      "unit": "EXC-030",
-      "total": 1896.0,
-      "values": [
-        {
-          "date": "30/11",
-          "qty": 133.0
-        },
-        {
-          "date": "1/12",
-          "qty": 339.0
-        },
-        {
-          "date": "2/12",
-          "qty": 426.7
-        },
-        {
-          "date": "3/12",
-          "qty": 347.0
-        },
-        {
-          "date": "4/12",
-          "qty": 251.7
-        },
-        {
-          "date": "5/12",
-          "qty": 158.0
-        },
-        {
-          "date": "6/12",
-          "qty": 241.0
-        }
-      ]
-    },
-    {
-      "unit": "EXC-022",
-      "total": 1880.0,
-      "values": [
-        {
-          "date": "30/11",
-          "qty": 99.0
-        },
-        {
-          "date": "1/12",
-          "qty": 389.0
-        },
-        {
-          "date": "2/12",
-          "qty": 420.7
-        },
-        {
-          "date": "3/12",
-          "qty": 367.7
-        },
-        {
-          "date": "4/12",
-          "qty": 143.0
-        },
-        {
-          "date": "5/12",
-          "qty": 210.0
-        },
-        {
-          "date": "6/12",
-          "qty": 251.0
+          "date": "13/12",
+          "qty": 667.0
         }
       ]
     },
     {
       "unit": "EXC-027",
-      "total": 1790.0,
+      "total": 2670.0,
       "values": [
         {
-          "date": "30/11",
-          "qty": 139.0
+          "date": "7/12",
+          "qty": 669.0
         },
         {
-          "date": "1/12",
-          "qty": 240.0
+          "date": "8/12",
+          "qty": 571.0
         },
         {
-          "date": "2/12",
-          "qty": 112.0
+          "date": "9/12",
+          "qty": 345.0
         },
         {
-          "date": "3/12",
+          "date": "10/12",
+          "qty": 350.0
+        },
+        {
+          "date": "11/12",
           "qty": 0.0
         },
         {
-          "date": "4/12",
-          "qty": 462.0
+          "date": "12/12",
+          "qty": 397.0
         },
         {
-          "date": "5/12",
-          "qty": 248.0
-        },
-        {
-          "date": "6/12",
-          "qty": 589.1
-        }
-      ]
-    },
-    {
-      "unit": "EXC-012",
-      "total": 1619.0,
-      "values": [
-        {
-          "date": "30/11",
-          "qty": 200.0
-        },
-        {
-          "date": "1/12",
-          "qty": 407.0
-        },
-        {
-          "date": "2/12",
-          "qty": 322.3
-        },
-        {
-          "date": "3/12",
-          "qty": 258.0
-        },
-        {
-          "date": "4/12",
-          "qty": 200.0
-        },
-        {
-          "date": "5/12",
-          "qty": 232.0
-        },
-        {
-          "date": "6/12",
-          "qty": 0.0
+          "date": "13/12",
+          "qty": 338.0
         }
       ]
     },
     {
       "unit": "EXC-029",
-      "total": 1475.0,
+      "total": 2347.0,
       "values": [
         {
-          "date": "30/11",
-          "qty": 293.0
+          "date": "7/12",
+          "qty": 282.0
         },
         {
-          "date": "1/12",
+          "date": "8/12",
+          "qty": 449.0
+        },
+        {
+          "date": "9/12",
+          "qty": 492.0
+        },
+        {
+          "date": "10/12",
+          "qty": 354.0
+        },
+        {
+          "date": "11/12",
           "qty": 0.0
         },
         {
-          "date": "2/12",
-          "qty": 0.0
+          "date": "12/12",
+          "qty": 418.0
         },
         {
-          "date": "3/12",
-          "qty": 211.0
-        },
-        {
-          "date": "4/12",
-          "qty": 388.0
-        },
-        {
-          "date": "5/12",
-          "qty": 239.0
-        },
-        {
-          "date": "6/12",
-          "qty": 344.0
+          "date": "13/12",
+          "qty": 352.0
         }
       ]
     },
     {
       "unit": "EXC-032",
-      "total": 1384.0,
+      "total": 1676.0,
       "values": [
         {
-          "date": "30/11",
-          "qty": 240.0
+          "date": "7/12",
+          "qty": 398.0
         },
         {
-          "date": "1/12",
-          "qty": 0.0
+          "date": "8/12",
+          "qty": 188.0
         },
         {
-          "date": "2/12",
-          "qty": 237.0
-        },
-        {
-          "date": "3/12",
-          "qty": 225.6
-        },
-        {
-          "date": "4/12",
-          "qty": 180.0
-        },
-        {
-          "date": "5/12",
-          "qty": 192.0
-        },
-        {
-          "date": "6/12",
-          "qty": 309.0
-        }
-      ]
-    },
-    {
-      "unit": "EXC-031",
-      "total": 1068.0,
-      "values": [
-        {
-          "date": "30/11",
-          "qty": 267.0
-        },
-        {
-          "date": "1/12",
-          "qty": 113.0
-        },
-        {
-          "date": "2/12",
-          "qty": 0.0
-        },
-        {
-          "date": "3/12",
-          "qty": 0.0
-        },
-        {
-          "date": "4/12",
-          "qty": 270.0
-        },
-        {
-          "date": "5/12",
-          "qty": 92.0
-        },
-        {
-          "date": "6/12",
-          "qty": 326.0
-        }
-      ]
-    },
-    {
-      "unit": "EXC-023",
-      "total": 1016.0,
-      "values": [
-        {
-          "date": "30/11",
-          "qty": 0.0
-        },
-        {
-          "date": "1/12",
-          "qty": 0.0
-        },
-        {
-          "date": "2/12",
-          "qty": 259.0
-        },
-        {
-          "date": "3/12",
-          "qty": 0.0
-        },
-        {
-          "date": "4/12",
-          "qty": 259.0
-        },
-        {
-          "date": "5/12",
-          "qty": 193.0
-        },
-        {
-          "date": "6/12",
+          "date": "9/12",
           "qty": 305.0
+        },
+        {
+          "date": "10/12",
+          "qty": 329.0
+        },
+        {
+          "date": "11/12",
+          "qty": 0.0
+        },
+        {
+          "date": "12/12",
+          "qty": 209.0
+        },
+        {
+          "date": "13/12",
+          "qty": 247.0
+        }
+      ]
+    },
+    {
+      "unit": "EXC-028",
+      "total": 1635.0,
+      "values": [
+        {
+          "date": "7/12",
+          "qty": 299.0
+        },
+        {
+          "date": "8/12",
+          "qty": 190.0
+        },
+        {
+          "date": "9/12",
+          "qty": 235.0
+        },
+        {
+          "date": "10/12",
+          "qty": 343.0
+        },
+        {
+          "date": "11/12",
+          "qty": 152.0
+        },
+        {
+          "date": "12/12",
+          "qty": 77.0
+        },
+        {
+          "date": "13/12",
+          "qty": 339.0
         }
       ]
     },
     {
       "unit": "EXC-024",
-      "total": 857.0,
+      "total": 1586.0,
       "values": [
         {
-          "date": "30/11",
-          "qty": 263.0
+          "date": "7/12",
+          "qty": 252.0
         },
         {
-          "date": "1/12",
-          "qty": 20.0
+          "date": "8/12",
+          "qty": 251.0
         },
         {
-          "date": "2/12",
-          "qty": 0.0
+          "date": "9/12",
+          "qty": 292.0
         },
         {
-          "date": "3/12",
-          "qty": 0.0
+          "date": "10/12",
+          "qty": 278.0
         },
         {
-          "date": "4/12",
-          "qty": 165.0
+          "date": "11/12",
+          "qty": 235.0
         },
         {
-          "date": "5/12",
-          "qty": 206.0
+          "date": "12/12",
+          "qty": 78.0
         },
         {
-          "date": "6/12",
-          "qty": 203.0
+          "date": "13/12",
+          "qty": 200.0
         }
       ]
     },
     {
-      "unit": "EXC-001",
-      "total": 768.0,
+      "unit": "EXC-023",
+      "total": 1544.0,
       "values": [
         {
-          "date": "30/11",
-          "qty": 277.0
+          "date": "7/12",
+          "qty": 273.0
         },
         {
-          "date": "1/12",
+          "date": "8/12",
+          "qty": 340.0
+        },
+        {
+          "date": "9/12",
+          "qty": 272.0
+        },
+        {
+          "date": "10/12",
+          "qty": 247.0
+        },
+        {
+          "date": "11/12",
+          "qty": 166.0
+        },
+        {
+          "date": "12/12",
+          "qty": 31.0
+        },
+        {
+          "date": "13/12",
+          "qty": 215.0
+        }
+      ]
+    },
+    {
+      "unit": "EXC-031",
+      "total": 1453.0,
+      "values": [
+        {
+          "date": "7/12",
+          "qty": 195.0
+        },
+        {
+          "date": "8/12",
+          "qty": 324.0
+        },
+        {
+          "date": "9/12",
+          "qty": 234.0
+        },
+        {
+          "date": "10/12",
+          "qty": 233.0
+        },
+        {
+          "date": "11/12",
           "qty": 0.0
         },
         {
-          "date": "2/12",
-          "qty": 164.0
+          "date": "12/12",
+          "qty": 249.0
         },
         {
-          "date": "3/12",
-          "qty": 0.0
-        },
-        {
-          "date": "4/12",
-          "qty": 0.0
-        },
-        {
-          "date": "5/12",
-          "qty": 0.0
-        },
-        {
-          "date": "6/12",
-          "qty": 327.0
+          "date": "13/12",
+          "qty": 218.0
         }
       ]
     },
     {
       "unit": "EXC-020",
-      "total": 706.0,
+      "total": 1366.0,
       "values": [
         {
-          "date": "30/11",
+          "date": "7/12",
+          "qty": 458.0
+        },
+        {
+          "date": "8/12",
+          "qty": 286.0
+        },
+        {
+          "date": "9/12",
+          "qty": 421.0
+        },
+        {
+          "date": "10/12",
+          "qty": 201.0
+        },
+        {
+          "date": "11/12",
           "qty": 0.0
         },
         {
-          "date": "1/12",
+          "date": "12/12",
           "qty": 0.0
         },
         {
-          "date": "2/12",
+          "date": "13/12",
           "qty": 0.0
-        },
-        {
-          "date": "3/12",
-          "qty": 0.0
-        },
-        {
-          "date": "4/12",
-          "qty": 0.0
-        },
-        {
-          "date": "5/12",
-          "qty": 222.0
-        },
-        {
-          "date": "6/12",
-          "qty": 484.0
         }
       ]
     },
     {
-      "unit": "EXC-011",
-      "total": 471.0,
+      "unit": "EXC-033",
+      "total": 1204.0,
       "values": [
         {
-          "date": "30/11",
-          "qty": 0.0
-        },
-        {
-          "date": "1/12",
-          "qty": 0.0
-        },
-        {
-          "date": "2/12",
+          "date": "7/12",
           "qty": 376.0
         },
         {
-          "date": "3/12",
-          "qty": 95.0
+          "date": "8/12",
+          "qty": 254.0
         },
         {
-          "date": "4/12",
+          "date": "9/12",
+          "qty": 236.0
+        },
+        {
+          "date": "10/12",
+          "qty": 210.0
+        },
+        {
+          "date": "11/12",
           "qty": 0.0
         },
         {
-          "date": "5/12",
+          "date": "12/12",
           "qty": 0.0
         },
         {
-          "date": "6/12",
+          "date": "13/12",
+          "qty": 128.0
+        }
+      ]
+    },
+    {
+      "unit": "EXC-030",
+      "total": 1064.0,
+      "values": [
+        {
+          "date": "7/12",
+          "qty": 371.0
+        },
+        {
+          "date": "8/12",
+          "qty": 246.0
+        },
+        {
+          "date": "9/12",
           "qty": 0.0
+        },
+        {
+          "date": "10/12",
+          "qty": 227.0
+        },
+        {
+          "date": "11/12",
+          "qty": 0.0
+        },
+        {
+          "date": "12/12",
+          "qty": 0.0
+        },
+        {
+          "date": "13/12",
+          "qty": 220.1
+        }
+      ]
+    },
+    {
+      "unit": "EXC-025",
+      "total": 1062.0,
+      "values": [
+        {
+          "date": "7/12",
+          "qty": 358.0
+        },
+        {
+          "date": "8/12",
+          "qty": 119.0
+        },
+        {
+          "date": "9/12",
+          "qty": 211.0
+        },
+        {
+          "date": "10/12",
+          "qty": 207.0
+        },
+        {
+          "date": "11/12",
+          "qty": 0.0
+        },
+        {
+          "date": "12/12",
+          "qty": 0.0
+        },
+        {
+          "date": "13/12",
+          "qty": 167.4
+        }
+      ]
+    },
+    {
+      "unit": "EXC-022",
+      "total": 932.0,
+      "values": [
+        {
+          "date": "7/12",
+          "qty": 324.0
+        },
+        {
+          "date": "8/12",
+          "qty": 206.0
+        },
+        {
+          "date": "9/12",
+          "qty": 221.0
+        },
+        {
+          "date": "10/12",
+          "qty": 181.0
+        },
+        {
+          "date": "11/12",
+          "qty": 0.0
+        },
+        {
+          "date": "12/12",
+          "qty": 0.0
+        },
+        {
+          "date": "13/12",
+          "qty": 0.0
+        }
+      ]
+    },
+    {
+      "unit": "EXC-001",
+      "total": 674.0,
+      "values": [
+        {
+          "date": "7/12",
+          "qty": 119.0
+        },
+        {
+          "date": "8/12",
+          "qty": 119.0
+        },
+        {
+          "date": "9/12",
+          "qty": 0.0
+        },
+        {
+          "date": "10/12",
+          "qty": 345.0
+        },
+        {
+          "date": "11/12",
+          "qty": 91.0
+        },
+        {
+          "date": "12/12",
+          "qty": 0.0
+        },
+        {
+          "date": "13/12",
+          "qty": 0.0
+        }
+      ]
+    },
+    {
+      "unit": "EXC-012",
+      "total": 393.0,
+      "values": [
+        {
+          "date": "7/12",
+          "qty": 0.0
+        },
+        {
+          "date": "8/12",
+          "qty": 256.0
+        },
+        {
+          "date": "9/12",
+          "qty": 0.0
+        },
+        {
+          "date": "10/12",
+          "qty": 0.0
+        },
+        {
+          "date": "11/12",
+          "qty": 0.0
+        },
+        {
+          "date": "12/12",
+          "qty": 0.0
+        },
+        {
+          "date": "13/12",
+          "qty": 137.0
         }
       ]
     }
   ],
-  "maxQty": 795.0,
+  "maxQty": 706.0,
   "daysBack": 7
 };
 export const DT_SCORECARD = [
   {
-    "unit": "DT-067",
-    "frHm": 20.3,
-    "frKm": 1.08,
-    "fuel": 2397.0,
-    "records": 11,
-    "hmTotal": 118.1,
-    "kmTotal": 2222.0,
+    "unit": "DT-075",
+    "frHm": 19.58,
+    "frKm": 1.21,
+    "fuel": 2054.0,
+    "records": 10,
+    "hmTotal": 104.9,
+    "kmTotal": 1700.0,
+    "firstRefuel": false,
+    "percentile": 92.0,
+    "quartile": "Q4 (Boros)"
+  },
+  {
+    "unit": "DT-078",
+    "frHm": 18.94,
+    "frKm": 1.09,
+    "fuel": 2051.0,
+    "records": 12,
+    "hmTotal": 108.3,
+    "kmTotal": 1889.0,
     "firstRefuel": false,
     "percentile": 86.0,
     "quartile": "Q4 (Boros)"
   },
   {
-    "unit": "DT-058",
-    "frHm": 19.66,
-    "frKm": 1.07,
-    "fuel": 2355.0,
-    "records": 11,
-    "hmTotal": 119.8,
-    "kmTotal": 2200.0,
-    "firstRefuel": false,
-    "percentile": 77.0,
-    "quartile": "Q4 (Boros)"
-  },
-  {
-    "unit": "DT-071",
-    "frHm": 19.49,
-    "frKm": 1.16,
-    "fuel": 2337.0,
-    "records": 12,
-    "hmTotal": 119.9,
-    "kmTotal": 2019.0,
-    "firstRefuel": false,
-    "percentile": 71.0,
-    "quartile": "Q3"
-  },
-  {
-    "unit": "DT-075",
-    "frHm": 20.46,
-    "frKm": 1.2,
-    "fuel": 2329.0,
-    "records": 11,
-    "hmTotal": 113.8,
-    "kmTotal": 1941.0,
-    "firstRefuel": false,
-    "percentile": 89.0,
-    "quartile": "Q4 (Boros)"
-  },
-  {
-    "unit": "DT-066",
-    "frHm": 21.15,
-    "frKm": 2.4,
-    "fuel": 2294.0,
-    "records": 10,
-    "hmTotal": 108.5,
-    "kmTotal": 955.0,
-    "firstRefuel": false,
-    "percentile": 97.0,
-    "quartile": "Q4 (Boros)"
-  },
-  {
-    "unit": "DT-063",
-    "frHm": 20.57,
+    "unit": "DT-076",
+    "frHm": 18.39,
     "frKm": 1.11,
-    "fuel": 2292.0,
+    "fuel": 2049.0,
     "records": 11,
     "hmTotal": 111.4,
-    "kmTotal": 2065.0,
+    "kmTotal": 1854.0,
     "firstRefuel": false,
-    "percentile": 91.0,
-    "quartile": "Q4 (Boros)"
+    "percentile": 64.0,
+    "quartile": "Q3"
   },
   {
     "unit": "DT-030",
-    "frHm": 19.68,
+    "frHm": 18.39,
     "frKm": 1.12,
-    "fuel": 2264.0,
-    "records": 10,
-    "hmTotal": 115.0,
-    "kmTotal": 2020.0,
+    "fuel": 1999.0,
+    "records": 9,
+    "hmTotal": 108.7,
+    "kmTotal": 1783.0,
     "firstRefuel": false,
-    "percentile": 80.0,
-    "quartile": "Q4 (Boros)"
-  },
-  {
-    "unit": "DT-077",
-    "frHm": 19.43,
-    "frKm": 1.11,
-    "fuel": 2246.0,
-    "records": 11,
-    "hmTotal": 115.6,
-    "kmTotal": 2030.0,
-    "firstRefuel": false,
-    "percentile": 69.0,
-    "quartile": "Q3"
-  },
-  {
-    "unit": "DT-070",
-    "frHm": 18.75,
-    "frKm": 1.12,
-    "fuel": 2234.0,
-    "records": 11,
-    "hmTotal": 119.1,
-    "kmTotal": 1997.0,
-    "firstRefuel": false,
-    "percentile": 51.0,
+    "percentile": 64.0,
     "quartile": "Q3"
   },
   {
     "unit": "DT-069",
-    "frHm": 20.73,
-    "frKm": 1.09,
-    "fuel": 2222.0,
-    "records": 11,
-    "hmTotal": 107.2,
-    "kmTotal": 2045.0,
+    "frHm": 20.52,
+    "frKm": 1.74,
+    "fuel": 1989.0,
+    "records": 9,
+    "hmTotal": 96.9,
+    "kmTotal": 1142.0,
     "firstRefuel": false,
     "percentile": 94.0,
     "quartile": "Q4 (Boros)"
   },
   {
-    "unit": "DT-076",
-    "frHm": 21.64,
-    "frKm": 1.15,
-    "fuel": 2186.0,
+    "unit": "DT-071",
+    "frHm": 17.91,
+    "frKm": 1.1,
+    "fuel": 1988.0,
     "records": 10,
-    "hmTotal": 101.0,
-    "kmTotal": 1895.0,
+    "hmTotal": 111.0,
+    "kmTotal": 1813.0,
     "firstRefuel": false,
-    "percentile": 100.0,
-    "quartile": "Q4 (Boros)"
-  },
-  {
-    "unit": "DT-026",
-    "frHm": 18.63,
-    "frKm": 1.09,
-    "fuel": 2161.0,
-    "records": 10,
-    "hmTotal": 116.0,
-    "kmTotal": 1983.0,
-    "firstRefuel": false,
-    "percentile": 46.0,
-    "quartile": "Q2"
-  },
-  {
-    "unit": "DT-072",
-    "frHm": 18.55,
-    "frKm": 1.09,
-    "fuel": 2150.0,
-    "records": 11,
-    "hmTotal": 115.9,
-    "kmTotal": 1972.0,
-    "firstRefuel": false,
-    "percentile": 43.0,
-    "quartile": "Q2"
-  },
-  {
-    "unit": "DT-027",
-    "frHm": 18.9,
-    "frKm": 1.14,
-    "fuel": 2147.0,
-    "records": 10,
-    "hmTotal": 113.6,
-    "kmTotal": 1885.0,
-    "firstRefuel": false,
-    "percentile": 54.0,
+    "percentile": 53.0,
     "quartile": "Q3"
   },
   {
-    "unit": "DT-061",
-    "frHm": 17.72,
-    "frKm": 1.2,
-    "fuel": 2141.0,
-    "records": 11,
-    "hmTotal": 120.8,
-    "kmTotal": 1791.0,
-    "firstRefuel": false,
-    "percentile": 29.0,
-    "quartile": "Q2"
-  },
-  {
-    "unit": "DT-064",
-    "frHm": 19.83,
-    "frKm": 1.15,
-    "fuel": 2132.0,
+    "unit": "DT-067",
+    "frHm": 20.94,
+    "frKm": 1.07,
+    "fuel": 1974.0,
     "records": 10,
-    "hmTotal": 107.5,
-    "kmTotal": 1850.0,
+    "hmTotal": 94.3,
+    "kmTotal": 1849.0,
     "firstRefuel": false,
-    "percentile": 83.0,
+    "percentile": 97.0,
     "quartile": "Q4 (Boros)"
   },
   {
-    "unit": "DT-078",
-    "frHm": 19.16,
-    "frKm": 1.19,
-    "fuel": 2121.0,
-    "records": 9,
-    "hmTotal": 110.7,
-    "kmTotal": 1787.0,
-    "firstRefuel": false,
-    "percentile": 66.0,
-    "quartile": "Q3"
-  },
-  {
-    "unit": "DT-022",
-    "frHm": 17.7,
-    "frKm": 1.18,
-    "fuel": 2071.0,
-    "records": 11,
-    "hmTotal": 117.0,
-    "kmTotal": 1755.0,
-    "firstRefuel": false,
-    "percentile": 26.0,
-    "quartile": "Q2"
-  },
-  {
-    "unit": "DT-065",
-    "frHm": 18.17,
-    "frKm": 1.13,
-    "fuel": 2049.0,
+    "unit": "DT-066",
+    "frHm": 18.75,
+    "frKm": 2.27,
+    "fuel": 1924.0,
     "records": 10,
-    "hmTotal": 112.8,
-    "kmTotal": 1821.0,
+    "hmTotal": 102.6,
+    "kmTotal": 847.0,
     "firstRefuel": false,
-    "percentile": 37.0,
-    "quartile": "Q2"
-  },
-  {
-    "unit": "DT-074",
-    "frHm": 17.97,
-    "frKm": 1.17,
-    "fuel": 2020.0,
-    "records": 11,
-    "hmTotal": 112.4,
-    "kmTotal": 1733.0,
-    "firstRefuel": false,
-    "percentile": 34.0,
-    "quartile": "Q2"
-  },
-  {
-    "unit": "DT-019",
-    "frHm": 17.19,
-    "frKm": 1.17,
-    "fuel": 2010.0,
-    "records": 11,
-    "hmTotal": 116.9,
-    "kmTotal": 1723.0,
-    "firstRefuel": false,
-    "percentile": 23.0,
-    "quartile": "Q1 (Efisien)"
-  },
-  {
-    "unit": "DT-028",
-    "frHm": 19.65,
-    "frKm": 1.19,
-    "fuel": 1973.0,
-    "records": 10,
-    "hmTotal": 100.4,
-    "kmTotal": 1660.0,
-    "firstRefuel": false,
-    "percentile": 74.0,
+    "percentile": 75.0,
     "quartile": "Q3"
   },
   {
     "unit": "DT-029",
-    "frHm": 19.09,
-    "frKm": 1.21,
-    "fuel": 1964.0,
-    "records": 11,
-    "hmTotal": 102.9,
-    "kmTotal": 1619.0,
+    "frHm": 18.35,
+    "frKm": 1.17,
+    "fuel": 1902.0,
+    "records": 10,
+    "hmTotal": 103.7,
+    "kmTotal": 1629.0,
     "firstRefuel": false,
-    "percentile": 63.0,
+    "percentile": 58.0,
     "quartile": "Q3"
   },
   {
-    "unit": "DT-060",
-    "frHm": 18.52,
-    "frKm": 1.18,
-    "fuel": 1913.0,
+    "unit": "DT-058",
+    "frHm": 17.18,
+    "frKm": 1.03,
+    "fuel": 1870.0,
     "records": 9,
-    "hmTotal": 103.3,
-    "kmTotal": 1628.0,
-    "firstRefuel": false,
-    "percentile": 40.0,
-    "quartile": "Q2"
-  },
-  {
-    "unit": "DT-073",
-    "frHm": 18.66,
-    "frKm": 1.14,
-    "fuel": 1907.0,
-    "records": 10,
-    "hmTotal": 102.2,
-    "kmTotal": 1679.0,
-    "firstRefuel": false,
-    "percentile": 49.0,
-    "quartile": "Q2"
-  },
-  {
-    "unit": "DT-025",
-    "frHm": 17.14,
-    "frKm": 1.14,
-    "fuel": 1892.0,
-    "records": 9,
-    "hmTotal": 110.4,
-    "kmTotal": 1654.0,
-    "firstRefuel": false,
-    "percentile": 20.0,
-    "quartile": "Q1 (Efisien)"
-  },
-  {
-    "unit": "DT-062",
-    "frHm": 17.79,
-    "frKm": 1.15,
-    "fuel": 1866.0,
-    "records": 8,
-    "hmTotal": 104.9,
-    "kmTotal": 1628.0,
+    "hmTotal": 108.9,
+    "kmTotal": 1813.0,
     "firstRefuel": false,
     "percentile": 31.0,
     "quartile": "Q2"
   },
   {
-    "unit": "DT-068",
-    "frHm": 19.02,
-    "frKm": 1.22,
-    "fuel": 1843.0,
+    "unit": "DT-065",
+    "frHm": 17.66,
+    "frKm": 1.11,
+    "fuel": 1853.0,
     "records": 9,
-    "hmTotal": 96.9,
-    "kmTotal": 1516.0,
+    "hmTotal": 104.9,
+    "kmTotal": 1675.0,
     "firstRefuel": false,
-    "percentile": 57.0,
+    "percentile": 47.0,
+    "quartile": "Q2"
+  },
+  {
+    "unit": "DT-061",
+    "frHm": 17.55,
+    "frKm": 1.16,
+    "fuel": 1816.0,
+    "records": 9,
+    "hmTotal": 103.5,
+    "kmTotal": 1562.0,
+    "firstRefuel": false,
+    "percentile": 42.0,
+    "quartile": "Q2"
+  },
+  {
+    "unit": "DT-063",
+    "frHm": 19.01,
+    "frKm": 1.1,
+    "fuel": 1804.0,
+    "records": 9,
+    "hmTotal": 94.9,
+    "kmTotal": 1642.0,
+    "firstRefuel": false,
+    "percentile": 89.0,
+    "quartile": "Q4 (Boros)"
+  },
+  {
+    "unit": "DT-068",
+    "frHm": 18.43,
+    "frKm": 1.16,
+    "fuel": 1804.0,
+    "records": 9,
+    "hmTotal": 97.9,
+    "kmTotal": 1549.0,
+    "firstRefuel": false,
+    "percentile": 69.0,
     "quartile": "Q3"
   },
   {
-    "unit": "DT-044",
-    "frHm": 7.9,
-    "frKm": 1.3,
-    "fuel": 732.0,
-    "records": 3,
-    "hmTotal": 92.6,
-    "kmTotal": 561.0,
+    "unit": "DT-026",
+    "frHm": 17.52,
+    "frKm": 1.04,
+    "fuel": 1761.0,
+    "records": 8,
+    "hmTotal": 100.5,
+    "kmTotal": 1692.0,
+    "firstRefuel": false,
+    "percentile": 36.0,
+    "quartile": "Q2"
+  },
+  {
+    "unit": "DT-073",
+    "frHm": 17.58,
+    "frKm": 1.06,
+    "fuel": 1736.0,
+    "records": 10,
+    "hmTotal": 98.7,
+    "kmTotal": 1632.0,
+    "firstRefuel": false,
+    "percentile": 44.0,
+    "quartile": "Q2"
+  },
+  {
+    "unit": "DT-072",
+    "frHm": 16.43,
+    "frKm": 1.17,
+    "fuel": 1714.0,
+    "records": 9,
+    "hmTotal": 104.3,
+    "kmTotal": 1468.0,
+    "firstRefuel": false,
+    "percentile": 22.0,
+    "quartile": "Q1 (Efisien)"
+  },
+  {
+    "unit": "DT-074",
+    "frHm": 17.15,
+    "frKm": 1.14,
+    "fuel": 1670.0,
+    "records": 8,
+    "hmTotal": 97.4,
+    "kmTotal": 1467.0,
+    "firstRefuel": false,
+    "percentile": 28.0,
+    "quartile": "Q2"
+  },
+  {
+    "unit": "DT-070",
+    "frHm": 18.4,
+    "frKm": 1.11,
+    "fuel": 1656.0,
+    "records": 9,
+    "hmTotal": 90.0,
+    "kmTotal": 1487.0,
+    "firstRefuel": false,
+    "percentile": 67.0,
+    "quartile": "Q3"
+  },
+  {
+    "unit": "DT-019",
+    "frHm": 18.86,
+    "frKm": 1.16,
+    "fuel": 1624.0,
+    "records": 8,
+    "hmTotal": 86.1,
+    "kmTotal": 1404.0,
+    "firstRefuel": false,
+    "percentile": 81.0,
+    "quartile": "Q4 (Boros)"
+  },
+  {
+    "unit": "DT-077",
+    "frHm": 18.68,
+    "frKm": 1.11,
+    "fuel": 1599.0,
+    "records": 8,
+    "hmTotal": 85.6,
+    "kmTotal": 1444.0,
+    "firstRefuel": false,
+    "percentile": 72.0,
+    "quartile": "Q3"
+  },
+  {
+    "unit": "DT-027",
+    "frHm": 18.3,
+    "frKm": 1.13,
+    "fuel": 1596.0,
+    "records": 8,
+    "hmTotal": 87.2,
+    "kmTotal": 1408.0,
+    "firstRefuel": false,
+    "percentile": 56.0,
+    "quartile": "Q3"
+  },
+  {
+    "unit": "DT-028",
+    "frHm": 18.89,
+    "frKm": 1.19,
+    "fuel": 1564.0,
+    "records": 7,
+    "hmTotal": 82.8,
+    "kmTotal": 1314.0,
+    "firstRefuel": false,
+    "percentile": 83.0,
+    "quartile": "Q4 (Boros)"
+  },
+  {
+    "unit": "DT-062",
+    "frHm": 17.38,
+    "frKm": 1.36,
+    "fuel": 1559.0,
+    "records": 9,
+    "hmTotal": 89.7,
+    "kmTotal": 1147.0,
+    "firstRefuel": false,
+    "percentile": 33.0,
+    "quartile": "Q2"
+  },
+  {
+    "unit": "DT-022",
+    "frHm": 18.81,
+    "frKm": 1.15,
+    "fuel": 1522.0,
+    "records": 9,
+    "hmTotal": 80.9,
+    "kmTotal": 1325.0,
+    "firstRefuel": false,
+    "percentile": 78.0,
+    "quartile": "Q4 (Boros)"
+  },
+  {
+    "unit": "DT-060",
+    "frHm": 17.55,
+    "frKm": 1.19,
+    "fuel": 1491.0,
+    "records": 6,
+    "hmTotal": 85.0,
+    "kmTotal": 1252.0,
+    "firstRefuel": false,
+    "percentile": 42.0,
+    "quartile": "Q2"
+  },
+  {
+    "unit": "DT-064",
+    "frHm": 17.91,
+    "frKm": 1.08,
+    "fuel": 1421.0,
+    "records": 7,
+    "hmTotal": 79.3,
+    "kmTotal": 1315.0,
+    "firstRefuel": false,
+    "percentile": 53.0,
+    "quartile": "Q3"
+  },
+  {
+    "unit": "DT-010",
+    "frHm": 10.87,
+    "frKm": 1.47,
+    "fuel": 1168.0,
+    "records": 7,
+    "hmTotal": 107.4,
+    "kmTotal": 792.0,
+    "firstRefuel": false,
+    "percentile": 17.0,
+    "quartile": "Q1 (Efisien)"
+  },
+  {
+    "unit": "DT-025",
+    "frHm": 16.94,
+    "frKm": 1.11,
+    "fuel": 1092.0,
+    "records": 5,
+    "hmTotal": 64.5,
+    "kmTotal": 980.0,
+    "firstRefuel": false,
+    "percentile": 25.0,
+    "quartile": "Q1 (Efisien)"
+  },
+  {
+    "unit": "DT-017",
+    "frHm": 9.24,
+    "frKm": 1.42,
+    "fuel": 932.0,
+    "records": 4,
+    "hmTotal": 100.8,
+    "kmTotal": 658.0,
     "firstRefuel": false,
     "percentile": 3.0,
     "quartile": "Q1 (Efisien)"
   },
   {
-    "unit": "DT-010",
-    "frHm": 10.34,
-    "frKm": 1.61,
-    "fuel": 665.0,
-    "records": 3,
-    "hmTotal": 64.3,
-    "kmTotal": 414.0,
-    "firstRefuel": false,
-    "percentile": 14.0,
-    "quartile": "Q1 (Efisien)"
-  },
-  {
     "unit": "DT-023",
-    "frHm": 19.09,
-    "frKm": 0.63,
-    "fuel": 645.0,
-    "records": 2,
-    "hmTotal": 33.8,
-    "kmTotal": 1017.0,
+    "frHm": 21.37,
+    "frKm": 1.08,
+    "fuel": 686.0,
+    "records": 4,
+    "hmTotal": 32.1,
+    "kmTotal": 635.0,
     "firstRefuel": false,
-    "percentile": 63.0,
-    "quartile": "Q3"
+    "percentile": 100.0,
+    "quartile": "Q4 (Boros)"
   },
   {
     "unit": "DT-011",
-    "frHm": 10.22,
-    "frKm": 1.71,
-    "fuel": 642.0,
-    "records": 3,
-    "hmTotal": 62.8,
-    "kmTotal": 376.0,
-    "firstRefuel": false,
-    "percentile": 11.0,
-    "quartile": "Q1 (Efisien)"
-  },
-  {
-    "unit": "DT-015",
-    "frHm": 9.55,
-    "frKm": 2.0,
-    "fuel": 378.0,
-    "records": 2,
-    "hmTotal": 39.6,
-    "kmTotal": 189.0,
-    "firstRefuel": false,
-    "percentile": 9.0,
-    "quartile": "Q1 (Efisien)"
-  },
-  {
-    "unit": "DT-017",
-    "frHm": 8.34,
-    "frKm": 1.68,
-    "fuel": 307.0,
-    "records": 2,
-    "hmTotal": 36.8,
-    "kmTotal": 183.0,
+    "frHm": 10.19,
+    "frKm": 1.51,
+    "fuel": 680.0,
+    "records": 4,
+    "hmTotal": 66.7,
+    "kmTotal": 451.0,
     "firstRefuel": false,
     "percentile": 6.0,
     "quartile": "Q1 (Efisien)"
   },
   {
     "unit": "DT-008",
-    "frHm": 10.63,
-    "frKm": 1.74,
-    "fuel": 259.0,
-    "records": 1,
-    "hmTotal": 24.4,
-    "kmTotal": 149.0,
+    "frHm": 10.72,
+    "frKm": 1.48,
+    "fuel": 560.0,
+    "records": 2,
+    "hmTotal": 52.2,
+    "kmTotal": 377.0,
     "firstRefuel": false,
-    "percentile": 17.0,
+    "percentile": 14.0,
+    "quartile": "Q1 (Efisien)"
+  },
+  {
+    "unit": "DT-044",
+    "frHm": 10.34,
+    "frKm": 1.09,
+    "fuel": 278.0,
+    "records": 2,
+    "hmTotal": 26.9,
+    "kmTotal": 255.0,
+    "firstRefuel": false,
+    "percentile": 8.0,
+    "quartile": "Q1 (Efisien)"
+  },
+  {
+    "unit": "DT-004",
+    "frHm": 12.11,
+    "frKm": 1.67,
+    "fuel": 276.0,
+    "records": 1,
+    "hmTotal": 22.8,
+    "kmTotal": 165.0,
+    "firstRefuel": false,
+    "percentile": 19.0,
+    "quartile": "Q1 (Efisien)"
+  },
+  {
+    "unit": "DT-015",
+    "frHm": 10.6,
+    "frKm": 1.75,
+    "fuel": 196.0,
+    "records": 1,
+    "hmTotal": 18.5,
+    "kmTotal": 112.0,
+    "firstRefuel": false,
+    "percentile": 11.0,
     "quartile": "Q1 (Efisien)"
   }
 ];
@@ -2413,11 +2425,11 @@ export const EXC_SCORECARD = [
   {
     "unit": "EXC-026",
     "model": "SY365H",
-    "frHm": 32.59,
+    "frHm": 31.54,
     "frKm": 0,
-    "fuel": 3976.0,
-    "records": 12,
-    "hmTotal": 122.0,
+    "fuel": 3316.0,
+    "records": 10,
+    "hmTotal": 105.1,
     "firstRefuel": false,
     "percentile": 100.0,
     "quartile": "Q4 (Boros)"
@@ -2425,274 +2437,279 @@ export const EXC_SCORECARD = [
   {
     "unit": "EXC-014",
     "model": "SY365H",
-    "frHm": 29.81,
+    "frHm": 29.34,
     "frKm": 0,
-    "fuel": 3720.0,
-    "records": 12,
-    "hmTotal": 124.8,
+    "fuel": 3169.0,
+    "records": 10,
+    "hmTotal": 108.0,
     "firstRefuel": false,
     "percentile": 94.0,
     "quartile": "Q4 (Boros)"
   },
   {
-    "unit": "EXC-025",
-    "model": "SY215C",
-    "frHm": 17.45,
-    "frKm": 0,
-    "fuel": 1951.0,
-    "records": 10,
-    "hmTotal": 111.8,
-    "firstRefuel": false,
-    "percentile": 38.0,
-    "quartile": "Q2"
-  },
-  {
-    "unit": "EXC-028",
-    "model": "SY215C",
-    "frHm": 16.62,
-    "frKm": 0,
-    "fuel": 1898.0,
-    "records": 12,
-    "hmTotal": 114.2,
-    "firstRefuel": false,
-    "percentile": 25.0,
-    "quartile": "Q1 (Efisien)"
-  },
-  {
-    "unit": "EXC-030",
-    "model": "SY215C",
-    "frHm": 18.44,
-    "frKm": 0,
-    "fuel": 1896.0,
-    "records": 10,
-    "hmTotal": 102.8,
-    "firstRefuel": false,
-    "percentile": 56.0,
-    "quartile": "Q3"
-  },
-  {
-    "unit": "EXC-022",
-    "model": "SY215C",
-    "frHm": 19.18,
-    "frKm": 0,
-    "fuel": 1880.0,
-    "records": 10,
-    "hmTotal": 98.1,
-    "firstRefuel": false,
-    "percentile": 69.0,
-    "quartile": "Q3"
-  },
-  {
     "unit": "EXC-027",
     "model": "SY365H",
-    "frHm": 27.21,
+    "frHm": 27.28,
     "frKm": 0,
-    "fuel": 1790.0,
-    "records": 6,
-    "hmTotal": 65.8,
-    "firstRefuel": false,
-    "percentile": 81.0,
-    "quartile": "Q4 (Boros)"
-  },
-  {
-    "unit": "EXC-012",
-    "model": "SY215C",
-    "frHm": 18.19,
-    "frKm": 0,
-    "fuel": 1619.0,
-    "records": 9,
-    "hmTotal": 89.0,
-    "firstRefuel": false,
-    "percentile": 50.0,
-    "quartile": "Q2"
-  },
-  {
-    "unit": "EXC-029",
-    "model": "SY365H",
-    "frHm": 26.15,
-    "frKm": 0,
-    "fuel": 1475.0,
-    "records": 5,
-    "hmTotal": 56.4,
-    "firstRefuel": false,
-    "percentile": 75.0,
-    "quartile": "Q3"
-  },
-  {
-    "unit": "EXC-032",
-    "model": "SY215C",
-    "frHm": 17.09,
-    "frKm": 0,
-    "fuel": 1384.0,
-    "records": 8,
-    "hmTotal": 80.9,
-    "firstRefuel": false,
-    "percentile": 31.0,
-    "quartile": "Q2"
-  },
-  {
-    "unit": "EXC-031",
-    "model": "SY215C",
-    "frHm": 18.08,
-    "frKm": 0,
-    "fuel": 1068.0,
-    "records": 6,
-    "hmTotal": 59.1,
-    "firstRefuel": false,
-    "percentile": 44.0,
-    "quartile": "Q2"
-  },
-  {
-    "unit": "EXC-023",
-    "model": "SY215C",
-    "frHm": 15.65,
-    "frKm": 0,
-    "fuel": 1016.0,
-    "records": 5,
-    "hmTotal": 64.9,
-    "firstRefuel": false,
-    "percentile": 6.0,
-    "quartile": "Q1 (Efisien)"
-  },
-  {
-    "unit": "EXC-024",
-    "model": "SY215C",
-    "frHm": 16.25,
-    "frKm": 0,
-    "fuel": 857.0,
-    "records": 6,
-    "hmTotal": 52.7,
-    "firstRefuel": false,
-    "percentile": 19.0,
-    "quartile": "Q1 (Efisien)"
-  },
-  {
-    "unit": "EXC-001",
-    "model": "XE215C",
-    "frHm": 15.67,
-    "frKm": 0,
-    "fuel": 768.0,
-    "records": 3,
-    "hmTotal": 49.0,
-    "firstRefuel": false,
-    "percentile": 12.0,
-    "quartile": "Q1 (Efisien)"
-  },
-  {
-    "unit": "EXC-020",
-    "model": "SY365H",
-    "frHm": 28.22,
-    "frKm": 0,
-    "fuel": 706.0,
-    "records": 2,
-    "hmTotal": 25.0,
+    "fuel": 2670.0,
+    "records": 7,
+    "hmTotal": 97.9,
     "firstRefuel": false,
     "percentile": 88.0,
     "quartile": "Q4 (Boros)"
   },
   {
-    "unit": "EXC-011",
-    "model": "XE215C",
-    "frHm": 18.62,
+    "unit": "EXC-029",
+    "model": "SY365H",
+    "frHm": 24.7,
     "frKm": 0,
-    "fuel": 471.0,
-    "records": 2,
-    "hmTotal": 25.3,
+    "fuel": 2347.0,
+    "records": 7,
+    "hmTotal": 95.0,
     "firstRefuel": false,
-    "percentile": 62.0,
+    "percentile": 82.0,
+    "quartile": "Q4 (Boros)"
+  },
+  {
+    "unit": "EXC-032",
+    "model": "SY215C",
+    "frHm": 17.59,
+    "frKm": 0,
+    "fuel": 1676.0,
+    "records": 9,
+    "hmTotal": 95.3,
+    "firstRefuel": false,
+    "percentile": 65.0,
     "quartile": "Q3"
+  },
+  {
+    "unit": "EXC-028",
+    "model": "SY215C",
+    "frHm": 14.62,
+    "frKm": 0,
+    "fuel": 1635.0,
+    "records": 10,
+    "hmTotal": 111.8,
+    "firstRefuel": false,
+    "percentile": 18.0,
+    "quartile": "Q1 (Efisien)"
+  },
+  {
+    "unit": "EXC-024",
+    "model": "SY215C",
+    "frHm": 17.94,
+    "frKm": 0,
+    "fuel": 1586.0,
+    "records": 10,
+    "hmTotal": 88.4,
+    "firstRefuel": false,
+    "percentile": 71.0,
+    "quartile": "Q3"
+  },
+  {
+    "unit": "EXC-023",
+    "model": "SY215C",
+    "frHm": 16.08,
+    "frKm": 0,
+    "fuel": 1544.0,
+    "records": 10,
+    "hmTotal": 96.0,
+    "firstRefuel": false,
+    "percentile": 53.0,
+    "quartile": "Q3"
+  },
+  {
+    "unit": "EXC-031",
+    "model": "SY215C",
+    "frHm": 16.12,
+    "frKm": 0,
+    "fuel": 1453.0,
+    "records": 9,
+    "hmTotal": 90.1,
+    "firstRefuel": false,
+    "percentile": 59.0,
+    "quartile": "Q3"
+  },
+  {
+    "unit": "EXC-020",
+    "model": "SY365H",
+    "frHm": 23.66,
+    "frKm": 0,
+    "fuel": 1366.0,
+    "records": 6,
+    "hmTotal": 57.7,
+    "firstRefuel": false,
+    "percentile": 76.0,
+    "quartile": "Q4 (Boros)"
   },
   {
     "unit": "EXC-033",
     "model": "SY215C",
-    "frHm": 210.71,
+    "frHm": 14.75,
     "frKm": 0,
-    "fuel": 295.0,
+    "fuel": 1204.0,
+    "records": 6,
+    "hmTotal": 81.7,
+    "firstRefuel": false,
+    "percentile": 24.0,
+    "quartile": "Q1 (Efisien)"
+  },
+  {
+    "unit": "EXC-030",
+    "model": "SY215C",
+    "frHm": 15.97,
+    "frKm": 0,
+    "fuel": 1064.0,
+    "records": 5,
+    "hmTotal": 66.6,
+    "firstRefuel": false,
+    "percentile": 47.0,
+    "quartile": "Q2"
+  },
+  {
+    "unit": "EXC-025",
+    "model": "SY215C",
+    "frHm": 15.47,
+    "frKm": 0,
+    "fuel": 1062.0,
+    "records": 7,
+    "hmTotal": 68.7,
+    "firstRefuel": false,
+    "percentile": 35.0,
+    "quartile": "Q2"
+  },
+  {
+    "unit": "EXC-022",
+    "model": "SY215C",
+    "frHm": 15.66,
+    "frKm": 0,
+    "fuel": 932.0,
+    "records": 5,
+    "hmTotal": 59.5,
+    "firstRefuel": false,
+    "percentile": 41.0,
+    "quartile": "Q2"
+  },
+  {
+    "unit": "EXC-001",
+    "model": "XE215C",
+    "frHm": 14.37,
+    "frKm": 0,
+    "fuel": 674.0,
+    "records": 4,
+    "hmTotal": 46.9,
+    "firstRefuel": false,
+    "percentile": 12.0,
+    "quartile": "Q1 (Efisien)"
+  },
+  {
+    "unit": "EXC-012",
+    "model": "SY215C",
+    "frHm": 13.81,
+    "frKm": 0,
+    "fuel": 393.0,
+    "records": 2,
+    "hmTotal": 28.5,
+    "firstRefuel": false,
+    "percentile": 6.0,
+    "quartile": "Q1 (Efisien)"
+  },
+  {
+    "unit": "EXC-011",
+    "model": "XE215C",
+    "frHm": 15.31,
+    "frKm": 0,
+    "fuel": 147.0,
     "records": 1,
-    "hmTotal": 1.4,
-    "firstRefuel": true,
-    "percentile": 100,
-    "quartile": "Q4 (Boros)"
+    "hmTotal": 9.6,
+    "firstRefuel": false,
+    "percentile": 29.0,
+    "quartile": "Q2"
   }
 ];
 
 export const CATEGORY_BREAKDOWN = [
   {
     "cat": "Production",
-    "qty": 89914.4,
-    "records": 424,
-    "units": 52,
-    "frHm": 19.1,
-    "avgPerRec": 212.1,
+    "qty": 80095.0,
+    "records": 390,
+    "units": 53,
+    "frHm": 18.1,
+    "avgPerRec": 205.4,
     "subBreakdown": [
       {
         "jenis": "DUMP TRUCK",
-        "qty": 63143.3,
-        "units": 35
+        "qty": 53856.5,
+        "units": 36
       },
       {
         "jenis": "EXCAVATOR",
-        "qty": 26771.0,
+        "qty": 26238.5,
         "units": 17
       }
     ]
   },
   {
     "cat": "MHR",
-    "qty": 5502.4,
-    "records": 33,
+    "qty": 5352.0,
+    "records": 32,
     "units": 7,
-    "frHm": 11.7,
-    "avgPerRec": 166.7,
+    "frHm": 11.6,
+    "avgPerRec": 167.2,
     "subBreakdown": [
       {
         "jenis": "MOTOR GRADER",
-        "qty": 2718.4,
-        "units": 2
-      },
-      {
-        "jenis": "WATER TRUCK",
-        "qty": 1224.2,
+        "qty": 2948.8,
         "units": 2
       },
       {
         "jenis": "COMPACTOR",
-        "qty": 802.2,
-        "units": 1
+        "qty": 977.6,
+        "units": 2
+      },
+      {
+        "jenis": "WATER TRUCK",
+        "qty": 829.1,
+        "units": 2
       },
       {
         "jenis": "WHEEL LOADER",
-        "qty": 757.5,
-        "units": 2
+        "qty": 596.6,
+        "units": 1
       }
     ]
   },
   {
     "cat": "Support",
-    "qty": 1469.8,
-    "records": 28,
+    "qty": 2103.9,
+    "records": 30,
     "units": 11,
-    "frHm": 4.0,
-    "avgPerRec": 52.5,
+    "frHm": 3.3,
+    "avgPerRec": 70.1,
     "subBreakdown": [
       {
         "jenis": "TOYOTA HILUX",
-        "qty": 807.0,
+        "qty": 906.5,
         "units": 5
       },
       {
-        "jenis": "TOWER LAMP",
-        "qty": 291.0,
-        "units": 4
-      },
-      {
-        "jenis": "FUEL TRUCK",
-        "qty": 242.5,
+        "jenis": "HUB",
+        "qty": 680.1,
         "units": 1
       },
       {
+        "jenis": "FUEL TRUCK",
+        "qty": 255.8,
+        "units": 1
+      },
+      {
+        "jenis": "TOWER LAMP",
+        "qty": 141.0,
+        "units": 3
+      },
+      {
         "jenis": "MANHOUL",
-        "qty": 129.2,
+        "qty": 120.6,
         "units": 1
       }
     ]
@@ -2701,149 +2718,141 @@ export const CATEGORY_BREAKDOWN = [
 export const LOCATION_BREAKDOWN = [
   {
     "location": "Fuel Station",
-    "qty": 71682.1,
-    "records": 362,
-    "units": 56,
-    "avgPerRec": 198.0,
+    "qty": 60407.0,
+    "records": 324,
+    "units": 53,
+    "avgPerRec": 186.4,
     "catMix": {
-      "Interco": 66.6,
-      "MHR": 4956.4,
-      "Production": 65480.4,
-      "Support": 1178.8
-    }
-  },
-  {
-    "location": "ETO",
-    "qty": 11789.0,
-    "records": 48,
-    "units": 9,
-    "avgPerRec": 245.6,
-    "catMix": {
-      "MHR": 252.0,
-      "Production": 11317.0,
-      "Support": 220.0
+      "MHR": 4260.0,
+      "Production": 54184.1,
+      "Support": 1963.0
     }
   },
   {
     "location": "EFO",
-    "qty": 9231.0,
-    "records": 50,
-    "units": 12,
-    "avgPerRec": 184.6,
+    "qty": 10277.0,
+    "records": 44,
+    "units": 10,
+    "avgPerRec": 233.6,
     "catMix": {
-      "MHR": 294.0,
-      "Production": 8890.0,
+      "MHR": 292.1,
+      "Production": 9938.0,
       "Support": 47.0
     }
   },
   {
-    "location": "Jetty",
-    "qty": 3992.0,
-    "records": 25,
-    "units": 7,
-    "avgPerRec": 159.7,
+    "location": "ETO",
+    "qty": 10100.0,
+    "records": 42,
+    "units": 9,
+    "avgPerRec": 240.5,
     "catMix": {
-      "Production": 3968.0,
-      "Support": 24.0
+      "MHR": 800.0,
+      "Production": 9222.0,
+      "Support": 78.0
+    }
+  },
+  {
+    "location": "Jetty",
+    "qty": 6511.0,
+    "records": 41,
+    "units": 6,
+    "avgPerRec": 158.8,
+    "catMix": {
+      "Production": 6495.0,
+      "Support": 16.0
     }
   },
   {
     "location": "Mess TMI",
-    "qty": 259.0,
+    "qty": 256.0,
     "records": 1,
     "units": 1,
-    "avgPerRec": 259.0,
+    "avgPerRec": 256.0,
     "catMix": {
-      "Production": 259.0
+      "Production": 256.0
     }
   }
 ];
 export const SHIFT_ANALYSIS = [
   {
     "shift": "DS",
-    "qty": 95673.4,
-    "records": 480,
-    "units": 70,
-    "avgPerRec": 199.3
-  },
-  {
-    "shift": "NS",
-    "qty": 1279.6,
-    "records": 6,
-    "units": 6,
-    "avgPerRec": 213.3
+    "qty": 87551.0,
+    "records": 452,
+    "units": 71,
+    "avgPerRec": 193.7
   }
 ];
 export const OPERATORS = [
   {
-    "operator": "Gunianto",
-    "refuels": 11,
-    "qty": 3814.0,
-    "avgPerRec": 346.7,
-    "units": 2
-  },
-  {
-    "operator": "Zulkifli Mayang",
-    "refuels": 17,
-    "qty": 3389.4,
-    "avgPerRec": 199.4,
-    "units": 2
-  },
-  {
-    "operator": "Robi Menden",
-    "refuels": 9,
-    "qty": 3319.0,
-    "avgPerRec": 368.8,
-    "units": 1
-  },
-  {
-    "operator": "Moh. Yusup",
-    "refuels": 16,
-    "qty": 3259.1,
-    "avgPerRec": 203.7,
-    "units": 2
+    "operator": "Rusdin",
+    "refuels": 28,
+    "qty": 5206.6,
+    "avgPerRec": 186.0,
+    "units": 7
   },
   {
     "operator": "Sunding",
-    "refuels": 13,
-    "qty": 2632.6,
-    "avgPerRec": 202.5,
-    "units": 4
+    "refuels": 20,
+    "qty": 3799.9,
+    "avgPerRec": 190.0,
+    "units": 9
   },
   {
-    "operator": "Rizaldi Saputra",
-    "refuels": 11,
-    "qty": 2519.1,
-    "avgPerRec": 229.0,
-    "units": 3
-  },
-  {
-    "operator": "Irfan Jaya",
-    "refuels": 10,
-    "qty": 2195.2,
-    "avgPerRec": 219.5,
-    "units": 1
-  },
-  {
-    "operator": "La Ode Hasrul Anwar",
-    "refuels": 9,
-    "qty": 2040.1,
-    "avgPerRec": 226.7,
-    "units": 1
-  },
-  {
-    "operator": "Suandi A. Ladau",
-    "refuels": 9,
-    "qty": 2036.8,
-    "avgPerRec": 226.3,
-    "units": 1
-  },
-  {
-    "operator": "Moh Ariel Rusno",
-    "refuels": 11,
-    "qty": 2023.0,
-    "avgPerRec": 183.9,
+    "operator": "AHMAD QAIZAR MUHAMMAD",
+    "refuels": 15,
+    "qty": 2792.2,
+    "avgPerRec": 186.1,
     "units": 2
+  },
+  {
+    "operator": "Yakobus",
+    "refuels": 7,
+    "qty": 2523.0,
+    "avgPerRec": 360.4,
+    "units": 1
+  },
+  {
+    "operator": "Yudin Sappogo",
+    "refuels": 7,
+    "qty": 2373.0,
+    "avgPerRec": 339.0,
+    "units": 1
+  },
+  {
+    "operator": "Gunianto",
+    "refuels": 9,
+    "qty": 2162.0,
+    "avgPerRec": 240.2,
+    "units": 2
+  },
+  {
+    "operator": "Ramli Ku'e",
+    "refuels": 9,
+    "qty": 1998.7,
+    "avgPerRec": 222.1,
+    "units": 1
+  },
+  {
+    "operator": "Fendi Saputra",
+    "refuels": 13,
+    "qty": 1997.9,
+    "avgPerRec": 153.7,
+    "units": 2
+  },
+  {
+    "operator": "I Komang Tri Sastrawan",
+    "refuels": 5,
+    "qty": 1935.0,
+    "avgPerRec": 387.0,
+    "units": 1
+  },
+  {
+    "operator": "Alfait Halim",
+    "refuels": 9,
+    "qty": 1852.6,
+    "avgPerRec": 205.8,
+    "units": 1
   }
 ];
 export const ANOMALIES = [
@@ -2851,151 +2860,126 @@ export const ANOMALIES = [
     "id": "ANO-01",
     "type": "STOCK",
     "unit": "STOCK SITE BPSP",
-    "date": "30 Nov–6 Des",
-    "issue": "Stok turun tajam −46.005 L ke 35.031 L (di bawah ROP 45.000 L; sempat menyentuh 31.420 L pada 2 Des) akibat lonjakan konsumsi 96.953 L vs stock-in 50.948 L. Runway kritis hanya ~2,5 hari @ laju konsumsi 13.841 L/hari.",
+    "date": "7–13 Des",
+    "issue": "DARURAT STOK: Saldo EOD anjlok ke titik terendah 8.332 L pada 10 Des dan ditutup di 11.532 L pada 13 Des (−23.499 L net change). Sepanjang minggu stok selalu di bawah ROP 45.000 L dengan runway kritis hanya ~0,9 hari @ konsumsi 12.507 L/hari.",
     "severity": "HIGH",
     "status": "OPEN"
   },
   {
     "id": "ANO-02",
     "type": "VENDOR",
-    "unit": "PT. GENGGAM ENERGI BERJAYA",
-    "date": "3–4 Des",
-    "issue": "Vendor baru PT. Genggam Energi Berjaya memasok 50.948 L dalam 2 rit (3 Des: 35.948 L kurang 52 L; 4 Des: 15.000 L DONE). Kekurangan 52 L tanggal 3 Des belum tercatat penggantiannya.",
-    "severity": "MEDIUM",
+    "unit": "CENTRAL OIL & GENGGAM ENERGI",
+    "date": "7–12 Des",
+    "issue": "Suplai total 64.052 L dalam 5 rit kecil (Central Oil 40.000 L: 10k, 20k, 10k; Genggam Energi 24.052 L: 16.052 L termasuk ganti kurang 52 L tgl 3 Des & 8.000 L) masih jauh di bawah konsumsi mingguan 87.551 L.",
+    "severity": "HIGH",
     "status": "OPEN"
   },
   {
     "id": "ANO-03",
     "type": "OPERASI",
     "unit": "FLEET SITE BPSP",
-    "date": "30 Nov–3 Des",
-    "issue": "Lonjakan produksi agresif +64,8% WoW (96.887 L vs 58.802 L; 486 refuel, 70 unit aktif). 4 hari berturut-turut (30 Nov–3 Des) menembus >15.400 L/hari dengan puncak 16.991 L pada 2 Des.",
-    "severity": "INFO",
-    "status": "CLOSED"
+    "date": "7, 10 & 11 Des",
+    "issue": "Konsumsi mencapai rekor harian 18.218 L (7 Des, 96 refuel, 59 unit) dan 16.331 L (10 Des) yang menguras stok ke 8.332 L, diikuti penurunan tajam ke 4.775 L pada 11 Des (27 unit) saat menunggu kedatangan suplai 20.000 L.",
+    "severity": "HIGH",
+    "status": "OPEN"
   },
   {
     "id": "ANO-04",
     "type": "UNIT",
-    "unit": "EXC-033",
-    "date": "6 Des",
-    "issue": "Unit Excavator EXC-033 mencatat First Refueling pada 6 Des di EFO (295 L, HM_diff 1,4 jam → FR 210,7 L/HM; dikecualikan dari kuartil normal). Catatan: HM EXC-011 (2 Des) telah diperbaiki sehingga FR-nya kini normal di 18,62 L/HM.",
-    "severity": "INFO",
-    "status": "CLOSED"
+    "unit": "DT-017 / DT-011 / DT-044 / DT-015 / DT-008 / DT-010",
+    "date": "7–13 Des",
+    "issue": "6 DT konsisten mencatat FR rendah 9,2–10,9 L/HM (DT-017 9,24; DT-011 10,19; DT-044 10,34; DT-015 10,60; DT-008 10,72; DT-010 10,87 L/HM) selama 2 minggu berturut-turut — perlu konfirmasi tipe unit / kelas mesin atau kalibrasi HM.",
+    "severity": "MEDIUM",
+    "status": "OPEN"
   },
   {
     "id": "ANO-05",
-    "type": "UNIT",
-    "unit": "DT-044 / DT-017 / DT-015 / DT-011 / DT-010 / DT-008",
-    "date": "30 Nov–6 Des",
-    "issue": "6 DT mencatat FR agregat rendah <11 L/HM (DT-044 7,90; DT-017 8,34; DT-015 9,55; DT-011 10,22; DT-010 10,34; DT-008 10,63 L/HM) — indikasi missed-refuel atau beda kalibrasi HM. Catatan: HM DT-023 (1 Des) telah diperbaiki sehingga FR-nya kini normal di 19,09 L/HM.",
-    "severity": "MEDIUM",
-    "status": "OPEN"
-  },
-  {
-    "id": "ANO-06",
-    "type": "UNIT",
-    "unit": "EXC-026",
-    "date": "30 Nov–6 Des",
-    "issue": "EXC-026 (SY365H) mencatat FR 32,59 L/HM (3.976 L / 122,0 HM), sedikit melampaui batas atas normal kelas 360 (28–32 L/HM) selama 2 minggu berturut-turut.",
-    "severity": "MEDIUM",
-    "status": "OPEN"
-  },
-  {
-    "id": "ANO-07",
-    "type": "INTERCO",
-    "unit": "PT. MPS",
-    "date": "1 Des",
-    "issue": "1 transaksi inter-company PT. MPS sebesar 66,57 L pada 1 Des (LV 002 di Fuel Station; sudah di-exclude dari metrik fleet). Tidak ada transaksi HUB minggu ini (0 L).",
+    "type": "SUPPORT",
+    "unit": "HUB",
+    "date": "10 & 12 Des",
+    "issue": "Unit HUB mencatat 2 kali pengisian total 680,10 L (10 Des: 460,08 L; 12 Des: 220,02 L) di Fuel Station, mendorong kategori Support naik +43,2% WoW. Tidak ada transaksi inter-company PT. MPS minggu ini (0 L).",
     "severity": "INFO",
     "status": "CLOSED"
   },
   {
-    "id": "ANO-08",
+    "id": "ANO-06",
     "type": "DATA",
-    "unit": "FORMAT TANGGAL DESEMBER",
-    "date": "1–6 Des",
-    "issue": "Kolom Date untuk transaksi 1–6 Des menggunakan nama bulan Indonesia ('Des'); parser tanggal telah diperbarui agar seluruh baris Desember terbaca penuh tanpa drop.",
-    "severity": "INFO",
+    "unit": "KUALITAS DATA HM & EXC-026",
+    "date": "7–13 Des",
+    "issue": "Nol anomali HM_diff ekstrem atau remark error sepanjang 7–13 Des. EXC-026 kembali ke rentang normal (31,54 L/HM vs 32,59 base week) dan EXC-033 stabil di 14,75 L/HM.",
+    "severity": "GOOD",
     "status": "CLOSED"
   }
 ];
 export const DATA_QUALITY = {
-  "totalRecords": 486,
+  "totalRecords": 452,
   "missingHM": 0,
   "missingKM": 0,
-  "zeroOrNegHM": 17,
-  "hmOver50": 2,
-  "zeroOrNegKM": 156,
+  "zeroOrNegHM": 23,
+  "hmOver50": 0,
+  "zeroOrNegKM": 154,
   "missingOperator": 0,
   "missingLocation": 0,
   "bulkRows": 0,
-  "remarkFilled": 486,
+  "remarkFilled": 452,
   "completePct": 99.8
 };
 export const STOCK_SUMMARY = {
-  "startStock": 81036.3,
-  "endStock": 35031.23,
-  "minStock": 31420.16,
-  "minStockDate": "2/12",
-  "totalInRecorded": 50948.0,
-  "totalInCurrWeekRecorded": 50948.0,
-  "totalOutGross": 96953.07,
+  "startStock": 35031.23,
+  "endStock": 11532.2,
+  "minStock": 8332.48,
+  "minStockDate": "10/12",
+  "totalInRecorded": 64052.0,
+  "totalInCurrWeekRecorded": 64052.0,
+  "totalOutGross": 87551.03,
   "bpspLoanIn": 0,
   "bpspRepayOutPrev": 0,
   "bpspRepayOutCurr": 0,
-  "totalInVendorOnly": 50948.0,
-  "totalInCurrWeekVendorOnly": 50948.0,
-  "totalOutFleetNet": 96886.5,
-  "netChange": -46005.07,
-  "netChangeFleet": -45938.5,
+  "totalInVendorOnly": 64052.0,
+  "totalInCurrWeekVendorOnly": 64052.0,
+  "totalOutFleetNet": 87551.03,
+  "netChange": -23499.03,
+  "netChangeFleet": -23499.03,
   "stockInEvents": [
     {
-      "date": "3/12",
-      "qty": 35948.0,
+      "date": "7/12",
+      "qty": 16052.0,
       "type": "vendor",
       "vendor": "PT. GENGGAM ENERGI BERJAYA",
-      "remarks": "KURANG 52 LITER"
+      "remarks": "Tambahan kekurangan 52 liter di tgl 3"
     },
     {
-      "date": "4/12",
-      "qty": 15000.0,
+      "date": "8/12",
+      "qty": 8000.0,
       "type": "vendor",
       "vendor": "PT. GENGGAM ENERGI BERJAYA",
+      "remarks": "DONE"
+    },
+    {
+      "date": "9/12",
+      "qty": 10000.0,
+      "type": "vendor",
+      "vendor": "PT. CENTRAL OIL INDONESIA NICON",
+      "remarks": "DONE"
+    },
+    {
+      "date": "11/12",
+      "qty": 20000.0,
+      "type": "vendor",
+      "vendor": "PT. CENTRAL OIL INDONESIA NICON",
+      "remarks": "DONE"
+    },
+    {
+      "date": "12/12",
+      "qty": 10000.0,
+      "type": "vendor",
+      "vendor": "PT. CENTRAL OIL INDONESIA NICON",
       "remarks": "DONE"
     }
   ],
   "bpspEvents": []
 };
 export const STOCK_DATA = [
-  {
-    "date": "23/11",
-    "lastStock": 47689.36
-  },
-  {
-    "date": "24/11",
-    "lastStock": 57550.51
-  },
-  {
-    "date": "25/11",
-    "lastStock": 79184.97
-  },
-  {
-    "date": "26/11",
-    "lastStock": 102361.18
-  },
-  {
-    "date": "27/11",
-    "lastStock": 101101.66
-  },
-  {
-    "date": "28/11",
-    "lastStock": 93677.55
-  },
-  {
-    "date": "29/11",
-    "lastStock": 81036.3
-  },
   {
     "date": "30/11",
     "lastStock": 65165.58
@@ -3023,32 +3007,60 @@ export const STOCK_DATA = [
   {
     "date": "6/12",
     "lastStock": 35031.23
+  },
+  {
+    "date": "7/12",
+    "lastStock": 32865.09
+  },
+  {
+    "date": "8/12",
+    "lastStock": 27676.04
+  },
+  {
+    "date": "9/12",
+    "lastStock": 24663.86
+  },
+  {
+    "date": "10/12",
+    "lastStock": 8332.48
+  },
+  {
+    "date": "11/12",
+    "lastStock": 23557.28
+  },
+  {
+    "date": "12/12",
+    "lastStock": 25235.35
+  },
+  {
+    "date": "13/12",
+    "lastStock": 11532.2
   }
 ];
 export const VENDORS = [
   {
+    "vendor": "PT. CENTRAL OIL INDONESIA NICON",
+    "deliveries": 3,
+    "totalQty": 40000.0,
+    "avgQty": 13333.3,
+    "remarks": [
+      "DONE"
+    ]
+  },
+  {
     "vendor": "PT. GENGGAM ENERGI BERJAYA",
     "deliveries": 2,
-    "totalQty": 50948.0,
-    "avgQty": 25474.0,
+    "totalQty": 24052.0,
+    "avgQty": 12026.0,
     "remarks": [
-      "KURANG 52 LITER",
+      "Tambahan kekurangan 52 liter di tgl 3",
       "DONE"
     ]
   }
 ];
 export const INTER_COMPANY = {
-  "note": "Entry PT. MPS (66,57 L) pada 1 Des (LV 002) dicatat sebagai inter-company transfer dan di-exclude dari metrik fleet. Tidak ada transaksi HUB minggu ini (0 L).",
-  "events": [
-    {
-      "date": "2026-12-01",
-      "unit": "PT. MPS",
-      "qty": 66.57,
-      "direction": "OUT",
-      "type": "SITE_TRANSFER",
-      "note": "Refuel MPS"
-    }
-  ]
+  "note": "Tidak ada transaksi inter-company eksternal (PT. MPS / PT. KFM = 0 L) sepanjang 7–13 Des, sehingga Gross Ledger identik dengan Fleet Ops. Transaksi HUB (680,10 L pada 10 & 12 Des) masuk kategori Support operasional.",
+  "events": []
 };
 export const LOCATION_COLORS = [
   C.accent,
