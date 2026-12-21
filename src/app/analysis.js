@@ -158,42 +158,42 @@ export const EXCLUDE_FROM_FLEET = [
 ];
 
 export const KPI = {
-  "totalWeekGross": 46854.96,
+  "totalWeekGross": 47051.96,
   "totalPrevWeekGross": 87551.03,
-  "wowGross": -46.48,
-  "totalWeekFleet": 46756.97,
+  "wowGross": -46.26,
+  "totalWeekFleet": 46953.97,
   "totalPrevWeekFleet": 87551.03,
-  "wowFleet": -46.59,
-  "totalWeekNet": 46756.97,
+  "wowFleet": -46.37,
+  "totalWeekNet": 46953.97,
   "totalPrevWeekNet": 87551.03,
-  "wowNet": -46.59,
-  "fleetRateGross": 6693.6,
+  "wowNet": -46.37,
+  "fleetRateGross": 6721.7,
   "fleetRatePrevGross": 12507.3,
-  "fleetRateFleet": 6679.6,
+  "fleetRateFleet": 6707.7,
   "fleetRatePrevFleet": 12507.3,
   "dtFrHm": 15.42,
   "dtFrKm": 1.038,
-  "excFrHm": 19.24,
-  "currentStock": 29677.24,
-  "runwayDaysLow": 3.6,
-  "runwayDaysHigh": 4.4,
-  "fullOpsAvg": 6679.6,
+  "excFrHm": 19.16,
+  "currentStock": 32096.24,
+  "runwayDaysLow": 3.8,
+  "runwayDaysHigh": 4.8,
+  "fullOpsAvg": 6707.7,
   "activeDaysCurr": 7,
   "activeDaysPrev": 7,
   "activeUnitsCurr": 66,
   "activeUnitsPrev": 71,
-  "recordsCurr": 257,
+  "recordsCurr": 258,
   "recordsPrev": 452,
   "estCostIdr": 0,
   "bpspNote": "BPSP loan CLOSED. Gross = as-recorded. Fleet = exclude interco (PT. MPS). HUB masuk Support."
 };
 export const EXECUTIVE = {
-  "headline": "Konsumsi turun tajam ke 46.855 L gross (−46,5% WoW vs 87.551 L) dan 46.757 L fleet (−46,6% WoW; rata-rata 6.680 L/hari, interco PT. MPS 98 L, HUB 0 L) akibat penjatahan DT (150 L pada 16–17 Des & 100 L pada 18 Des) serta STOP PRODUKSI mulai 19 Des (kegiatan hanya perapian dome: 1.155 L pada 19 Des & 0 L pada 20 Des). Efek partial refuel membuat FR Dump Truck terbaca turun semu ke 15,42 L/HM (dari 17,31), sedangkan FR Excavator stabil di 19,24 L/HM (dari 20,08). Pasokan 65.000 L dari PT. Central Oil Indonesia Nicon (45.000 L) dan vendor baru PT. Junama Inti Karma (20.000 L) memulihkan stok akhir ke 29.677 L (+18.145 L net change; runway ~4,4 hari, Risk MEDIUM — masih di bawah ROP 45.000 L).",
+  "headline": "Konsumsi turun tajam ke 47.052 L gross (−46,3% WoW vs 87.551 L) dan 46.954 L fleet (−46,4% WoW; rata-rata 6.708 L/hari, interco PT. MPS 98 L, HUB 0 L) akibat penjatahan DT (150 L pada 16–17 Des & 100 L pada 18 Des) serta STOP PRODUKSI mulai 19 Des (kegiatan hanya perapian dome: 1.155 L pada 19 Des & 197 L EXC-033 pada 20 Des). Efek partial refuel membuat FR Dump Truck terbaca turun semu ke 15,42 L/HM (dari 17,31), sedangkan FR Excavator stabil di 19,16 L/HM (dari 20,08). Pasokan 65.000 L dari PT. Central Oil Indonesia Nicon (45.000 L) dan vendor baru PT. Junama Inti Karma (20.000 L) memulihkan stok akhir ke 32.096 L (+17.948 L net change dari 14.148 L; sempat menyentuh 181 L pada 17 Des; runway ~4,8 hari, Risk MEDIUM — masih di bawah ROP 45.000 L).",
   "riskLevel": "MEDIUM",
   "keyPoints": [
-    "⛽ Stok pulih ke 29.677 L (+18.145 L net change) berkat suplai 65.000 L (Central Oil 45k + Junama Inti Karma 20k); masih < ROP 45.000 L",
-    "🛑 Stop produksi mulai 19 Des (hanya perapian dome: 1.155 L tgl 19 & 0 L tgl 20) + rationing 16–18 Des → fleet −46,6% WoW",
-    "⚠️ FR DT 15,42 L/HM (efek partial refuel 100–150 L) & FR EXC 19,24 L/HM (dari 20,08 base week)",
+    "⛽ Stok pulih ke 32.096 L (+17.948 L net change; sempat 181 L tgl 17 Des) berkat suplai 65.000 L (Central Oil 45k + Junama Inti Karma 20k)",
+    "🛑 Stop produksi mulai 19 Des (hanya perapian dome: 1.155 L tgl 19 & 197 L tgl 20) + rationing 16–18 Des → fleet −46,4% WoW",
+    "⚠️ FR DT 15,42 L/HM (efek partial refuel 100–150 L) & FR EXC 19,16 L/HM (dari 20,08 base week)",
     "🚛 Unit aktif 66 (−5 vs 71 base week); interco PT. MPS 98 L (16 & 19 Des), HUB 0 L"
   ],
   "dtEfficiency": {
@@ -428,14 +428,14 @@ export const DAILY = [
     "day": "Min",
     "dayIdx": 6,
     "week": "curr",
-    "prod": 0.0,
+    "prod": 197.0,
     "mhr": 0.0,
     "supp": 0.0,
     "interco": 0.0,
-    "total": 0.0,
-    "fleet": 0.0,
-    "records": 0,
-    "units": 0,
+    "total": 197.0,
+    "fleet": 197.0,
+    "records": 1,
+    "units": 1,
     "mode": "FULL"
   }
 ];
@@ -550,8 +550,8 @@ export const FORECAST = {
       "isoDate": "2026-12-20",
       "day": "Min",
       "week": "curr",
-      "actual": 0.0,
-      "ma7": 6693.6
+      "actual": 197.0,
+      "ma7": 6721.7
     }
   ],
   "forecast": [
@@ -614,36 +614,36 @@ export const WEEK_COMPARISON = {
   },
   "curr": {
     "label": "14–20 Des",
-    "total": 46854.96,
-    "fleet": 46756.97,
-    "avgDaily": 6693.6,
-    "avgFleetDaily": 6679.6,
-    "records": 257,
+    "total": 47051.96,
+    "fleet": 46953.97,
+    "avgDaily": 6721.7,
+    "avgFleetDaily": 6707.7,
+    "records": 258,
     "units": 66,
     "activeDays": 7,
-    "prod": 41507.3,
+    "prod": 41704.3,
     "mhr": 4002.8,
     "supp": 1246.8,
     "interco": 98.0,
     "dtQty": 26193.7,
-    "excQty": 15313.6,
+    "excQty": 15510.6,
     "dtFrHm": 15.42,
-    "excFrHm": 19.24,
+    "excFrHm": 19.16,
     "bpspRepay": 0
   },
   "deltas": {
-    "total": -46.48,
-    "fleet": -46.59,
-    "avgDaily": -46.48,
-    "records": -43.14,
+    "total": -46.26,
+    "fleet": -46.37,
+    "avgDaily": -46.26,
+    "records": -42.92,
     "units": -7.04,
-    "prod": -48.18,
+    "prod": -47.93,
     "mhr": -25.21,
     "supp": -40.74,
     "dtQty": -51.36,
-    "excQty": -41.64,
+    "excQty": -40.89,
     "dtFrHm": -10.92,
-    "excFrHm": -4.18
+    "excFrHm": -4.58
   }
 };
 export const DOW_COMPARISON = [
@@ -693,8 +693,8 @@ export const DOW_COMPARISON = [
     "day": "Min",
     "dayIdx": 6,
     "prev": 13703.1,
-    "curr": 0.0,
-    "delta": -100.0
+    "curr": 197.0,
+    "delta": -98.6
   }
 ];
 export const DAILY_FLEET_TREND = [
@@ -860,11 +860,11 @@ export const DAILY_FLEET_TREND = [
     "day": "Min",
     "week": "curr",
     "dtQty": 0.0,
-    "excQty": 0.0,
+    "excQty": 197.0,
     "dtUnits": 0,
-    "excUnits": 0,
+    "excUnits": 1,
     "dtFrHm": 0.0,
-    "excFrHm": 0.0
+    "excFrHm": 14.75
   }
 ];
 
@@ -1416,10 +1416,10 @@ export const EXC_DAILY_MATRIX = {
     "EXC-014",
     "EXC-027",
     "EXC-029",
+    "EXC-033",
     "EXC-012",
     "EXC-025",
     "EXC-028",
-    "EXC-033",
     "EXC-022",
     "EXC-031",
     "EXC-023",
@@ -1576,6 +1576,40 @@ export const EXC_DAILY_MATRIX = {
       ]
     },
     {
+      "unit": "EXC-033",
+      "total": 1067.0,
+      "values": [
+        {
+          "date": "14/12",
+          "qty": 249.0
+        },
+        {
+          "date": "15/12",
+          "qty": 166.0
+        },
+        {
+          "date": "16/12",
+          "qty": 209.0
+        },
+        {
+          "date": "17/12",
+          "qty": 0.0
+        },
+        {
+          "date": "18/12",
+          "qty": 246.0
+        },
+        {
+          "date": "19/12",
+          "qty": 0.0
+        },
+        {
+          "date": "20/12",
+          "qty": 197.0
+        }
+      ]
+    },
+    {
       "unit": "EXC-012",
       "total": 961.0,
       "values": [
@@ -1666,40 +1700,6 @@ export const EXC_DAILY_MATRIX = {
         {
           "date": "18/12",
           "qty": 0.0
-        },
-        {
-          "date": "19/12",
-          "qty": 0.0
-        },
-        {
-          "date": "20/12",
-          "qty": 0.0
-        }
-      ]
-    },
-    {
-      "unit": "EXC-033",
-      "total": 870.0,
-      "values": [
-        {
-          "date": "14/12",
-          "qty": 249.0
-        },
-        {
-          "date": "15/12",
-          "qty": 166.0
-        },
-        {
-          "date": "16/12",
-          "qty": 209.0
-        },
-        {
-          "date": "17/12",
-          "qty": 0.0
-        },
-        {
-          "date": "18/12",
-          "qty": 246.0
         },
         {
           "date": "19/12",
@@ -2423,6 +2423,18 @@ export const EXC_SCORECARD = [
     "quartile": "Q4 (Boros)"
   },
   {
+    "unit": "EXC-033",
+    "model": "SY215C",
+    "frHm": 15.87,
+    "frKm": 0,
+    "fuel": 1067.0,
+    "records": 5,
+    "hmTotal": 67.2,
+    "firstRefuel": false,
+    "percentile": 47.0,
+    "quartile": "Q2"
+  },
+  {
     "unit": "EXC-012",
     "model": "SY215C",
     "frHm": 18.54,
@@ -2457,18 +2469,6 @@ export const EXC_SCORECARD = [
     "firstRefuel": false,
     "percentile": 41.0,
     "quartile": "Q2"
-  },
-  {
-    "unit": "EXC-033",
-    "model": "SY215C",
-    "frHm": 16.14,
-    "frKm": 0,
-    "fuel": 870.0,
-    "records": 4,
-    "hmTotal": 53.9,
-    "firstRefuel": false,
-    "percentile": 53.0,
-    "quartile": "Q3"
   },
   {
     "unit": "EXC-022",
@@ -2551,8 +2551,8 @@ export const EXC_SCORECARD = [
     "records": 2,
     "hmTotal": 27.1,
     "firstRefuel": false,
-    "percentile": 47.0,
-    "quartile": "Q2"
+    "percentile": 53.0,
+    "quartile": "Q3"
   },
   {
     "unit": "EXC-002",
@@ -2583,8 +2583,8 @@ export const EXC_SCORECARD = [
 export const CATEGORY_BREAKDOWN = [
   {
     "cat": "Production",
-    "qty": 41507.3,
-    "records": 215,
+    "qty": 41704.3,
+    "records": 216,
     "units": 49,
     "frHm": 16.6,
     "avgPerRec": 193.1,
@@ -2596,7 +2596,7 @@ export const CATEGORY_BREAKDOWN = [
       },
       {
         "jenis": "EXCAVATOR",
-        "qty": 15313.6,
+        "qty": 15510.6,
         "units": 17
       }
     ]
@@ -2670,14 +2670,14 @@ export const CATEGORY_BREAKDOWN = [
 export const LOCATION_BREAKDOWN = [
   {
     "location": "Fuel Station",
-    "qty": 33235.7,
-    "records": 194,
+    "qty": 33432.7,
+    "records": 195,
     "units": 53,
-    "avgPerRec": 171.3,
+    "avgPerRec": 171.4,
     "catMix": {
       "Interco": 98.0,
       "MHR": 3273.8,
-      "Production": 28843.0,
+      "Production": 29040.0,
       "Support": 1020.8
     }
   },
@@ -2727,10 +2727,10 @@ export const LOCATION_BREAKDOWN = [
 export const SHIFT_ANALYSIS = [
   {
     "shift": "DS",
-    "qty": 46752.4,
-    "records": 256,
+    "qty": 46949.4,
+    "records": 257,
     "units": 67,
-    "avgPerRec": 182.6
+    "avgPerRec": 182.7
   },
   {
     "shift": "NS",
@@ -2805,11 +2805,11 @@ export const OPERATORS = [
     "units": 3
   },
   {
-    "operator": "ANDRI KALA' LEMBANG",
+    "operator": "sunding",
     "refuels": 7,
-    "qty": 1243.1,
-    "avgPerRec": 177.6,
-    "units": 1
+    "qty": 1293.6,
+    "avgPerRec": 184.8,
+    "units": 3
   }
 ];
 export const ANOMALIES = [
@@ -2818,7 +2818,7 @@ export const ANOMALIES = [
     "type": "STOCK",
     "unit": "STOCK SITE BPSP",
     "date": "14–20 Des",
-    "issue": "Stok pulih +18.145 L dari 11.532 L menjadi 29.677 L (20 Des) berkat pasokan 65.000 L (Central Oil 45.000 L & vendor baru PT. Junama Inti Karma 20.000 L). Sempat menipis kritis pada 16–17 Des (ledger −2.435 L pada 17 Des; selisih minor sounding fisik) sebelum 32.000 L tiba 18 Des.",
+    "issue": "Stok sempat menipis hingga titik kritis 181 L pada 17 Des (setelah pengembalian 2.616 L Unit Rental BPSP pada 12 Des terinput) sebelum pasokan 32.000 L tiba 18 Des dan 5.000 L pada 19 Des. Saldo akhir pulih +17.948 L dari 14.148 L menjadi 32.096 L (20 Des), masih di bawah ROP 45.000 L.",
     "severity": "MEDIUM",
     "status": "OPEN"
   },
@@ -2827,7 +2827,7 @@ export const ANOMALIES = [
     "type": "OPERASI",
     "unit": "STOP PRODUKSI & PERAPIAN DOME",
     "date": "16–20 Des",
-    "issue": "Penjatahan DT (~150 L pada 16–17 Des & ~100 L pada 18 Des) saat stok menipis, dilanjutkan STOP PRODUKSI mulai 19 Des (kegiatan hanya perapian dome: 1.155 L pada 19 Des & 0 L pada 20 Des). Total konsumsi fleet turun −46,6% WoW.",
+    "issue": "Penjatahan DT (~150 L pada 16–17 Des & ~100 L pada 18 Des) saat stok menipis, dilanjutkan STOP PRODUKSI mulai 19 Des (kegiatan hanya perapian dome: 1.155 L pada 19 Des & 197 L EXC-033 pada 20 Des). Total konsumsi fleet turun −46,4% WoW.",
     "severity": "INFO",
     "status": "CLOSED"
   },
@@ -2869,34 +2869,34 @@ export const ANOMALIES = [
   }
 ];
 export const DATA_QUALITY = {
-  "totalRecords": 257,
+  "totalRecords": 258,
   "missingHM": 0,
   "missingKM": 0,
   "zeroOrNegHM": 13,
   "hmOver50": 1,
-  "zeroOrNegKM": 88,
+  "zeroOrNegKM": 89,
   "missingOperator": 0,
   "missingLocation": 0,
   "bulkRows": 0,
-  "remarkFilled": 257,
+  "remarkFilled": 258,
   "completePct": 99.8
 };
 export const STOCK_SUMMARY = {
-  "startStock": 11532.2,
-  "endStock": 29677.24,
-  "minStock": -2435.22,
+  "startStock": 14148.2,
+  "endStock": 32096.24,
+  "minStock": 180.78,
   "minStockDate": "17/12",
   "totalInRecorded": 65000.0,
   "totalInCurrWeekRecorded": 65000.0,
-  "totalOutGross": 46854.96,
+  "totalOutGross": 47051.96,
   "bpspLoanIn": 0,
   "bpspRepayOutPrev": 0,
   "bpspRepayOutCurr": 0,
   "totalInVendorOnly": 65000.0,
   "totalInCurrWeekVendorOnly": 65000.0,
-  "totalOutFleetNet": 46756.97,
-  "netChange": 18145.04,
-  "netChangeFleet": 18243.03,
+  "totalOutFleetNet": 46953.97,
+  "netChange": 17948.04,
+  "netChangeFleet": 18046.03,
   "stockInEvents": [
     {
       "date": "14/12",
@@ -2952,39 +2952,39 @@ export const STOCK_DATA = [
   },
   {
     "date": "12/12",
-    "lastStock": 25235.35
+    "lastStock": 27851.35
   },
   {
     "date": "13/12",
-    "lastStock": 11532.2
+    "lastStock": 14148.2
   },
   {
     "date": "14/12",
-    "lastStock": 24518.93
+    "lastStock": 27134.93
   },
   {
     "date": "15/12",
-    "lastStock": 15502.67
+    "lastStock": 18118.67
   },
   {
     "date": "16/12",
-    "lastStock": 5654.15
+    "lastStock": 8270.15
   },
   {
     "date": "17/12",
-    "lastStock": -2435.22
+    "lastStock": 180.78
   },
   {
     "date": "18/12",
-    "lastStock": 25832.07
+    "lastStock": 28448.07
   },
   {
     "date": "19/12",
-    "lastStock": 29677.24
+    "lastStock": 32293.24
   },
   {
     "date": "20/12",
-    "lastStock": 29677.24
+    "lastStock": 32096.24
   }
 ];
 export const VENDORS = [

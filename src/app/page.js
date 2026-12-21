@@ -108,12 +108,12 @@ import {
 /* ═══════════════ KONTEKS BISNIS & ATURAN OPERASIONAL ═══════════════ */
 const DAILY_ISSUES = [
   { date: "2026-12-14", mode: "FULL", issue: "Stock-in 28.000 L Central Oil; konsumsi tertinggi 15.013 L (73 rec); EXC-028 FR 56,6 L/HM" },
-  { date: "2026-12-15", mode: "FULL", issue: "Tanpa stock-in; konsumsi 9.016 L (52 rec, 48 unit); stok 15.503 L" },
-  { date: "2026-12-16", mode: "PARTIAL", issue: "Tanpa stock-in; rationing DT ~150 L/unit; konsumsi 9.849 L; Interco MPS 42 L; stok 5.654 L" },
-  { date: "2026-12-17", mode: "PARTIAL", issue: "Rationing DT ~150 L berlanjut; konsumsi 8.089 L; stok kritis sebelum pasokan 18 Des" },
+  { date: "2026-12-15", mode: "FULL", issue: "Tanpa stock-in; konsumsi 9.016 L (52 rec, 48 unit); stok 18.119 L" },
+  { date: "2026-12-16", mode: "PARTIAL", issue: "Tanpa stock-in; rationing DT ~150 L/unit; konsumsi 9.849 L; Interco MPS 42 L; stok 8.270 L" },
+  { date: "2026-12-17", mode: "PARTIAL", issue: "Rationing DT ~150 L berlanjut; konsumsi 8.089 L; stok terendah 181 L sebelum pasokan 18 Des" },
   { date: "2026-12-18", mode: "PARTIAL", issue: "Stock-in 32.000 L (Central Oil 17k + Junama Inti Karma 15k); rationing DT ~100 L (3.733 L)" },
   { date: "2026-12-19", mode: "PARTIAL", issue: "STOP PRODUKSI (hanya perapian dome: 1.155 L, 8 unit); Stock-in 5.000 L Junama; Interco MPS 56 L" },
-  { date: "2026-12-20", mode: "PARTIAL", issue: "STOP PRODUKSI (perapian dome — 0 transaksi); stok akhir pulih ke 29.677 L" },
+  { date: "2026-12-20", mode: "PARTIAL", issue: "STOP PRODUKSI (perapian dome: EXC-033 197 L); stok akhir pulih ke 32.096 L" },
 ];
 
 /* ─────────────────────────── HELPERS ─────────────────────────── */
@@ -329,13 +329,13 @@ const generateNarratives = () => {
     severity: "MEDIUM",
     title: `Stok pulih ke ${fmt(STOCK_SUMMARY.endStock)} L (+${fmt(STOCK_SUMMARY.endStock - STOCK_SUMMARY.startStock)} L net change) — masih di bawah ROP 45.000 L`,
     why:
-      `Stok awal ${fmt(STOCK_SUMMARY.startStock)} L (13 Des EOD) bertambah +${fmt(STOCK_SUMMARY.endStock - STOCK_SUMMARY.startStock)} L menjadi ${fmt(STOCK_SUMMARY.endStock)} L pada 20 Des berkat pasokan 65.000 L (4 rit, seluruhnya DONE tanpa selisih): PT. Central Oil Indonesia Nicon 45.000 L (14 Des: 28k; 18 Des: 17k) dan vendor baru PT. Junama Inti Karma 20.000 L (18 Des: 15k; 19 Des: 5k). ` +
-      `Stok sempat menipis sangat kritis pada 16–17 Des (tercatat ledger −2.435 L pada 17 Des; selisih minor sounding fisik) sebelum 32.000 L masuk pada 18 Des.`,
+      `Stok awal ${fmt(STOCK_SUMMARY.startStock)} L (13 Des EOD, termasuk 2.616 L Unit Rental BPSP pada 12 Des) bertambah +${fmt(STOCK_SUMMARY.endStock - STOCK_SUMMARY.startStock)} L menjadi ${fmt(STOCK_SUMMARY.endStock)} L pada 20 Des berkat pasokan 65.000 L (4 rit, seluruhnya DONE tanpa selisih): PT. Central Oil Indonesia Nicon 45.000 L (14 Des: 28k; 18 Des: 17k) dan vendor baru PT. Junama Inti Karma 20.000 L (18 Des: 15k; 19 Des: 5k). ` +
+      `Stok sempat menyentuh titik terendah ${fmt(STOCK_SUMMARY.minStock)} L pada 17 Des sebelum 32.000 L masuk pada 18 Des.`,
     impact:
-      `Runway membaik ke ~${KPI.runwayDaysHigh.toFixed(1)} hari @ konsumsi rata-rata minggu ini (${fmt(KPI.fleetRateFleet)} L/hari) dan tekanan stok mereda karena stop produksi sejak 19 Des. Namun saldo 29.677 L masih di bawah ROP 45.000 L jika produksi penuh dibuka kembali.`,
+      `Runway membaik ke ~${KPI.runwayDaysHigh.toFixed(1)} hari @ konsumsi rata-rata minggu ini (${fmt(KPI.fleetRateFleet)} L/hari) dan tekanan stok mereda karena stop produksi sejak 19 Des. Namun saldo ${fmt(STOCK_SUMMARY.endStock)} L masih di bawah ROP 45.000 L jika produksi penuh dibuka kembali.`,
     actions: [
-      "Tambahkan pasokan ≥ 25.000–30.000 L sebelum produksi penuh dibuka kembali agar stok berada di atas ROP 45.000 L",
-      "Lakukan rekonsiliasi sounding fisik tangki terhadap saldo ledger (selisih minor ~2.500 L terlihat pada 17 Des)",
+      "Tambahkan pasokan ≥ 20.000–30.000 L sebelum produksi penuh dibuka kembali agar stok berada di atas ROP 45.000 L",
+      "Pertahankan diversifikasi multi-vendor (Central Oil, Junama Inti Karma, Genggam Energi, & Rebetsya) untuk mencegah stok kembali menyentuh level kritis",
     ],
   });
 
@@ -353,12 +353,12 @@ const generateNarratives = () => {
     id: "N-02",
     category: "Produksi",
     severity: "INFO",
-    title: `Konsumsi Fleet turun −46,6% WoW (${fmt(KPI.totalWeekFleet)} L vs ${fmt(KPI.totalPrevWeekFleet)} L) — Stop Produksi sejak 19 Des`,
+    title: `Konsumsi Fleet turun −46,4% WoW (${fmt(KPI.totalWeekFleet)} L vs ${fmt(KPI.totalPrevWeekFleet)} L) — Stop Produksi sejak 19 Des`,
     why:
-      `Konsumsi fleet turun dari ${fmt(KPI.totalPrevWeekFleet)} L ke ${fmt(KPI.totalWeekFleet)} L (−46,6% WoW; 257 refuel, 66 unit aktif). ` +
-      `Pola harian mencerminkan 2 fase: (1) penjatahan DT ~150 L pada 16–17 Des & ~100 L pada 18 Des (3.733 L) saat stok menipis, dan (2) STOP PRODUKSI sejak 19 Des dengan kegiatan terbatas pada perapian dome (1.155 L pada 19 Des & 0 L pada 20 Des).`,
+      `Konsumsi fleet turun dari ${fmt(KPI.totalPrevWeekFleet)} L ke ${fmt(KPI.totalWeekFleet)} L (−46,4% WoW; 258 refuel, 66 unit aktif). ` +
+      `Pola harian mencerminkan 2 fase: (1) penjatahan DT ~150 L pada 16–17 Des & ~100 L pada 18 Des (3.733 L) saat stok menipis, dan (2) STOP PRODUKSI sejak 19 Des dengan kegiatan terbatas pada perapian dome (1.155 L pada 19 Des & 197 L EXC-033 pada 20 Des).`,
     impact:
-      `Penurunan volume Dump Truck (−51,4%) dan Excavator (−41,6%) sesuai jadwal stop produksi mulai 19 Des dan membantu pemulihan buffer stok tangki.`,
+      `Penurunan volume Dump Truck (−51,4%) dan Excavator (−40,9%) sesuai jadwal stop produksi mulai 19 Des dan membantu pemulihan buffer stok tangki.`,
     actions: [
       "Manfaatkan masa stop produksi / perapian dome untuk membangun kembali buffer stok di atas 45.000 L",
       "Siapkan jadwal refuel penuh (full-tank) saat operasi produksi dibuka kembali",
@@ -409,9 +409,9 @@ const generateNarratives = () => {
     id: "N-05",
     category: "Excavator",
     severity: "INFO",
-    title: `FR Excavator ${KPI.excFrHm} L/HM (turun dari ${prev.excFrHm} L/HM) — volume −41,6%`,
+    title: `FR Excavator ${KPI.excFrHm} L/HM (turun dari ${prev.excFrHm} L/HM) — volume −40,9%`,
     why:
-      `Rata-rata FR Excavator turun ke ${KPI.excFrHm} L/HM (−4,2% vs ${prev.excFrHm} L/HM base week) pada 796,1 jam kerja dan volume 15.314 L (−41,6%). ` +
+      `Rata-rata FR Excavator turun ke ${KPI.excFrHm} L/HM (−4,6% vs ${prev.excFrHm} L/HM base week) pada 809,5 jam kerja dan volume 15.511 L (−40,9%). ` +
       `Kelas SY365H tetap stabil di rentang normal: EXC-026 (31,29 L/HM, 1.878 L), EXC-014 (30,14 L/HM, 1.791 L), EXC-029 (27,76 L/HM, 1.365 L), EXC-027 (27,07 L/HM, 1.546 L). ` +
       `Outlier tercatat: EXC-028 melakukan short top-up pada 14 Des (219 L / 3,87 HM → 56,6 L/HM).`,
     impact:
@@ -466,12 +466,12 @@ const generateNarratives = () => {
     id: "N-08",
     category: "Produksi",
     severity: "INFO",
-    title: `88,8% solar diserap Produksi (DT 26.194 L & EXC 15.314 L)`,
+    title: `88,8% solar diserap Produksi (DT 26.194 L & EXC 15.511 L)`,
     why:
-      `Dari total ${fmt(KPI.totalWeekFleet)} L konsumsi fleet, lini produksi menyerap 41.507 L (88,8%), ` +
-      `terdiri dari Dump Truck 26.194 L (56,0%) dan Excavator 15.314 L (32,8%). ` +
-      `Sektor pendukung 11,2%: MHR 4.003 L (8,6%) dan Support 1.247 L (2,7%). ` +
-      `Distribusi lokasi pengisian: Fuel Station 33.236 L (70,9%), ETO 5.628 L (12,0%), EFO 5.180 L (11,1%), Jetty 2.710 L (5,8%), dan Mess TMI 101 L (0,2%).`,
+      `Dari total ${fmt(KPI.totalWeekFleet)} L konsumsi fleet, lini produksi menyerap 41.704 L (88,8%), ` +
+      `terdiri dari Dump Truck 26.194 L (55,8%) dan Excavator 15.511 L (33,0%). ` +
+      `Sektor pendukung 11,2%: MHR 4.003 L (8,5%) dan Support 1.247 L (2,7%). ` +
+      `Distribusi lokasi pengisian: Fuel Station 33.433 L (71,1%), ETO 5.628 L (12,0%), EFO 5.180 L (11,0%), Jetty 2.710 L (5,8%), dan Mess TMI 101 L (0,2%).`,
     impact:
       `Porsi Dump Truck turun dari 61,5% ke 56,0% karena penjatahan BBM paling terasa pada armada hauling di Fuel Station.`,
     actions: [
@@ -796,7 +796,7 @@ function ExecutivePage() {
           })}
         </div>
         <p className="text-[11px] text-slate-500 mt-3 italic">
-          Catatan: Terjadi penjatahan DT (PARTIAL) pada 16–18 Des (~150 L → ~100 L) saat stok menipis, dilanjutkan STOP PRODUKSI sejak 19 Des dengan kegiatan hanya perapian dome (19 Des: 1.155 L; 20 Des: 0 L).
+          Catatan: Terjadi penjatahan DT (PARTIAL) pada 16–18 Des (~150 L → ~100 L) saat stok menipis, dilanjutkan STOP PRODUKSI sejak 19 Des dengan kegiatan hanya perapian dome (19 Des: 1.155 L; 20 Des: 197 L EXC-033).
         </p>
       </Card>
 
@@ -1041,14 +1041,14 @@ function AnalysisPage() {
       icon: AlertTriangle,
       items: [
         {
-          task: "Tambah pasokan ≥ 25.000–30.000 L sebelum produksi penuh dibuka kembali",
-          why: "Stok akhir 29.677 L (pulih +18.145 L berkat 65.000 L suplai), namun masih di bawah ROP 45.000 L jika operasi kembali >12.000 L/hari",
+          task: "Tambah pasokan ≥ 20.000–30.000 L sebelum produksi penuh dibuka kembali",
+          why: "Stok akhir 32.096 L (pulih +17.948 L berkat 65.000 L suplai), namun masih di bawah ROP 45.000 L jika operasi kembali >12.000 L/hari",
           owner: "Supply Chain & Procurement",
         },
         {
-          task: "Rekonsiliasi sounding fisik tangki terhadap saldo ledger (selisih minor terlihat pada 17 Des)",
-          why: "Saldo ledger sempat −2.435 L pada 17 Des sebelum 32.000 L masuk 18 Des, menandakan adanya selisih kumulatif minor (~2.500 L) dengan fisik tangki",
-          owner: "Fuel Station Admin & Warehouse",
+          task: "Jadwalkan ritme pasokan multi-vendor agar stok tidak lagi menyentuh titik kritis (181 L pada 17 Des)",
+          why: "Keterlambatan suplai 15–17 Des memicu rationing DT 150 L → 100 L sebelum 32.000 L masuk pada 18 Des",
+          owner: "Procurement & Logistics",
         },
       ],
     },
