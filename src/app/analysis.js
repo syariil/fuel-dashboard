@@ -174,9 +174,9 @@ export const KPI = {
   "dtFrHm": 15.42,
   "dtFrKm": 1.038,
   "excFrHm": 19.24,
-  "currentStock": -35322.76,
-  "runwayDaysLow": 0.0,
-  "runwayDaysHigh": 0.0,
+  "currentStock": 29677.24,
+  "runwayDaysLow": 3.6,
+  "runwayDaysHigh": 4.4,
   "fullOpsAvg": 6679.6,
   "activeDaysCurr": 7,
   "activeDaysPrev": 7,
@@ -188,13 +188,13 @@ export const KPI = {
   "bpspNote": "BPSP loan CLOSED. Gross = as-recorded. Fleet = exclude interco (PT. MPS). HUB masuk Support."
 };
 export const EXECUTIVE = {
-  "headline": "Konsumsi anjlok tajam ke 46.855 L gross (−46,5% WoW vs 87.551 L) dan 46.757 L fleet (−46,6% WoW; rata-rata 6.680 L/hari, interco PT. MPS 98 L, HUB 0 L) seiring indikasi penjatahan BBM (batas ~150 L pada 16–17 Des & ~100 L pada 18 Des), penyusutan ekstrem pada 19 Des (1.155 L), serta 0 transaksi pada 20 Des. Penjatahan (partial refuel) membuat FR Dump Truck turun semu ke 15,42 L/HM (dari 17,31), sementara FR Excavator di 19,24 L/HM (dari 20,08). Catatan kritis data: sheet stock-in belum memiliki entri sejak 13 Des (0 L tercatat) sehingga saldo ledger terhitung negatif (−35.323 L, Risk HIGH) — perlu segera melengkapi input stock-in 14–20 Des.",
-  "riskLevel": "HIGH",
+  "headline": "Konsumsi turun tajam ke 46.855 L gross (−46,5% WoW vs 87.551 L) dan 46.757 L fleet (−46,6% WoW; rata-rata 6.680 L/hari, interco PT. MPS 98 L, HUB 0 L) akibat penjatahan DT (150 L pada 16–17 Des & 100 L pada 18 Des) serta STOP PRODUKSI mulai 19 Des (kegiatan hanya perapian dome: 1.155 L pada 19 Des & 0 L pada 20 Des). Efek partial refuel membuat FR Dump Truck terbaca turun semu ke 15,42 L/HM (dari 17,31), sedangkan FR Excavator stabil di 19,24 L/HM (dari 20,08). Pasokan 65.000 L dari PT. Central Oil Indonesia Nicon (45.000 L) dan vendor baru PT. Junama Inti Karma (20.000 L) memulihkan stok akhir ke 29.677 L (+18.145 L net change; runway ~4,4 hari, Risk MEDIUM — masih di bawah ROP 45.000 L).",
+  "riskLevel": "MEDIUM",
   "keyPoints": [
-    "🚨 Sheet stock-in 14–20 Des kosong (0 L tercatat) → saldo ledger negatif −35.323 L; segera lengkapi data penerimaan solar",
-    "📉 Konsumsi fleet anjlok −46,6% WoW (46.757 L vs 87.551 L): rationing 150 L (16–17 Des) & 100 L (18 Des), 1.155 L (19 Des), 0 L (20 Des)",
-    "⚠️ FR DT 15,42 L/HM (turun semu akibat partial refuel 100–150 L) & FR EXC 19,24 L/HM (dari 20,08 base week)",
-    "🚛 Unit aktif turun ke 66 (−5 vs 71 base week); 2 transaksi interco PT. MPS 98 L (16 & 19 Des), HUB 0 L"
+    "⛽ Stok pulih ke 29.677 L (+18.145 L net change) berkat suplai 65.000 L (Central Oil 45k + Junama Inti Karma 20k); masih < ROP 45.000 L",
+    "🛑 Stop produksi mulai 19 Des (hanya perapian dome: 1.155 L tgl 19 & 0 L tgl 20) + rationing 16–18 Des → fleet −46,6% WoW",
+    "⚠️ FR DT 15,42 L/HM (efek partial refuel 100–150 L) & FR EXC 19,24 L/HM (dari 20,08 base week)",
+    "🚛 Unit aktif 66 (−5 vs 71 base week); interco PT. MPS 98 L (16 & 19 Des), HUB 0 L"
   ],
   "dtEfficiency": {
     "avg": 15.42,
@@ -2816,32 +2816,41 @@ export const ANOMALIES = [
   {
     "id": "ANO-01",
     "type": "STOCK",
-    "unit": "STOCK IN (14–20 DES)",
+    "unit": "STOCK SITE BPSP",
     "date": "14–20 Des",
-    "issue": "Sheet 'stock in' belum memiliki entri penerimaan sejak 13 Des (0 L tercatat pada 14–20 Des). Dengan stok awal 11.532 L dan stock-out 46.855 L, saldo ledger terhitung negatif (−35.323 L). Perlu segera melengkapi data penerimaan solar 14–20 Des.",
-    "severity": "HIGH",
+    "issue": "Stok pulih +18.145 L dari 11.532 L menjadi 29.677 L (20 Des) berkat pasokan 65.000 L (Central Oil 45.000 L & vendor baru PT. Junama Inti Karma 20.000 L). Sempat menipis kritis pada 16–17 Des (ledger −2.435 L pada 17 Des; selisih minor sounding fisik) sebelum 32.000 L tiba 18 Des.",
+    "severity": "MEDIUM",
     "status": "OPEN"
   },
   {
     "id": "ANO-02",
     "type": "OPERASI",
-    "unit": "FLEET SITE BPSP",
+    "unit": "STOP PRODUKSI & PERAPIAN DOME",
     "date": "16–20 Des",
-    "issue": "Indikasi kuat penjatahan BBM (fuel rationing) & penurunan operasi drastis: pengisian DT dibatasi ~150 L pada 16–17 Des dan ~100 L pada 18 Des (3.733 L), lalu turun ke 1.155 L pada 19 Des (8 unit) dan 0 L pada Minggu 20 Des.",
-    "severity": "HIGH",
-    "status": "OPEN"
+    "issue": "Penjatahan DT (~150 L pada 16–17 Des & ~100 L pada 18 Des) saat stok menipis, dilanjutkan STOP PRODUKSI mulai 19 Des (kegiatan hanya perapian dome: 1.155 L pada 19 Des & 0 L pada 20 Des). Total konsumsi fleet turun −46,6% WoW.",
+    "severity": "INFO",
+    "status": "CLOSED"
   },
   {
     "id": "ANO-03",
+    "type": "VENDOR",
+    "unit": "CENTRAL OIL & JUNAMA INTI KARMA",
+    "date": "14, 18 & 19 Des",
+    "issue": "Total stock-in 65.000 L (4 rit, seluruhnya DONE tanpa selisih): PT. Central Oil Indonesia Nicon 45.000 L (14 Des: 28k; 18 Des: 17k) dan vendor baru PT. Junama Inti Karma 20.000 L (18 Des: 15k; 19 Des: 5k).",
+    "severity": "GOOD",
+    "status": "CLOSED"
+  },
+  {
+    "id": "ANO-04",
     "type": "UNIT",
     "unit": "DUMP TRUCK (RATIONING EFFECT)",
     "date": "16–18 Des",
-    "issue": "Pembatasan pengisian 100–150 L (partial refuel) menyebabkan FR agregat DT turun semu ke 15,42 L/HM (dari 17,31 L/HM) dan memicu >25 transaksi ber-FR <12 L/HM (6,7–11,9 L/HM) karena tangki tidak diisi penuh.",
+    "issue": "Pembatasan pengisian 100–150 L (partial refuel) menyebabkan FR agregat DT turun semu ke 15,42 L/HM (dari 17,31 L/HM) dan memicu >25 transaksi ber-FR <12 L/HM karena tangki tidak diisi penuh.",
     "severity": "MEDIUM",
     "status": "OPEN"
   },
   {
-    "id": "ANO-04",
+    "id": "ANO-05",
     "type": "UNIT",
     "unit": "EXC-028 / DT-077 / DT-062 / DT-075",
     "date": "14–18 Des",
@@ -2850,22 +2859,13 @@ export const ANOMALIES = [
     "status": "OPEN"
   },
   {
-    "id": "ANO-05",
+    "id": "ANO-06",
     "type": "INTERCO",
     "unit": "PT. MPS",
     "date": "16 & 19 Des",
     "issue": "2 transaksi inter-company PT. MPS total 97,99 L (16 Des: 41,99 L; 19 Des: 56,00 L untuk LV 001 MPS di Fuel Station; sudah di-exclude dari metrik fleet). Tidak ada transaksi HUB minggu ini (0 L).",
     "severity": "INFO",
     "status": "CLOSED"
-  },
-  {
-    "id": "ANO-06",
-    "type": "DATA",
-    "unit": "STOCK OUT 20 DES",
-    "date": "20 Des",
-    "issue": "Tidak ada baris transaksi pada Minggu 20 Des (0 refuel, 0 L). Perlu konfirmasi apakah seluruh operasi berhenti (stockout/libur) atau data tanggal 20 Des belum diinput.",
-    "severity": "MEDIUM",
-    "status": "OPEN"
   }
 ];
 export const DATA_QUALITY = {
@@ -2883,21 +2883,50 @@ export const DATA_QUALITY = {
 };
 export const STOCK_SUMMARY = {
   "startStock": 11532.2,
-  "endStock": -35322.76,
-  "minStock": -35322.76,
-  "minStockDate": "19/12",
-  "totalInRecorded": 0.0,
-  "totalInCurrWeekRecorded": 0.0,
+  "endStock": 29677.24,
+  "minStock": -2435.22,
+  "minStockDate": "17/12",
+  "totalInRecorded": 65000.0,
+  "totalInCurrWeekRecorded": 65000.0,
   "totalOutGross": 46854.96,
   "bpspLoanIn": 0,
   "bpspRepayOutPrev": 0,
   "bpspRepayOutCurr": 0,
-  "totalInVendorOnly": 0.0,
-  "totalInCurrWeekVendorOnly": 0.0,
+  "totalInVendorOnly": 65000.0,
+  "totalInCurrWeekVendorOnly": 65000.0,
   "totalOutFleetNet": 46756.97,
-  "netChange": -46854.96,
-  "netChangeFleet": -46756.97,
-  "stockInEvents": [],
+  "netChange": 18145.04,
+  "netChangeFleet": 18243.03,
+  "stockInEvents": [
+    {
+      "date": "14/12",
+      "qty": 28000.0,
+      "type": "vendor",
+      "vendor": "PT. CENTRAL OIL INDONESIA NICON",
+      "remarks": "DONE"
+    },
+    {
+      "date": "18/12",
+      "qty": 17000.0,
+      "type": "vendor",
+      "vendor": "PT. CENTRAL OIL INDONESIA NICON",
+      "remarks": "DONE"
+    },
+    {
+      "date": "18/12",
+      "qty": 15000.0,
+      "type": "vendor",
+      "vendor": "PT. JUNAMA INTI KARMA",
+      "remarks": "DONE"
+    },
+    {
+      "date": "19/12",
+      "qty": 5000.0,
+      "type": "vendor",
+      "vendor": "PT. JUNAMA INTI KARMA",
+      "remarks": "DONE"
+    }
+  ],
   "bpspEvents": []
 };
 export const STOCK_DATA = [
@@ -2931,34 +2960,53 @@ export const STOCK_DATA = [
   },
   {
     "date": "14/12",
-    "lastStock": -3481.07
+    "lastStock": 24518.93
   },
   {
     "date": "15/12",
-    "lastStock": -12497.33
+    "lastStock": 15502.67
   },
   {
     "date": "16/12",
-    "lastStock": -22345.85
+    "lastStock": 5654.15
   },
   {
     "date": "17/12",
-    "lastStock": -30435.22
+    "lastStock": -2435.22
   },
   {
     "date": "18/12",
-    "lastStock": -34167.93
+    "lastStock": 25832.07
   },
   {
     "date": "19/12",
-    "lastStock": -35322.76
+    "lastStock": 29677.24
   },
   {
     "date": "20/12",
-    "lastStock": -35322.76
+    "lastStock": 29677.24
   }
 ];
-export const VENDORS = [];
+export const VENDORS = [
+  {
+    "vendor": "PT. CENTRAL OIL INDONESIA NICON",
+    "deliveries": 2,
+    "totalQty": 45000.0,
+    "avgQty": 22500.0,
+    "remarks": [
+      "DONE"
+    ]
+  },
+  {
+    "vendor": "PT. JUNAMA INTI KARMA",
+    "deliveries": 2,
+    "totalQty": 20000.0,
+    "avgQty": 10000.0,
+    "remarks": [
+      "DONE"
+    ]
+  }
+];
 export const INTER_COMPANY = {
   "note": "Entry PT. MPS (97,99 L) pada 16 & 19 Des (LV 001 MPS) dicatat sebagai inter-company transfer dan di-exclude dari metrik fleet. Tidak ada transaksi HUB minggu ini (0 L).",
   "events": [

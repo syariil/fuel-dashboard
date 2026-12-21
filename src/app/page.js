@@ -107,13 +107,13 @@ import {
 
 /* ═══════════════ KONTEKS BISNIS & ATURAN OPERASIONAL ═══════════════ */
 const DAILY_ISSUES = [
-  { date: "2026-12-14", mode: "FULL", issue: "Konsumsi tertinggi 15.013 L (73 rec, 47 unit); EXC-028 FR 56,6 L/HM; stock-in belum tercatat" },
-  { date: "2026-12-15", mode: "FULL", issue: "Konsumsi turun ke 9.016 L (52 rec, 48 unit)" },
-  { date: "2026-12-16", mode: "PARTIAL", issue: "Indikasi rationing DT ~150 L/unit; konsumsi 9.849 L; Interco MPS 42 L" },
-  { date: "2026-12-17", mode: "PARTIAL", issue: "Rationing DT ~150 L berlanjut; konsumsi 8.089 L; DT-077 & DT-075 short top-up" },
-  { date: "2026-12-18", mode: "PARTIAL", issue: "Rationing diperketat ~100 L/DT; konsumsi turun ke 3.733 L (18 unit)" },
-  { date: "2026-12-19", mode: "PARTIAL", issue: "Hanya 8 refuel (1.155 L); Interco MPS 56 L; operasi hampir berhenti" },
-  { date: "2026-12-20", mode: "PARTIAL", issue: "0 transaksi (0 L) — stop operasi atau data belum terinput" },
+  { date: "2026-12-14", mode: "FULL", issue: "Stock-in 28.000 L Central Oil; konsumsi tertinggi 15.013 L (73 rec); EXC-028 FR 56,6 L/HM" },
+  { date: "2026-12-15", mode: "FULL", issue: "Tanpa stock-in; konsumsi 9.016 L (52 rec, 48 unit); stok 15.503 L" },
+  { date: "2026-12-16", mode: "PARTIAL", issue: "Tanpa stock-in; rationing DT ~150 L/unit; konsumsi 9.849 L; Interco MPS 42 L; stok 5.654 L" },
+  { date: "2026-12-17", mode: "PARTIAL", issue: "Rationing DT ~150 L berlanjut; konsumsi 8.089 L; stok kritis sebelum pasokan 18 Des" },
+  { date: "2026-12-18", mode: "PARTIAL", issue: "Stock-in 32.000 L (Central Oil 17k + Junama Inti Karma 15k); rationing DT ~100 L (3.733 L)" },
+  { date: "2026-12-19", mode: "PARTIAL", issue: "STOP PRODUKSI (hanya perapian dome: 1.155 L, 8 unit); Stock-in 5.000 L Junama; Interco MPS 56 L" },
+  { date: "2026-12-20", mode: "PARTIAL", issue: "STOP PRODUKSI (perapian dome — 0 transaksi); stok akhir pulih ke 29.677 L" },
 ];
 
 /* ─────────────────────────── HELPERS ─────────────────────────── */
@@ -321,26 +321,26 @@ const generateNarratives = () => {
   // ═══════════════════════════════════════════════════════════
 
   // ═══════════════════════════════════════════════════════════
-  // N-01: STOCK-IN BELUM TERCATAT & PENJATAHAN BBM
+  // N-01: PEMULIHAN STOK & SUPLAI MULTI-VENDOR
   // ═══════════════════════════════════════════════════════════
   out.push({
     id: "N-01",
     category: "Stok",
-    severity: "HIGH",
-    title: `Sheet stock-in 14–20 Des kosong (0 L) — saldo ledger negatif ${fmt(STOCK_SUMMARY.endStock)} L`,
+    severity: "MEDIUM",
+    title: `Stok pulih ke ${fmt(STOCK_SUMMARY.endStock)} L (+${fmt(STOCK_SUMMARY.endStock - STOCK_SUMMARY.startStock)} L net change) — masih di bawah ROP 45.000 L`,
     why:
-      `Stok awal ${fmt(STOCK_SUMMARY.startStock)} L (13 Des EOD) tidak mendapat entri penerimaan pada sheet 'stock in' sepanjang 14–20 Des (baris terakhir 12 Des), sementara konsumsi gross mencapai ${fmt(KPI.totalWeekGross)} L sehingga saldo ledger terhitung negatif (${fmt(STOCK_SUMMARY.endStock)} L). ` +
-      `Di sisi operasional, pola pengisian menunjukkan penjatahan ketat (rationing) sejak 16 Des hingga berhenti total pada 20 Des.`,
+      `Stok awal ${fmt(STOCK_SUMMARY.startStock)} L (13 Des EOD) bertambah +${fmt(STOCK_SUMMARY.endStock - STOCK_SUMMARY.startStock)} L menjadi ${fmt(STOCK_SUMMARY.endStock)} L pada 20 Des berkat pasokan 65.000 L (4 rit, seluruhnya DONE tanpa selisih): PT. Central Oil Indonesia Nicon 45.000 L (14 Des: 28k; 18 Des: 17k) dan vendor baru PT. Junama Inti Karma 20.000 L (18 Des: 15k; 19 Des: 5k). ` +
+      `Stok sempat menipis sangat kritis pada 16–17 Des (tercatat ledger −2.435 L pada 17 Des; selisih minor sounding fisik) sebelum 32.000 L masuk pada 18 Des.`,
     impact:
-      `Tanpa data stock-in 14–20 Des, posisi stok aktual dan runway belum dapat dihitung akurat. Pembatasan 150 L → 100 L → 0 L mengindikasikan pasokan fisik di tangki memang sangat terbatas.`,
+      `Runway membaik ke ~${KPI.runwayDaysHigh.toFixed(1)} hari @ konsumsi rata-rata minggu ini (${fmt(KPI.fleetRateFleet)} L/hari) dan tekanan stok mereda karena stop produksi sejak 19 Des. Namun saldo 29.677 L masih di bawah ROP 45.000 L jika produksi penuh dibuka kembali.`,
     actions: [
-      "Segera lengkapi entri penerimaan solar periode 14–20 Des pada sheet 'stock in' fuel.xlsx untuk rekonsiliasi saldo",
-      "Pastikan pengiriman solar besar (≥ 60.000–80.000 L) segera masuk untuk menghentikan penjatahan dan memulihkan operasi penuh",
+      "Tambahkan pasokan ≥ 25.000–30.000 L sebelum produksi penuh dibuka kembali agar stok berada di atas ROP 45.000 L",
+      "Lakukan rekonsiliasi sounding fisik tangki terhadap saldo ledger (selisih minor ~2.500 L terlihat pada 17 Des)",
     ],
   });
 
   // ═══════════════════════════════════════════════════════════
-  // N-02: PENURUNAN TAJAM KONSUMSI FLEET (RATIONING)
+  // N-02: STOP PRODUKSI MULAI 19 DES & RATIONING 16–18 DES
   // ═══════════════════════════════════════════════════════════
   const fullOpsDays = DAILY.filter(
     (x) => x.week === "curr" && x.mode === "FULL",
@@ -352,16 +352,16 @@ const generateNarratives = () => {
   out.push({
     id: "N-02",
     category: "Produksi",
-    severity: "HIGH",
-    title: `Konsumsi Fleet anjlok −46,6% WoW (${fmt(KPI.totalWeekFleet)} L vs ${fmt(KPI.totalPrevWeekFleet)} L)`,
+    severity: "INFO",
+    title: `Konsumsi Fleet turun −46,6% WoW (${fmt(KPI.totalWeekFleet)} L vs ${fmt(KPI.totalPrevWeekFleet)} L) — Stop Produksi sejak 19 Des`,
     why:
-      `Konsumsi fleet turun drastis dari ${fmt(KPI.totalPrevWeekFleet)} L ke ${fmt(KPI.totalWeekFleet)} L (−46,6% WoW; 257 refuel, 66 unit aktif). ` +
-      `Pola harian menunjukkan degradasi tajam: 14 Des normal di 15.013 L, turun ke 9.016–9.807 L (15–16 Des) dan 8.089 L (17 Des) saat DT dibatasi ~150 L, lalu jatuh ke 3.733 L (18 Des, batas ~100 L), 1.099 L (19 Des, 8 unit), dan 0 L pada Minggu 20 Des.`,
+      `Konsumsi fleet turun dari ${fmt(KPI.totalPrevWeekFleet)} L ke ${fmt(KPI.totalWeekFleet)} L (−46,6% WoW; 257 refuel, 66 unit aktif). ` +
+      `Pola harian mencerminkan 2 fase: (1) penjatahan DT ~150 L pada 16–17 Des & ~100 L pada 18 Des (3.733 L) saat stok menipis, dan (2) STOP PRODUKSI sejak 19 Des dengan kegiatan terbatas pada perapian dome (1.155 L pada 19 Des & 0 L pada 20 Des).`,
     impact:
-      `Penurunan volume Dump Truck (−51,4%) dan Excavator (−41,6%) berdampak langsung pada hilangnya jam produktif hauling dan barging pada paruh kedua minggu.`,
+      `Penurunan volume Dump Truck (−51,4%) dan Excavator (−41,6%) sesuai jadwal stop produksi mulai 19 Des dan membantu pemulihan buffer stok tangki.`,
     actions: [
-      "Konfirmasi status operasional Minggu 20 Des (apakah stop operasi karena stok kosong atau data belum diinput)",
-      "Susun rencana pemulihan ritase hauling segera setelah pasokan BBM normal kembali",
+      "Manfaatkan masa stop produksi / perapian dome untuk membangun kembali buffer stok di atas 45.000 L",
+      "Siapkan jadwal refuel penuh (full-tank) saat operasi produksi dibuka kembali",
     ],
   });
 
@@ -796,7 +796,7 @@ function ExecutivePage() {
           })}
         </div>
         <p className="text-[11px] text-slate-500 mt-3 italic">
-          Catatan: Terdeteksi pola penjatahan BBM (PARTIAL) mulai 16–19 Des (~150 L → ~100 L/DT → 8 unit) dan 0 transaksi pada 20 Des; sheet stock-in juga belum memiliki entri sejak 13 Des.
+          Catatan: Terjadi penjatahan DT (PARTIAL) pada 16–18 Des (~150 L → ~100 L) saat stok menipis, dilanjutkan STOP PRODUKSI sejak 19 Des dengan kegiatan hanya perapian dome (19 Des: 1.155 L; 20 Des: 0 L).
         </p>
       </Card>
 
@@ -1041,14 +1041,14 @@ function AnalysisPage() {
       icon: AlertTriangle,
       items: [
         {
-          task: "Lengkapi input penerimaan solar 14–20 Des pada sheet 'stock in' & konfirmasi data 20 Des",
-          why: "Sheet stock-in berhenti di 12 Des sehingga saldo ledger negatif (−35.323 L); 20 Des tercatat 0 transaksi",
-          owner: "Fuel Station Admin & Warehouse",
+          task: "Tambah pasokan ≥ 25.000–30.000 L sebelum produksi penuh dibuka kembali",
+          why: "Stok akhir 29.677 L (pulih +18.145 L berkat 65.000 L suplai), namun masih di bawah ROP 45.000 L jika operasi kembali >12.000 L/hari",
+          owner: "Supply Chain & Procurement",
         },
         {
-          task: "Amankan pasokan solar besar ≥ 60.000–80.000 L untuk mengakhiri penjatahan (rationing)",
-          why: "Pembatasan 150 L (16–17 Des) & 100 L (18 Des) memangkas konsumsi fleet −46,6% WoW hingga 1.155 L pada 19 Des",
-          owner: "Supply Chain & Procurement",
+          task: "Rekonsiliasi sounding fisik tangki terhadap saldo ledger (selisih minor terlihat pada 17 Des)",
+          why: "Saldo ledger sempat −2.435 L pada 17 Des sebelum 32.000 L masuk 18 Des, menandakan adanya selisih kumulatif minor (~2.500 L) dengan fisik tangki",
+          owner: "Fuel Station Admin & Warehouse",
         },
       ],
     },
